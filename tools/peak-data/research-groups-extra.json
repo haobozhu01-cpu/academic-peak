@@ -1,0 +1,71 @@
+{
+  "groups": {
+    "tsinghua-sun-lab": {
+      "name": "清华大学孙楠混合信号集成电路课题组（Sun Research Group）",
+      "kind": "lab",
+      "url": "https://sunlab.ee.tsinghua.edu.cn/en/",
+      "publications": [
+        {
+          "key": "conf/isscc/HeGJZSJ24",
+          "sourceUrl": "https://icas.tsinghua-sz.edu.cn/WebPublications/PaperDetail/1479?unit=1002"
+        },
+        {
+          "key": "conf/isscc/GuZJS25",
+          "sourceUrl": "https://www.isscc.org/s/ISSCC2025AdvanceProgram.pdf#page=60"
+        }
+      ]
+    },
+    "ibm-zurich-high-speed-io": {
+      "name": "IBM 苏黎世研究院高速互连技术组（High-Speed I/O Links）",
+      "kind": "company",
+      "url": "https://research.ibm.com/projects/io-links",
+      "publications": [
+        {
+          "key": "conf/isscc/LeeFBMKJK25",
+          "sourceUrl": "https://research.ibm.com/publications/a-353mw-112gbs-discrete-multitone-wireline-receiver-datapath-with-time-based-adc-in-5nm-finfet"
+        },
+        {
+          "key": "journals/jssc/JangKLBMCKKCFK26",
+          "sourceUrl": "https://www.research-collection.ethz.ch/entities/publication/f0bfb126-7abe-478c-916a-ee4d69944048"
+        }
+      ]
+    }
+  },
+  "members": {
+    "dblp:17/5023-1": {
+      "group": "tsinghua-sun-lab",
+      "url": "https://sunlab.ee.tsinghua.edu.cn/en/author/nan-sun/",
+      "verifiedOn": "2026-12-08"
+    },
+    "orcid:0009-0006-5951-1456": {
+      "group": "tsinghua-sun-lab",
+      "url": "https://sunlab.ee.tsinghua.edu.cn/en/author/xiyu-he/",
+      "verifiedOn": "2026-12-08"
+    },
+    "dblp:314/0198": {
+      "group": "tsinghua-sun-lab",
+      "url": "https://sunlab.ee.tsinghua.edu.cn/en/author/aodong-zhang/",
+      "verifiedOn": "2026-12-08"
+    },
+    "dblp:158/7563": {
+      "group": "tsinghua-sun-lab",
+      "url": "https://sunlab.ee.tsinghua.edu.cn/en/author/yanquan-luo/",
+      "verifiedOn": "2026-12-08"
+    },
+    "dblp:42/10286": {
+      "group": "ibm-zurich-high-speed-io",
+      "url": "https://research.ibm.com/people/pier-andrea-francese",
+      "verifiedOn": "2026-12-08"
+    },
+    "dblp:05/5905": {
+      "group": "ibm-zurich-high-speed-io",
+      "url": "https://research.ibm.com/people/matthias-brandli",
+      "verifiedOn": "2026-12-08"
+    },
+    "dblp:79/4329": {
+      "group": "ibm-zurich-high-speed-io",
+      "url": "https://research.ibm.com/people/marcel-kossel",
+      "verifiedOn": "2026-12-08"
+    }
+  }
+}

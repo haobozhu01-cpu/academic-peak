@@ -1,0 +1,6344 @@
+{
+  "asOf": "2026-12-08",
+  "citationAsOf": "2026-12-08",
+  "coverage": {
+    "eligible": 7751,
+    "eligibleGroups": 29,
+    "groups": 49,
+    "lookedUp": 7677,
+    "matched": 7669,
+    "noDoi": 74,
+    "qualified": 372,
+    "recent": 5161,
+    "resolvedDoi": 28,
+    "unmatchedAfterLookup": 8,
+    "unqueriedDoi": 0,
+    "withDoi": 7677
+  },
+  "field": "is-referenced-by-count",
+  "groups": [
+    {
+      "axis": "analog",
+      "cutoff": 102,
+      "eligible": true,
+      "matched": 249,
+      "percentileCutoff": 102,
+      "qualified": 12,
+      "rankLimit": 12,
+      "size": 249,
+      "year": 2017
+    },
+    {
+      "axis": "digital",
+      "cutoff": 87,
+      "eligible": true,
+      "matched": 141,
+      "percentileCutoff": 87,
+      "qualified": 7,
+      "rankLimit": 7,
+      "size": 156,
+      "year": 2017
+    },
+    {
+      "axis": "eda",
+      "cutoff": 61,
+      "eligible": true,
+      "matched": 414,
+      "percentileCutoff": 61,
+      "qualified": 20,
+      "rankLimit": 20,
+      "size": 419,
+      "year": 2017
+    },
+    {
+      "axis": "ai-codesign",
+      "cutoff": null,
+      "eligible": false,
+      "matched": 29,
+      "percentileCutoff": null,
+      "qualified": 0,
+      "rankLimit": null,
+      "size": 34,
+      "year": 2017
+    },
+    {
+      "axis": "ai-arch-opt",
+      "cutoff": null,
+      "eligible": false,
+      "matched": 0,
+      "percentileCutoff": null,
+      "qualified": 0,
+      "rankLimit": null,
+      "size": 1,
+      "year": 2017
+    },
+    {
+      "axis": "robotics",
+      "cutoff": null,
+      "eligible": false,
+      "matched": 3,
+      "percentileCutoff": null,
+      "qualified": 0,
+      "rankLimit": null,
+      "size": 3,
+      "year": 2017
+    },
+    {
+      "axis": "dtco",
+      "cutoff": null,
+      "eligible": false,
+      "matched": 4,
+      "percentileCutoff": null,
+      "qualified": 0,
+      "rankLimit": null,
+      "size": 4,
+      "year": 2017
+    },
+    {
+      "axis": "analog",
+      "cutoff": 90,
+      "eligible": true,
+      "matched": 305,
+      "percentileCutoff": 90,
+      "qualified": 15,
+      "rankLimit": 15,
+      "size": 306,
+      "year": 2018
+    },
+    {
+      "axis": "digital",
+      "cutoff": 93,
+      "eligible": true,
+      "matched": 140,
+      "percentileCutoff": 93,
+      "qualified": 7,
+      "rankLimit": 7,
+      "size": 143,
+      "year": 2018
+    },
+    {
+      "axis": "eda",
+      "cutoff": 81,
+      "eligible": true,
+      "matched": 496,
+      "percentileCutoff": 81,
+      "qualified": 25,
+      "rankLimit": 24,
+      "size": 497,
+      "year": 2018
+    },
+    {
+      "axis": "ai-codesign",
+      "cutoff": 269,
+      "eligible": true,
+      "matched": 81,
+      "percentileCutoff": 269,
+      "qualified": 4,
+      "rankLimit": 4,
+      "size": 82,
+      "year": 2018
+    },
+    {
+      "axis": "ai-arch-opt",
+      "cutoff": null,
+      "eligible": false,
+      "matched": 10,
+      "percentileCutoff": null,
+      "qualified": 0,
+      "rankLimit": null,
+      "size": 11,
+      "year": 2018
+    },
+    {
+      "axis": "robotics",
+      "cutoff": null,
+      "eligible": false,
+      "matched": 4,
+      "percentileCutoff": null,
+      "qualified": 0,
+      "rankLimit": null,
+      "size": 4,
+      "year": 2018
+    },
+    {
+      "axis": "dtco",
+      "cutoff": null,
+      "eligible": false,
+      "matched": 2,
+      "percentileCutoff": null,
+      "qualified": 0,
+      "rankLimit": null,
+      "size": 2,
+      "year": 2018
+    },
+    {
+      "axis": "analog",
+      "cutoff": 79,
+      "eligible": true,
+      "matched": 259,
+      "percentileCutoff": 79,
+      "qualified": 12,
+      "rankLimit": 12,
+      "size": 259,
+      "year": 2019
+    },
+    {
+      "axis": "digital",
+      "cutoff": 134,
+      "eligible": true,
+      "matched": 188,
+      "percentileCutoff": 134,
+      "qualified": 10,
+      "rankLimit": 9,
+      "size": 189,
+      "year": 2019
+    },
+    {
+      "axis": "eda",
+      "cutoff": 76,
+      "eligible": true,
+      "matched": 423,
+      "percentileCutoff": 76,
+      "qualified": 21,
+      "rankLimit": 21,
+      "size": 423,
+      "year": 2019
+    },
+    {
+      "axis": "ai-codesign",
+      "cutoff": 239,
+      "eligible": true,
+      "matched": 121,
+      "percentileCutoff": 239,
+      "qualified": 6,
+      "rankLimit": 6,
+      "size": 121,
+      "year": 2019
+    },
+    {
+      "axis": "ai-arch-opt",
+      "cutoff": null,
+      "eligible": false,
+      "matched": 22,
+      "percentileCutoff": null,
+      "qualified": 0,
+      "rankLimit": null,
+      "size": 25,
+      "year": 2019
+    },
+    {
+      "axis": "robotics",
+      "cutoff": null,
+      "eligible": false,
+      "matched": 7,
+      "percentileCutoff": null,
+      "qualified": 0,
+      "rankLimit": null,
+      "size": 7,
+      "year": 2019
+    },
+    {
+      "axis": "dtco",
+      "cutoff": null,
+      "eligible": false,
+      "matched": 2,
+      "percentileCutoff": null,
+      "qualified": 0,
+      "rankLimit": null,
+      "size": 2,
+      "year": 2019
+    },
+    {
+      "axis": "analog",
+      "cutoff": 82,
+      "eligible": true,
+      "matched": 279,
+      "percentileCutoff": 82,
+      "qualified": 13,
+      "rankLimit": 13,
+      "size": 279,
+      "year": 2020
+    },
+    {
+      "axis": "digital",
+      "cutoff": 139,
+      "eligible": true,
+      "matched": 198,
+      "percentileCutoff": 139,
+      "qualified": 9,
+      "rankLimit": 9,
+      "size": 204,
+      "year": 2020
+    },
+    {
+      "axis": "eda",
+      "cutoff": 60,
+      "eligible": true,
+      "matched": 679,
+      "percentileCutoff": 60,
+      "qualified": 34,
+      "rankLimit": 33,
+      "size": 679,
+      "year": 2020
+    },
+    {
+      "axis": "ai-codesign",
+      "cutoff": 140,
+      "eligible": true,
+      "matched": 160,
+      "percentileCutoff": 140,
+      "qualified": 8,
+      "rankLimit": 8,
+      "size": 160,
+      "year": 2020
+    },
+    {
+      "axis": "ai-arch-opt",
+      "cutoff": 186,
+      "eligible": true,
+      "matched": 48,
+      "percentileCutoff": 186,
+      "qualified": 2,
+      "rankLimit": 2,
+      "size": 53,
+      "year": 2020
+    },
+    {
+      "axis": "robotics",
+      "cutoff": null,
+      "eligible": false,
+      "matched": 8,
+      "percentileCutoff": null,
+      "qualified": 0,
+      "rankLimit": null,
+      "size": 8,
+      "year": 2020
+    },
+    {
+      "axis": "dtco",
+      "cutoff": null,
+      "eligible": false,
+      "matched": 5,
+      "percentileCutoff": null,
+      "qualified": 0,
+      "rankLimit": null,
+      "size": 5,
+      "year": 2020
+    },
+    {
+      "axis": "analog",
+      "cutoff": 75,
+      "eligible": true,
+      "matched": 249,
+      "percentileCutoff": 75,
+      "qualified": 12,
+      "rankLimit": 12,
+      "size": 249,
+      "year": 2021
+    },
+    {
+      "axis": "digital",
+      "cutoff": 107,
+      "eligible": true,
+      "matched": 201,
+      "percentileCutoff": 107,
+      "qualified": 10,
+      "rankLimit": 10,
+      "size": 204,
+      "year": 2021
+    },
+    {
+      "axis": "eda",
+      "cutoff": 55,
+      "eligible": true,
+      "matched": 452,
+      "percentileCutoff": 55,
+      "qualified": 22,
+      "rankLimit": 22,
+      "size": 452,
+      "year": 2021
+    },
+    {
+      "axis": "ai-codesign",
+      "cutoff": 154,
+      "eligible": true,
+      "matched": 168,
+      "percentileCutoff": 154,
+      "qualified": 8,
+      "rankLimit": 8,
+      "size": 168,
+      "year": 2021
+    },
+    {
+      "axis": "ai-arch-opt",
+      "cutoff": null,
+      "eligible": false,
+      "matched": 37,
+      "percentileCutoff": null,
+      "qualified": 0,
+      "rankLimit": null,
+      "size": 43,
+      "year": 2021
+    },
+    {
+      "axis": "robotics",
+      "cutoff": null,
+      "eligible": false,
+      "matched": 7,
+      "percentileCutoff": null,
+      "qualified": 0,
+      "rankLimit": null,
+      "size": 7,
+      "year": 2021
+    },
+    {
+      "axis": "dtco",
+      "cutoff": null,
+      "eligible": false,
+      "matched": 3,
+      "percentileCutoff": null,
+      "qualified": 0,
+      "rankLimit": null,
+      "size": 3,
+      "year": 2021
+    },
+    {
+      "axis": "analog",
+      "cutoff": 69,
+      "eligible": true,
+      "matched": 260,
+      "percentileCutoff": 69,
+      "qualified": 13,
+      "rankLimit": 13,
+      "size": 260,
+      "year": 2022
+    },
+    {
+      "axis": "digital",
+      "cutoff": 112,
+      "eligible": true,
+      "matched": 220,
+      "percentileCutoff": 112,
+      "qualified": 11,
+      "rankLimit": 11,
+      "size": 221,
+      "year": 2022
+    },
+    {
+      "axis": "eda",
+      "cutoff": 43,
+      "eligible": true,
+      "matched": 710,
+      "percentileCutoff": 43,
+      "qualified": 36,
+      "rankLimit": 35,
+      "size": 712,
+      "year": 2022
+    },
+    {
+      "axis": "ai-codesign",
+      "cutoff": 103,
+      "eligible": true,
+      "matched": 212,
+      "percentileCutoff": 103,
+      "qualified": 10,
+      "rankLimit": 10,
+      "size": 214,
+      "year": 2022
+    },
+    {
+      "axis": "ai-arch-opt",
+      "cutoff": null,
+      "eligible": false,
+      "matched": 46,
+      "percentileCutoff": null,
+      "qualified": 0,
+      "rankLimit": null,
+      "size": 55,
+      "year": 2022
+    },
+    {
+      "axis": "robotics",
+      "cutoff": null,
+      "eligible": false,
+      "matched": 7,
+      "percentileCutoff": null,
+      "qualified": 0,
+      "rankLimit": null,
+      "size": 7,
+      "year": 2022
+    },
+    {
+      "axis": "dtco",
+      "cutoff": null,
+      "eligible": false,
+      "matched": 3,
+      "percentileCutoff": null,
+      "qualified": 0,
+      "rankLimit": null,
+      "size": 3,
+      "year": 2022
+    },
+    {
+      "axis": "analog",
+      "cutoff": 48,
+      "eligible": true,
+      "matched": 241,
+      "percentileCutoff": 48,
+      "qualified": 12,
+      "rankLimit": 12,
+      "size": 242,
+      "year": 2023
+    },
+    {
+      "axis": "digital",
+      "cutoff": 70,
+      "eligible": true,
+      "matched": 259,
+      "percentileCutoff": 70,
+      "qualified": 13,
+      "rankLimit": 12,
+      "size": 261,
+      "year": 2023
+    },
+    {
+      "axis": "eda",
+      "cutoff": 40,
+      "eligible": true,
+      "matched": 759,
+      "percentileCutoff": 40,
+      "qualified": 38,
+      "rankLimit": 37,
+      "size": 762,
+      "year": 2023
+    },
+    {
+      "axis": "ai-codesign",
+      "cutoff": 70,
+      "eligible": true,
+      "matched": 240,
+      "percentileCutoff": 70,
+      "qualified": 12,
+      "rankLimit": 12,
+      "size": 244,
+      "year": 2023
+    },
+    {
+      "axis": "ai-arch-opt",
+      "cutoff": 104,
+      "eligible": true,
+      "matched": 64,
+      "percentileCutoff": 104,
+      "qualified": 3,
+      "rankLimit": 3,
+      "size": 71,
+      "year": 2023
+    },
+    {
+      "axis": "robotics",
+      "cutoff": null,
+      "eligible": false,
+      "matched": 10,
+      "percentileCutoff": null,
+      "qualified": 0,
+      "rankLimit": null,
+      "size": 10,
+      "year": 2023
+    },
+    {
+      "axis": "dtco",
+      "cutoff": null,
+      "eligible": false,
+      "matched": 12,
+      "percentileCutoff": null,
+      "qualified": 0,
+      "rankLimit": null,
+      "size": 12,
+      "year": 2023
+    }
+  ],
+  "lastYear": 2026,
+  "papers": {
+    "conf/acl/WangWLCZGH20": {
+      "citations": 162,
+      "cohorts": {
+        "ai-codesign": {
+          "cutoff": 140,
+          "matched": 160,
+          "rank": 7,
+          "size": 160
+        }
+      },
+      "doi": "10.18653/v1/2020.acl-main.686",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.18653/v1/2020.acl-main.686",
+      "year": 2020
+    },
+    "conf/asplos/AnkitHCNFWFHS0M19": {
+      "citations": 412,
+      "cohorts": {
+        "ai-codesign": {
+          "cutoff": 239,
+          "matched": 121,
+          "rank": 2,
+          "size": 121
+        }
+      },
+      "doi": "10.1145/3297858.3304049",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1145/3297858.3304049",
+      "year": 2019
+    },
+    "conf/asplos/YangGLSPNBCHRKH20": {
+      "citations": 203,
+      "cohorts": {
+        "ai-codesign": {
+          "cutoff": 140,
+          "matched": 160,
+          "rank": 6,
+          "size": 160
+        }
+      },
+      "doi": "10.1145/3373376.3378514",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1145/3373376.3378514",
+      "year": 2020
+    },
+    "conf/dac/BudakB0SPK21": {
+      "citations": 100,
+      "cohorts": {
+        "analog": {
+          "cutoff": 75,
+          "matched": 249,
+          "rank": 7,
+          "size": 249
+        },
+        "eda": {
+          "cutoff": 55,
+          "matched": 452,
+          "rank": 6,
+          "size": 452
+        }
+      },
+      "doi": "10.1109/dac18074.2021.9586139",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/dac18074.2021.9586139",
+      "year": 2021
+    },
+    "conf/dac/FerrandiCCFF0MP21": {
+      "citations": 98,
+      "cohorts": {
+        "eda": {
+          "cutoff": 55,
+          "matched": 452,
+          "rank": 7,
+          "size": 452
+        }
+      },
+      "doi": "10.1109/dac18074.2021.9586110",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/dac18074.2021.9586110",
+      "year": 2021
+    },
+    "conf/dac/HaoZLHXRHC19": {
+      "citations": 159,
+      "cohorts": {
+        "digital": {
+          "cutoff": 134,
+          "matched": 188,
+          "rank": 5,
+          "size": 189
+        }
+      },
+      "doi": "10.1145/3316781.3317829",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1145/3316781.3317829",
+      "year": 2019
+    },
+    "conf/dac/LinDLRKP19": {
+      "citations": 154,
+      "cohorts": {
+        "eda": {
+          "cutoff": 76,
+          "matched": 423,
+          "rank": 7,
+          "size": 423
+        }
+      },
+      "doi": "10.1145/3316781.3317803",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1145/3316781.3317803",
+      "year": 2019
+    },
+    "conf/dac/LiuPWY20": {
+      "citations": 92,
+      "cohorts": {
+        "eda": {
+          "cutoff": 60,
+          "matched": 679,
+          "rank": 12,
+          "size": 679
+        }
+      },
+      "doi": "10.1109/dac18072.2020.9218646",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/dac18072.2020.9218646",
+      "year": 2020
+    },
+    "conf/dac/LuNKL21": {
+      "citations": 62,
+      "cohorts": {
+        "eda": {
+          "cutoff": 55,
+          "matched": 452,
+          "rank": 19,
+          "size": 452
+        }
+      },
+      "doi": "10.1109/dac18074.2021.9586138",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/dac18074.2021.9586138",
+      "year": 2021
+    },
+    "conf/dac/StevensVDKR21": {
+      "citations": 161,
+      "cohorts": {
+        "ai-codesign": {
+          "cutoff": 154,
+          "matched": 168,
+          "rank": 6,
+          "size": 168
+        }
+      },
+      "doi": "10.1109/dac18074.2021.9586134",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/dac18074.2021.9586134",
+      "year": 2021
+    },
+    "conf/dac/WeiYZCWHLC17": {
+      "citations": 346,
+      "cohorts": {
+        "digital": {
+          "cutoff": 87,
+          "matched": 141,
+          "rank": 3,
+          "size": 156
+        }
+      },
+      "doi": "10.1145/3061639.3062207",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1145/3061639.3062207",
+      "year": 2017
+    },
+    "conf/dac/WuYXLH22": {
+      "citations": 64,
+      "cohorts": {
+        "eda": {
+          "cutoff": 43,
+          "matched": 710,
+          "rank": 11,
+          "size": 712
+        }
+      },
+      "doi": "10.1145/3489517.3530408",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1145/3489517.3530408",
+      "year": 2022
+    },
+    "conf/dac/YeJJNC22": {
+      "citations": 43,
+      "cohorts": {
+        "eda": {
+          "cutoff": 43,
+          "matched": 710,
+          "rank": 33,
+          "size": 712
+        }
+      },
+      "doi": "10.1145/3489517.3530631",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1145/3489517.3530631",
+      "year": 2022
+    },
+    "conf/date/ArdeshirichamHM17": {
+      "citations": 107,
+      "cohorts": {
+        "digital": {
+          "cutoff": 87,
+          "matched": 141,
+          "rank": 5,
+          "size": 156
+        }
+      },
+      "doi": "10.23919/date.2017.7927266",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.23919/date.2017.7927266",
+      "year": 2017
+    },
+    "conf/date/GrosnitMTWWB22": {
+      "citations": 44,
+      "cohorts": {
+        "eda": {
+          "cutoff": 43,
+          "matched": 710,
+          "rank": 29,
+          "size": 712
+        }
+      },
+      "doi": "10.23919/date54114.2022.9774632",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.23919/date54114.2022.9774632",
+      "year": 2022
+    },
+    "conf/date/MaDDAJ21": {
+      "citations": 68,
+      "cohorts": {
+        "eda": {
+          "cutoff": 55,
+          "matched": 452,
+          "rank": 17,
+          "size": 452
+        }
+      },
+      "doi": "10.23919/date51398.2021.9474011",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.23919/date51398.2021.9474011",
+      "year": 2021
+    },
+    "conf/date/SettaluriH0HN20": {
+      "citations": 213,
+      "cohorts": {
+        "analog": {
+          "cutoff": 82,
+          "matched": 279,
+          "rank": 1,
+          "size": 279
+        }
+      },
+      "doi": "10.23919/date48585.2020.9116200",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.23919/date48585.2020.9116200",
+      "year": 2020
+    },
+    "conf/date/YasaeiYF21": {
+      "citations": 110,
+      "cohorts": {
+        "digital": {
+          "cutoff": 107,
+          "matched": 201,
+          "rank": 9,
+          "size": 204
+        }
+      },
+      "doi": "10.23919/date51398.2021.9474174",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.23919/date51398.2021.9474174",
+      "year": 2021
+    },
+    "conf/fpga/0022GC21": {
+      "citations": 132,
+      "cohorts": {
+        "digital": {
+          "cutoff": 107,
+          "matched": 201,
+          "rank": 8,
+          "size": 204
+        }
+      },
+      "doi": "10.1145/3431920.3439292",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1145/3431920.3439292",
+      "year": 2021
+    },
+    "conf/fpga/GuoC0LQUZC21": {
+      "citations": 90,
+      "cohorts": {
+        "eda": {
+          "cutoff": 55,
+          "matched": 452,
+          "rank": 8,
+          "size": 452
+        }
+      },
+      "doi": "10.1145/3431920.3439289",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1145/3431920.3439289",
+      "year": 2021
+    },
+    "conf/fpga/JosipovicGI18": {
+      "citations": 134,
+      "cohorts": {
+        "eda": {
+          "cutoff": 81,
+          "matched": 496,
+          "rank": 11,
+          "size": 497
+        }
+      },
+      "doi": "10.1145/3174243.3174264",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1145/3174243.3174264",
+      "year": 2018
+    },
+    "conf/fpga/SunLLLCMLF22": {
+      "citations": 103,
+      "cohorts": {
+        "ai-codesign": {
+          "cutoff": 103,
+          "matched": 212,
+          "rank": 10,
+          "size": 214
+        }
+      },
+      "doi": "10.1145/3490422.3502364",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1145/3490422.3502364",
+      "year": 2022
+    },
+    "conf/fpga/ZhouGDZSJFLLVWZ18": {
+      "citations": 121,
+      "cohorts": {
+        "eda": {
+          "cutoff": 81,
+          "matched": 496,
+          "rank": 15,
+          "size": 497
+        }
+      },
+      "doi": "10.1145/3174243.3174255",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1145/3174243.3174255",
+      "year": 2018
+    },
+    "conf/hpca/AgrawalCYJYCVJ23": {
+      "citations": 141,
+      "cohorts": {
+        "digital": {
+          "cutoff": 70,
+          "matched": 259,
+          "rank": 2,
+          "size": 261
+        }
+      },
+      "doi": "10.1109/hpca56546.2023.10070953",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/hpca56546.2023.10070953",
+      "year": 2023
+    },
+    "conf/hpca/LiuWZM22": {
+      "citations": 108,
+      "cohorts": {
+        "ai-codesign": {
+          "cutoff": 103,
+          "matched": 212,
+          "rank": 9,
+          "size": 214
+        }
+      },
+      "doi": "10.1109/hpca53966.2022.00049",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/hpca53966.2022.00049",
+      "year": 2022
+    },
+    "conf/hpca/QinSKNS0KK20": {
+      "citations": 454,
+      "cohorts": {
+        "ai-codesign": {
+          "cutoff": 140,
+          "matched": 160,
+          "rank": 1,
+          "size": 160
+        }
+      },
+      "doi": "10.1109/hpca47549.2020.00015",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/hpca47549.2020.00015",
+      "year": 2020
+    },
+    "conf/hpca/RoyT0VV19": {
+      "citations": 134,
+      "cohorts": {
+        "digital": {
+          "cutoff": 134,
+          "matched": 188,
+          "rank": 9,
+          "size": 189
+        }
+      },
+      "doi": "10.1109/hpca.2019.00052",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/hpca.2019.00052",
+      "year": 2019
+    },
+    "conf/hpca/YouSSYZZLLL23": {
+      "citations": 135,
+      "cohorts": {
+        "ai-codesign": {
+          "cutoff": 70,
+          "matched": 240,
+          "rank": 1,
+          "size": 244
+        }
+      },
+      "doi": "10.1109/hpca56546.2023.10071027",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/hpca56546.2023.10071027",
+      "year": 2023
+    },
+    "conf/iccad/AgnesinaCL20": {
+      "citations": 68,
+      "cohorts": {
+        "eda": {
+          "cutoff": 60,
+          "matched": 679,
+          "rank": 26,
+          "size": 679
+        }
+      },
+      "doi": "10.1145/3400302.3415690",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1145/3400302.3415690",
+      "year": 2020
+    },
+    "conf/iccad/BaiSZM0W21": {
+      "citations": 90,
+      "cohorts": {
+        "eda": {
+          "cutoff": 55,
+          "matched": 452,
+          "rank": 8,
+          "size": 452
+        }
+      },
+      "doi": "10.1109/iccad51958.2021.9643455",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/iccad51958.2021.9643455",
+      "year": 2021
+    },
+    "conf/iccad/ChiCWZ18": {
+      "citations": 98,
+      "cohorts": {
+        "eda": {
+          "cutoff": 81,
+          "matched": 496,
+          "rank": 19,
+          "size": 497
+        }
+      },
+      "doi": "10.1145/3240765.3240850",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1145/3240765.3240850",
+      "year": 2018
+    },
+    "conf/iccad/CongW18": {
+      "citations": 100,
+      "cohorts": {
+        "digital": {
+          "cutoff": 93,
+          "matched": 140,
+          "rank": 6,
+          "size": 143
+        },
+        "eda": {
+          "cutoff": 81,
+          "matched": 496,
+          "rank": 18,
+          "size": 497
+        }
+      },
+      "doi": "10.1145/3240765.3240838",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1145/3240765.3240838",
+      "year": 2018
+    },
+    "conf/iccad/FangLLZXWZX23": {
+      "citations": 48,
+      "cohorts": {
+        "eda": {
+          "cutoff": 40,
+          "matched": 759,
+          "rank": 25,
+          "size": 762
+        }
+      },
+      "doi": "10.1109/iccad57390.2023.10323951",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/iccad57390.2023.10323951",
+      "year": 2023
+    },
+    "conf/iccad/FuZYLYLWL23": {
+      "citations": 123,
+      "cohorts": {
+        "ai-codesign": {
+          "cutoff": 70,
+          "matched": 240,
+          "rank": 3,
+          "size": 244
+        },
+        "eda": {
+          "cutoff": 40,
+          "matched": 759,
+          "rank": 4,
+          "size": 762
+        }
+      },
+      "doi": "10.1109/iccad57390.2023.10323953",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/iccad57390.2023.10323953",
+      "year": 2023
+    },
+    "conf/iccad/GuoHL20": {
+      "citations": 60,
+      "cohorts": {
+        "eda": {
+          "cutoff": 60,
+          "matched": 679,
+          "rank": 33,
+          "size": 679
+        }
+      },
+      "doi": "10.1145/3400302.3415631",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1145/3400302.3415631",
+      "year": 2020
+    },
+    "conf/iccad/GuoP18": {
+      "citations": 130,
+      "cohorts": {
+        "eda": {
+          "cutoff": 81,
+          "matched": 496,
+          "rank": 13,
+          "size": 497
+        }
+      },
+      "doi": "10.1145/3240765.3240862",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1145/3240765.3240862",
+      "year": 2018
+    },
+    "conf/iccad/GuptaIR18": {
+      "citations": 163,
+      "cohorts": {
+        "eda": {
+          "cutoff": 81,
+          "matched": 496,
+          "rank": 9,
+          "size": 497
+        }
+      },
+      "doi": "10.1145/3240765.3240811",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1145/3240765.3240811",
+      "year": 2018
+    },
+    "conf/iccad/HuDUZ21": {
+      "citations": 78,
+      "cohorts": {
+        "eda": {
+          "cutoff": 55,
+          "matched": 452,
+          "rank": 13,
+          "size": 452
+        }
+      },
+      "doi": "10.1109/iccad51958.2021.9643582",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/iccad51958.2021.9643582",
+      "year": 2021
+    },
+    "conf/iccad/IzraelevitzKLLW17": {
+      "citations": 158,
+      "cohorts": {
+        "eda": {
+          "cutoff": 61,
+          "matched": 414,
+          "rank": 2,
+          "size": 419
+        }
+      },
+      "doi": "10.1109/iccad.2017.8203780",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/iccad.2017.8203780",
+      "year": 2017
+    },
+    "conf/iccad/KaoK20": {
+      "citations": 100,
+      "cohorts": {
+        "eda": {
+          "cutoff": 60,
+          "matched": 679,
+          "rank": 11,
+          "size": 679
+        }
+      },
+      "doi": "10.1145/3400302.3415639",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1145/3400302.3415639",
+      "year": 2020
+    },
+    "conf/iccad/LaeuferKKBS18": {
+      "citations": 146,
+      "cohorts": {
+        "eda": {
+          "cutoff": 81,
+          "matched": 496,
+          "rank": 10,
+          "size": 497
+        }
+      },
+      "doi": "10.1145/3240765.3240842",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1145/3240765.3240842",
+      "year": 2018
+    },
+    "conf/iccad/LiC23": {
+      "citations": 40,
+      "cohorts": {
+        "eda": {
+          "cutoff": 40,
+          "matched": 759,
+          "rank": 35,
+          "size": 762
+        }
+      },
+      "doi": "10.1109/iccad57390.2023.10323720",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/iccad57390.2023.10323720",
+      "year": 2023
+    },
+    "conf/iccad/LiL0ZL22": {
+      "citations": 46,
+      "cohorts": {
+        "eda": {
+          "cutoff": 43,
+          "matched": 710,
+          "rank": 23,
+          "size": 712
+        }
+      },
+      "doi": "10.1145/3508352.3549380",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1145/3508352.3549380",
+      "year": 2022
+    },
+    "conf/iccad/LiuPKR23": {
+      "citations": 234,
+      "cohorts": {
+        "eda": {
+          "cutoff": 40,
+          "matched": 759,
+          "rank": 1,
+          "size": 762
+        }
+      },
+      "doi": "10.1109/iccad57390.2023.10323812",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/iccad57390.2023.10323812",
+      "year": 2023
+    },
+    "conf/iccad/LiuWLX17": {
+      "citations": 181,
+      "cohorts": {
+        "eda": {
+          "cutoff": 61,
+          "matched": 414,
+          "rank": 1,
+          "size": 419
+        }
+      },
+      "doi": "10.1109/iccad.2017.8203770",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/iccad.2017.8203770",
+      "year": 2017
+    },
+    "conf/iccad/MantovaniGGPZCP20": {
+      "citations": 84,
+      "cohorts": {
+        "eda": {
+          "cutoff": 60,
+          "matched": 679,
+          "rank": 14,
+          "size": 679
+        }
+      },
+      "doi": "10.1145/3400302.3415753",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1145/3400302.3415753",
+      "year": 2020
+    },
+    "conf/iccad/MaoYWWSNCLC17": {
+      "citations": 84,
+      "cohorts": {
+        "eda": {
+          "cutoff": 61,
+          "matched": 414,
+          "rank": 13,
+          "size": 419
+        }
+      },
+      "doi": "10.1109/iccad.2017.8203852",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/iccad.2017.8203852",
+      "year": 2017
+    },
+    "conf/iccad/MassadGT17": {
+      "citations": 75,
+      "cohorts": {
+        "eda": {
+          "cutoff": 61,
+          "matched": 414,
+          "rank": 15,
+          "size": 419
+        }
+      },
+      "doi": "10.1109/iccad.2017.8203757",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/iccad.2017.8203757",
+      "year": 2017
+    },
+    "conf/iccad/MrazekVSHS19": {
+      "citations": 123,
+      "cohorts": {
+        "eda": {
+          "cutoff": 76,
+          "matched": 423,
+          "rank": 11,
+          "size": 423
+        }
+      },
+      "doi": "10.1109/iccad45719.2019.8942068",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/iccad45719.2019.8942068",
+      "year": 2019
+    },
+    "conf/iccad/NardiA17": {
+      "citations": 61,
+      "cohorts": {
+        "eda": {
+          "cutoff": 61,
+          "matched": 414,
+          "rank": 20,
+          "size": 419
+        }
+      },
+      "doi": "10.1109/iccad.2017.8203886",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/iccad.2017.8203886",
+      "year": 2017
+    },
+    "conf/iccad/SarkarLFWH23": {
+      "citations": 56,
+      "cohorts": {
+        "eda": {
+          "cutoff": 40,
+          "matched": 759,
+          "rank": 18,
+          "size": 762
+        }
+      },
+      "doi": "10.1109/iccad57390.2023.10323651",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/iccad57390.2023.10323651",
+      "year": 2023
+    },
+    "conf/iccad/ShiPKLLHZYCX23": {
+      "citations": 54,
+      "cohorts": {
+        "eda": {
+          "cutoff": 40,
+          "matched": 759,
+          "rank": 21,
+          "size": 762
+        }
+      },
+      "doi": "10.1109/iccad57390.2023.10323798",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/iccad57390.2023.10323798",
+      "year": 2023
+    },
+    "conf/iccad/SohrabizadehBSC23": {
+      "citations": 40,
+      "cohorts": {
+        "eda": {
+          "cutoff": 40,
+          "matched": 759,
+          "rank": 35,
+          "size": 762
+        }
+      },
+      "doi": "10.1109/iccad57390.2023.10323853",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/iccad57390.2023.10323853",
+      "year": 2023
+    },
+    "conf/iccad/Stow0SL17": {
+      "citations": 111,
+      "cohorts": {
+        "eda": {
+          "cutoff": 61,
+          "matched": 414,
+          "rank": 7,
+          "size": 419
+        }
+      },
+      "doi": "10.1109/iccad.2017.8203849",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/iccad.2017.8203849",
+      "year": 2017
+    },
+    "conf/iccad/SunHV23": {
+      "citations": 42,
+      "cohorts": {
+        "eda": {
+          "cutoff": 40,
+          "matched": 759,
+          "rank": 31,
+          "size": 762
+        }
+      },
+      "doi": "10.1109/iccad57390.2023.10323763",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/iccad57390.2023.10323763",
+      "year": 2023
+    },
+    "conf/iccad/TanC20": {
+      "citations": 87,
+      "cohorts": {
+        "eda": {
+          "cutoff": 60,
+          "matched": 679,
+          "rank": 13,
+          "size": 679
+        }
+      },
+      "doi": "10.1145/3400302.3415620",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1145/3400302.3415620",
+      "year": 2020
+    },
+    "conf/iccad/VashishthaVC17": {
+      "citations": 114,
+      "cohorts": {
+        "eda": {
+          "cutoff": 61,
+          "matched": 414,
+          "rank": 5,
+          "size": 419
+        }
+      },
+      "doi": "10.1109/iccad.2017.8203889",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/iccad.2017.8203889",
+      "year": 2017
+    },
+    "conf/iccad/VenkatesanSWCDF19": {
+      "citations": 125,
+      "cohorts": {
+        "eda": {
+          "cutoff": 76,
+          "matched": 423,
+          "rank": 10,
+          "size": 423
+        }
+      },
+      "doi": "10.1109/iccad45719.2019.8942127",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/iccad45719.2019.8942127",
+      "year": 2019
+    },
+    "conf/iccad/WangZSSL23": {
+      "citations": 59,
+      "cohorts": {
+        "eda": {
+          "cutoff": 40,
+          "matched": 759,
+          "rank": 15,
+          "size": 762
+        }
+      },
+      "doi": "10.1109/iccad57390.2023.10323725",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/iccad57390.2023.10323725",
+      "year": 2023
+    },
+    "conf/iccad/WuES19": {
+      "citations": 237,
+      "cohorts": {
+        "eda": {
+          "cutoff": 76,
+          "matched": 423,
+          "rank": 2,
+          "size": 423
+        }
+      },
+      "doi": "10.1109/iccad45719.2019.8942149",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/iccad45719.2019.8942149",
+      "year": 2019
+    },
+    "conf/iccad/XieHFRFCC18": {
+      "citations": 213,
+      "cohorts": {
+        "eda": {
+          "cutoff": 81,
+          "matched": 496,
+          "rank": 6,
+          "size": 497
+        }
+      },
+      "doi": "10.1145/3240765.3240843",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1145/3240765.3240843",
+      "year": 2018
+    },
+    "conf/iccad/XuZLLLTSP19": {
+      "citations": 92,
+      "cohorts": {
+        "eda": {
+          "cutoff": 76,
+          "matched": 423,
+          "rank": 17,
+          "size": 423
+        }
+      },
+      "doi": "10.1109/iccad45719.2019.8942060",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/iccad45719.2019.8942060",
+      "year": 2019
+    },
+    "conf/iccad/YangYLC20": {
+      "citations": 82,
+      "cohorts": {
+        "eda": {
+          "cutoff": 60,
+          "matched": 679,
+          "rank": 15,
+          "size": 679
+        }
+      },
+      "doi": "10.1145/3400302.3415640",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1145/3400302.3415640",
+      "year": 2020
+    },
+    "conf/iccad/ZeitouniDAS0JS17": {
+      "citations": 75,
+      "cohorts": {
+        "eda": {
+          "cutoff": 61,
+          "matched": 414,
+          "rank": 15,
+          "size": 419
+        }
+      },
+      "doi": "10.1109/iccad.2017.8203803",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/iccad.2017.8203803",
+      "year": 2017
+    },
+    "conf/iccad/ZhangWZLXHC18": {
+      "citations": 320,
+      "cohorts": {
+        "ai-codesign": {
+          "cutoff": 269,
+          "matched": 81,
+          "rank": 2,
+          "size": 82
+        },
+        "digital": {
+          "cutoff": 93,
+          "matched": 140,
+          "rank": 2,
+          "size": 143
+        },
+        "eda": {
+          "cutoff": 81,
+          "matched": 496,
+          "rank": 4,
+          "size": 497
+        }
+      },
+      "doi": "10.1145/3240765.3240801",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1145/3240765.3240801",
+      "year": 2018
+    },
+    "conf/iccad/ZhaoFSZLH17": {
+      "citations": 104,
+      "cohorts": {
+        "eda": {
+          "cutoff": 61,
+          "matched": 414,
+          "rank": 9,
+          "size": 419
+        }
+      },
+      "doi": "10.1109/iccad.2017.8203809",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/iccad.2017.8203809",
+      "year": 2017
+    },
+    "conf/iccad/ZhouJK17": {
+      "citations": 113,
+      "cohorts": {
+        "eda": {
+          "cutoff": 61,
+          "matched": 414,
+          "rank": 6,
+          "size": 419
+        }
+      },
+      "doi": "10.1109/iccad.2017.8203759",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/iccad.2017.8203759",
+      "year": 2017
+    },
+    "conf/isca/EckertWWSISBD18": {
+      "citations": 318,
+      "cohorts": {
+        "ai-codesign": {
+          "cutoff": 269,
+          "matched": 81,
+          "rank": 3,
+          "size": 82
+        }
+      },
+      "doi": "10.1109/isca.2018.00040",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/isca.2018.00040",
+      "year": 2018
+    },
+    "conf/isca/FowersOPMLLAHAG18": {
+      "citations": 420,
+      "cohorts": {
+        "ai-codesign": {
+          "cutoff": 269,
+          "matched": 81,
+          "rank": 1,
+          "size": 82
+        }
+      },
+      "doi": "10.1109/isca.2018.00012",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/isca.2018.00012",
+      "year": 2018
+    },
+    "conf/isca/Ham0SKCJL21": {
+      "citations": 189,
+      "cohorts": {
+        "ai-codesign": {
+          "cutoff": 154,
+          "matched": 168,
+          "rank": 4,
+          "size": 168
+        }
+      },
+      "doi": "10.1109/isca52012.2021.00060",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/isca52012.2021.00060",
+      "year": 2021
+    },
+    "conf/isca/JouppiYPPABBBBB17": {
+      "citations": 3334,
+      "cohorts": {
+        "digital": {
+          "cutoff": 87,
+          "matched": 141,
+          "rank": 1,
+          "size": 156
+        }
+      },
+      "doi": "10.1145/3079856.3080246",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1145/3079856.3080246",
+      "year": 2017
+    },
+    "conf/isca/KarandikarMKBAL18": {
+      "citations": 214,
+      "cohorts": {
+        "digital": {
+          "cutoff": 93,
+          "matched": 140,
+          "rank": 3,
+          "size": 143
+        }
+      },
+      "doi": "10.1109/isca.2018.00014",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/isca.2018.00014",
+      "year": 2018
+    },
+    "conf/iscas/ChangC17": {
+      "citations": 87,
+      "cohorts": {
+        "digital": {
+          "cutoff": 87,
+          "matched": 141,
+          "rank": 7,
+          "size": 156
+        }
+      },
+      "doi": "10.1109/iscas.2017.8050816",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/iscas.2017.8050816",
+      "year": 2017
+    },
+    "conf/isscc/0001SESKLWC20": {
+      "citations": 283,
+      "cohorts": {
+        "ai-codesign": {
+          "cutoff": 140,
+          "matched": 160,
+          "rank": 3,
+          "size": 160
+        },
+        "digital": {
+          "cutoff": 139,
+          "matched": 198,
+          "rank": 4,
+          "size": 204
+        }
+      },
+      "doi": "10.1109/isscc19947.2020.9062985",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/isscc19947.2020.9062985",
+      "year": 2020
+    },
+    "conf/isscc/AliCPYYAGLWCENT20": {
+      "citations": 82,
+      "cohorts": {
+        "analog": {
+          "cutoff": 82,
+          "matched": 279,
+          "rank": 11,
+          "size": 279
+        }
+      },
+      "doi": "10.1109/isscc19947.2020.9062925",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/isscc19947.2020.9062925",
+      "year": 2020
+    },
+    "conf/isscc/CaiBHZCGTLSWYS23": {
+      "citations": 102,
+      "cohorts": {
+        "ai-codesign": {
+          "cutoff": 70,
+          "matched": 240,
+          "rank": 6,
+          "size": 244
+        },
+        "digital": {
+          "cutoff": 70,
+          "matched": 259,
+          "rank": 5,
+          "size": 261
+        }
+      },
+      "doi": "10.1109/isscc42615.2023.10067339",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/isscc42615.2023.10067339",
+      "year": 2023
+    },
+    "conf/isscc/ChenCG21": {
+      "citations": 107,
+      "cohorts": {
+        "digital": {
+          "cutoff": 107,
+          "matched": 201,
+          "rank": 10,
+          "size": 204
+        }
+      },
+      "doi": "10.1109/isscc42613.2021.9366045",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/isscc42613.2021.9366045",
+      "year": 2021
+    },
+    "conf/isscc/ChenWZCWZWRSJMYH23": {
+      "citations": 91,
+      "cohorts": {
+        "analog": {
+          "cutoff": 48,
+          "matched": 241,
+          "rank": 2,
+          "size": 242
+        },
+        "digital": {
+          "cutoff": 70,
+          "matched": 259,
+          "rank": 6,
+          "size": 261
+        }
+      },
+      "doi": "10.1109/isscc42615.2023.10067289",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/isscc42615.2023.10067289",
+      "year": 2023
+    },
+    "conf/isscc/ChihLFSLNCLLMZS21": {
+      "citations": 402,
+      "cohorts": {
+        "ai-codesign": {
+          "cutoff": 154,
+          "matched": 168,
+          "rank": 1,
+          "size": 168
+        },
+        "digital": {
+          "cutoff": 107,
+          "matched": 201,
+          "rank": 1,
+          "size": 204
+        }
+      },
+      "doi": "10.1109/isscc42613.2021.9365766",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/isscc42613.2021.9365766",
+      "year": 2021
+    },
+    "conf/isscc/ChouLTLCCCC18": {
+      "citations": 93,
+      "cohorts": {
+        "digital": {
+          "cutoff": 93,
+          "matched": 140,
+          "rank": 7,
+          "size": 143
+        }
+      },
+      "doi": "10.1109/isscc.2018.8310392",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/isscc.2018.8310392",
+      "year": 2018
+    },
+    "conf/isscc/DartizioTCBLRCBSLL23": {
+      "citations": 48,
+      "cohorts": {
+        "analog": {
+          "cutoff": 48,
+          "matched": 241,
+          "rank": 12,
+          "size": 242
+        }
+      },
+      "doi": "10.1109/isscc42615.2023.10067719",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/isscc42615.2023.10067719",
+      "year": 2023
+    },
+    "conf/isscc/FrenkelI22": {
+      "citations": 168,
+      "cohorts": {
+        "ai-codesign": {
+          "cutoff": 103,
+          "matched": 212,
+          "rank": 1,
+          "size": 214
+        }
+      },
+      "doi": "10.1109/isscc42614.2022.9731734",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/isscc42614.2022.9731734",
+      "year": 2022
+    },
+    "conf/isscc/FujiwaraMZCNCHS22": {
+      "citations": 244,
+      "cohorts": {
+        "digital": {
+          "cutoff": 112,
+          "matched": 220,
+          "rank": 1,
+          "size": 221
+        }
+      },
+      "doi": "10.1109/isscc42614.2022.9731754",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/isscc42614.2022.9731754",
+      "year": 2022
+    },
+    "conf/isscc/GuoCMM21": {
+      "citations": 83,
+      "cohorts": {
+        "analog": {
+          "cutoff": 75,
+          "matched": 249,
+          "rank": 10,
+          "size": 249
+        }
+      },
+      "doi": "10.1109/isscc42613.2021.9365761",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/isscc42613.2021.9365761",
+      "year": 2021
+    },
+    "conf/isscc/GuoSCDPLZRXDGZZKXWCSY23": {
+      "citations": 132,
+      "cohorts": {
+        "ai-codesign": {
+          "cutoff": 70,
+          "matched": 240,
+          "rank": 2,
+          "size": 244
+        },
+        "digital": {
+          "cutoff": 70,
+          "matched": 259,
+          "rank": 3,
+          "size": 261
+        }
+      },
+      "doi": "10.1109/isscc42615.2023.10067260",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/isscc42615.2023.10067260",
+      "year": 2023
+    },
+    "conf/isscc/HuangWHKLJHCCLLTHCCC23": {
+      "citations": 84,
+      "cohorts": {
+        "digital": {
+          "cutoff": 70,
+          "matched": 259,
+          "rank": 9,
+          "size": 261
+        }
+      },
+      "doi": "10.1109/isscc42615.2023.10067610",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/isscc42615.2023.10067610",
+      "year": 2023
+    },
+    "conf/isscc/HungHHCWSKLLHTC22": {
+      "citations": 130,
+      "cohorts": {
+        "digital": {
+          "cutoff": 112,
+          "matched": 220,
+          "rank": 7,
+          "size": 221
+        }
+      },
+      "doi": "10.1109/isscc42614.2022.9731715",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/isscc42614.2022.9731715",
+      "year": 2022
+    },
+    "conf/isscc/JiaOTVPLV21": {
+      "citations": 159,
+      "cohorts": {
+        "ai-codesign": {
+          "cutoff": 154,
+          "matched": 168,
+          "rank": 7,
+          "size": 168
+        }
+      },
+      "doi": "10.1109/isscc42613.2021.9365788",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/isscc42613.2021.9365788",
+      "year": 2021
+    },
+    "conf/isscc/KhwaCJHLWCYLC22": {
+      "citations": 123,
+      "cohorts": {
+        "digital": {
+          "cutoff": 112,
+          "matched": 220,
+          "rank": 9,
+          "size": 221
+        }
+      },
+      "doi": "10.1109/isscc42614.2022.9731670",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/isscc42614.2022.9731670",
+      "year": 2022
+    },
+    "conf/isscc/LeeKKSKY18": {
+      "citations": 269,
+      "cohorts": {
+        "ai-codesign": {
+          "cutoff": 269,
+          "matched": 81,
+          "rank": 4,
+          "size": 82
+        }
+      },
+      "doi": "10.1109/isscc.2018.8310262",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/isscc.2018.8310262",
+      "year": 2018
+    },
+    "conf/isscc/LeeKOPHKHPKKJKK22": {
+      "citations": 144,
+      "cohorts": {
+        "ai-codesign": {
+          "cutoff": 103,
+          "matched": 212,
+          "rank": 4,
+          "size": 214
+        }
+      },
+      "doi": "10.1109/isscc42614.2022.9731711",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/isscc42614.2022.9731711",
+      "year": 2022
+    },
+    "conf/isscc/LinLTTL19": {
+      "citations": 90,
+      "cohorts": {
+        "analog": {
+          "cutoff": 79,
+          "matched": 259,
+          "rank": 3,
+          "size": 259
+        }
+      },
+      "doi": "10.1109/isscc.2019.8662299",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/isscc.2019.8662299",
+      "year": 2019
+    },
+    "conf/isscc/LiuH17": {
+      "citations": 132,
+      "cohorts": {
+        "analog": {
+          "cutoff": 102,
+          "matched": 249,
+          "rank": 4,
+          "size": 249
+        }
+      },
+      "doi": "10.1109/isscc.2017.7870463",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/isscc.2017.7870463",
+      "year": 2017
+    },
+    "conf/isscc/LiuLZWZJTCLL23": {
+      "citations": 102,
+      "cohorts": {
+        "ai-codesign": {
+          "cutoff": 70,
+          "matched": 240,
+          "rank": 6,
+          "size": 244
+        }
+      },
+      "doi": "10.1109/isscc42615.2023.10067360",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/isscc42615.2023.10067360",
+      "year": 2023
+    },
+    "conf/isscc/MishraTHHLRSMRT21": {
+      "citations": 75,
+      "cohorts": {
+        "analog": {
+          "cutoff": 75,
+          "matched": 249,
+          "rank": 12,
+          "size": 249
+        }
+      },
+      "doi": "10.1109/isscc42613.2021.9365929",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/isscc42613.2021.9365929",
+      "year": 2021
+    },
+    "conf/isscc/MoriZLLHCHTLWACFWCCLC23": {
+      "citations": 117,
+      "cohorts": {
+        "digital": {
+          "cutoff": 70,
+          "matched": 259,
+          "rank": 4,
+          "size": 261
+        }
+      },
+      "doi": "10.1109/isscc42615.2023.10067555",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/isscc42615.2023.10067555",
+      "year": 2023
+    },
+    "conf/isscc/ParkACENGLKLKRSACZWTCPHA23": {
+      "citations": 65,
+      "cohorts": {
+        "analog": {
+          "cutoff": 48,
+          "matched": 241,
+          "rank": 3,
+          "size": 242
+        }
+      },
+      "doi": "10.1109/isscc42615.2023.10067613",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/isscc42615.2023.10067613",
+      "year": 2023
+    },
+    "conf/isscc/SegalLKKCLGSROF22": {
+      "citations": 94,
+      "cohorts": {
+        "analog": {
+          "cutoff": 69,
+          "matched": 260,
+          "rank": 8,
+          "size": 260
+        }
+      },
+      "doi": "10.1109/isscc42614.2022.9731794",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/isscc42614.2022.9731794",
+      "year": 2022
+    },
+    "conf/isscc/SiTHSLWLWLCZSWL20": {
+      "citations": 198,
+      "cohorts": {
+        "digital": {
+          "cutoff": 139,
+          "matched": 198,
+          "rank": 5,
+          "size": 204
+        }
+      },
+      "doi": "10.1109/isscc19947.2020.9062995",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/isscc19947.2020.9062995",
+      "year": 2020
+    },
+    "conf/isscc/SuSCCHTLLLWZJHL20": {
+      "citations": 162,
+      "cohorts": {
+        "digital": {
+          "cutoff": 139,
+          "matched": 198,
+          "rank": 7,
+          "size": 204
+        }
+      },
+      "doi": "10.1109/isscc19947.2020.9062949",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/isscc19947.2020.9062949",
+      "year": 2020
+    },
+    "conf/isscc/TambeZHJWZSLGSCRBW23": {
+      "citations": 70,
+      "cohorts": {
+        "ai-codesign": {
+          "cutoff": 70,
+          "matched": 240,
+          "rank": 12,
+          "size": 244
+        }
+      },
+      "doi": "10.1109/isscc42615.2023.10067817",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/isscc42615.2023.10067817",
+      "year": 2023
+    },
+    "conf/isscc/Tu0WLDKLWXY22": {
+      "citations": 147,
+      "cohorts": {
+        "ai-codesign": {
+          "cutoff": 103,
+          "matched": 212,
+          "rank": 3,
+          "size": 214
+        }
+      },
+      "doi": "10.1109/isscc42614.2022.9731762",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/isscc42614.2022.9731762",
+      "year": 2022
+    },
+    "conf/isscc/WuSCHRCWCLHLSCL22": {
+      "citations": 138,
+      "cohorts": {
+        "digital": {
+          "cutoff": 112,
+          "matched": 220,
+          "rank": 6,
+          "size": 221
+        }
+      },
+      "doi": "10.1109/isscc42614.2022.9731681",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/isscc42614.2022.9731681",
+      "year": 2022
+    },
+    "conf/isscc/XueCLLLLWWCCHKW19": {
+      "citations": 228,
+      "cohorts": {
+        "digital": {
+          "cutoff": 134,
+          "matched": 188,
+          "rank": 3,
+          "size": 189
+        }
+      },
+      "doi": "10.1109/isscc.2019.8662395",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/isscc.2019.8662395",
+      "year": 2019
+    },
+    "conf/isscc/XueHKHHCCLJSKLL21": {
+      "citations": 150,
+      "cohorts": {
+        "digital": {
+          "cutoff": 107,
+          "matched": 201,
+          "rank": 7,
+          "size": 204
+        }
+      },
+      "doi": "10.1109/isscc42613.2021.9365769",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/isscc42613.2021.9365769",
+      "year": 2021
+    },
+    "conf/isscc/XueHLCKWLWHWCHC20": {
+      "citations": 186,
+      "cohorts": {
+        "digital": {
+          "cutoff": 139,
+          "matched": 198,
+          "rank": 6,
+          "size": 204
+        }
+      },
+      "doi": "10.1109/isscc19947.2020.9063078",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/isscc19947.2020.9063078",
+      "year": 2020
+    },
+    "conf/isscc/YanHYLZYMYYLCH22": {
+      "citations": 164,
+      "cohorts": {
+        "analog": {
+          "cutoff": 69,
+          "matched": 260,
+          "rank": 1,
+          "size": 260
+        },
+        "digital": {
+          "cutoff": 112,
+          "matched": 220,
+          "rank": 2,
+          "size": 221
+        }
+      },
+      "doi": "10.1109/isscc42614.2022.9731545",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/isscc42614.2022.9731545",
+      "year": 2022
+    },
+    "conf/isscc/YangCYMM19": {
+      "citations": 90,
+      "cohorts": {
+        "analog": {
+          "cutoff": 79,
+          "matched": 259,
+          "rank": 3,
+          "size": 259
+        }
+      },
+      "doi": "10.1109/isscc.2019.8662364",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/isscc.2019.8662364",
+      "year": 2019
+    },
+    "conf/micro/GondimallaCTV19": {
+      "citations": 260,
+      "cohorts": {
+        "ai-codesign": {
+          "cutoff": 239,
+          "matched": 121,
+          "rank": 5,
+          "size": 121
+        }
+      },
+      "doi": "10.1145/3352460.3358291",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1145/3352460.3358291",
+      "year": 2019
+    },
+    "conf/micro/HeSKJK0TV20": {
+      "citations": 209,
+      "cohorts": {
+        "ai-codesign": {
+          "cutoff": 140,
+          "matched": 160,
+          "rank": 5,
+          "size": 160
+        }
+      },
+      "doi": "10.1109/micro50266.2020.00040",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/micro50266.2020.00040",
+      "year": 2020
+    },
+    "conf/micro/XuYTCCGJLLLLLLT22": {
+      "citations": 116,
+      "cohorts": {
+        "digital": {
+          "cutoff": 112,
+          "matched": 220,
+          "rank": 10,
+          "size": 221
+        }
+      },
+      "doi": "10.1109/micro56248.2022.00080",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/micro56248.2022.00080",
+      "year": 2022
+    },
+    "conf/micro/ZhuZG019": {
+      "citations": 143,
+      "cohorts": {
+        "digital": {
+          "cutoff": 134,
+          "matched": 188,
+          "rank": 8,
+          "size": 189
+        }
+      },
+      "doi": "10.1145/3352460.3358269",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1145/3352460.3358269",
+      "year": 2019
+    },
+    "conf/sc/AliP0S20": {
+      "citations": 186,
+      "cohorts": {
+        "ai-arch-opt": {
+          "cutoff": 186,
+          "matched": 48,
+          "rank": 2,
+          "size": 53
+        }
+      },
+      "doi": "10.1109/sc41405.2020.00073",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/sc41405.2020.00073",
+      "year": 2020
+    },
+    "conf/sc/RajbhandariRRH20": {
+      "citations": 833,
+      "cohorts": {
+        "ai-arch-opt": {
+          "cutoff": 186,
+          "matched": 48,
+          "rank": 1,
+          "size": 53
+        }
+      },
+      "doi": "10.1109/sc41405.2020.00024",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/sc41405.2020.00024",
+      "year": 2020
+    },
+    "conf/sosp/KwonLZ0ZY0ZS23": {
+      "citations": 2358,
+      "cohorts": {
+        "ai-arch-opt": {
+          "cutoff": 104,
+          "matched": 64,
+          "rank": 1,
+          "size": 71
+        }
+      },
+      "doi": "10.1145/3600006.3613165",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1145/3600006.3613165",
+      "year": 2023
+    },
+    "doi:10.1038/s41928-021-00622-9": {
+      "citations": 153,
+      "cohorts": {
+        "digital": {
+          "cutoff": 107,
+          "matched": 201,
+          "rank": 6,
+          "size": 204
+        }
+      },
+      "doi": "10.1038/s41928-021-00622-9",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1038/s41928-021-00622-9",
+      "year": 2021
+    },
+    "doi:10.1038/s41928-023-00939-7": {
+      "citations": 123,
+      "cohorts": {
+        "ai-codesign": {
+          "cutoff": 70,
+          "matched": 240,
+          "rank": 3,
+          "size": 244
+        }
+      },
+      "doi": "10.1038/s41928-023-00939-7",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1038/s41928-023-00939-7",
+      "year": 2023
+    },
+    "journals/jssc/AdorniSB20": {
+      "citations": 101,
+      "cohorts": {
+        "analog": {
+          "cutoff": 82,
+          "matched": 279,
+          "rank": 6,
+          "size": 279
+        }
+      },
+      "doi": "10.1109/jssc.2019.2948820",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2019.2948820",
+      "year": 2020
+    },
+    "journals/jssc/AliDBBDMPP20": {
+      "citations": 161,
+      "cohorts": {
+        "analog": {
+          "cutoff": 82,
+          "matched": 279,
+          "rank": 2,
+          "size": 279
+        }
+      },
+      "doi": "10.1109/jssc.2020.3023882",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2020.3023882",
+      "year": 2020
+    },
+    "journals/jssc/ChandrakumarM18": {
+      "citations": 137,
+      "cohorts": {
+        "analog": {
+          "cutoff": 90,
+          "matched": 305,
+          "rank": 2,
+          "size": 306
+        }
+      },
+      "doi": "10.1109/jssc.2018.2876468",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2018.2876468",
+      "year": 2018
+    },
+    "journals/jssc/ChenPHO21": {
+      "citations": 165,
+      "cohorts": {
+        "analog": {
+          "cutoff": 75,
+          "matched": 249,
+          "rank": 2,
+          "size": 249
+        }
+      },
+      "doi": "10.1109/jssc.2020.3033467",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2020.3033467",
+      "year": 2021
+    },
+    "journals/jssc/DartizioTCBRCSLL23": {
+      "citations": 59,
+      "cohorts": {
+        "analog": {
+          "cutoff": 48,
+          "matched": 241,
+          "rank": 6,
+          "size": 242
+        }
+      },
+      "doi": "10.1109/jssc.2023.3311681",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2023.3311681",
+      "year": 2023
+    },
+    "journals/jssc/DevarajanSKPSBR17": {
+      "citations": 207,
+      "cohorts": {
+        "analog": {
+          "cutoff": 102,
+          "matched": 249,
+          "rank": 1,
+          "size": 249
+        }
+      },
+      "doi": "10.1109/jssc.2017.2747758",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2017.2747758",
+      "year": 2017
+    },
+    "journals/jssc/DjekicFLOA18": {
+      "citations": 103,
+      "cohorts": {
+        "analog": {
+          "cutoff": 90,
+          "matched": 305,
+          "rank": 8,
+          "size": 306
+        }
+      },
+      "doi": "10.1109/jssc.2018.2820701",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2018.2820701",
+      "year": 2018
+    },
+    "journals/jssc/DorigoMGMWSHKRP18": {
+      "citations": 97,
+      "cohorts": {
+        "analog": {
+          "cutoff": 90,
+          "matched": 305,
+          "rank": 10,
+          "size": 306
+        }
+      },
+      "doi": "10.1109/jssc.2018.2873180",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2018.2873180",
+      "year": 2018
+    },
+    "journals/jssc/DuongNKSKYLBP17": {
+      "citations": 112,
+      "cohorts": {
+        "analog": {
+          "cutoff": 102,
+          "matched": 249,
+          "rank": 9,
+          "size": 249
+        }
+      },
+      "doi": "10.1109/jssc.2017.2717922",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2017.2717922",
+      "year": 2017
+    },
+    "journals/jssc/ElandKGVM21": {
+      "citations": 81,
+      "cohorts": {
+        "analog": {
+          "cutoff": 75,
+          "matched": 249,
+          "rank": 11,
+          "size": 249
+        }
+      },
+      "doi": "10.1109/jssc.2020.3044896",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2020.3044896",
+      "year": 2021
+    },
+    "journals/jssc/FranceschinAPBB20": {
+      "citations": 82,
+      "cohorts": {
+        "analog": {
+          "cutoff": 82,
+          "matched": 279,
+          "rank": 11,
+          "size": 279
+        }
+      },
+      "doi": "10.1109/jssc.2020.2987702",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2020.2987702",
+      "year": 2020
+    },
+    "journals/jssc/FransSZUIKEHPAB17": {
+      "citations": 152,
+      "cohorts": {
+        "analog": {
+          "cutoff": 102,
+          "matched": 249,
+          "rank": 2,
+          "size": 249
+        }
+      },
+      "doi": "10.1109/jssc.2016.2632300",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2016.2632300",
+      "year": 2017
+    },
+    "journals/jssc/GonenSQVM17": {
+      "citations": 117,
+      "cohorts": {
+        "analog": {
+          "cutoff": 102,
+          "matched": 249,
+          "rank": 8,
+          "size": 249
+        }
+      },
+      "doi": "10.1109/jssc.2017.2669022",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2017.2669022",
+      "year": 2017
+    },
+    "journals/jssc/GuoMSWM20": {
+      "citations": 82,
+      "cohorts": {
+        "analog": {
+          "cutoff": 82,
+          "matched": 279,
+          "rank": 11,
+          "size": 279
+        }
+      },
+      "doi": "10.1109/jssc.2019.2945298",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2019.2945298",
+      "year": 2020
+    },
+    "journals/jssc/Harpe19": {
+      "citations": 83,
+      "cohorts": {
+        "analog": {
+          "cutoff": 79,
+          "matched": 259,
+          "rank": 11,
+          "size": 259
+        }
+      },
+      "doi": "10.1109/jssc.2018.2878830",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2018.2878830",
+      "year": 2019
+    },
+    "journals/jssc/HuangLUM18": {
+      "citations": 112,
+      "cohorts": {
+        "analog": {
+          "cutoff": 90,
+          "matched": 305,
+          "rank": 5,
+          "size": 306
+        }
+      },
+      "doi": "10.1109/jssc.2017.2751512",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2017.2751512",
+      "year": 2018
+    },
+    "journals/jssc/HuangXEC17": {
+      "citations": 106,
+      "cohorts": {
+        "analog": {
+          "cutoff": 102,
+          "matched": 249,
+          "rank": 11,
+          "size": 249
+        }
+      },
+      "doi": "10.1109/jssc.2017.2732731",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2017.2732731",
+      "year": 2017
+    },
+    "journals/jssc/HungWHHCSKLLHTC23": {
+      "citations": 75,
+      "cohorts": {
+        "digital": {
+          "cutoff": 70,
+          "matched": 259,
+          "rank": 11,
+          "size": 261
+        }
+      },
+      "doi": "10.1109/jssc.2022.3200515",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2022.3200515",
+      "year": 2023
+    },
+    "journals/jssc/HwangPLSC22": {
+      "citations": 69,
+      "cohorts": {
+        "analog": {
+          "cutoff": 69,
+          "matched": 260,
+          "rank": 12,
+          "size": 260
+        }
+      },
+      "doi": "10.1109/jssc.2022.3141782",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2022.3141782",
+      "year": 2022
+    },
+    "journals/jssc/ImZCZKCWHTLRCCC21": {
+      "citations": 118,
+      "cohorts": {
+        "analog": {
+          "cutoff": 75,
+          "matched": 249,
+          "rank": 3,
+          "size": 249
+        }
+      },
+      "doi": "10.1109/jssc.2020.3024261",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2020.3024261",
+      "year": 2021
+    },
+    "journals/jssc/IottiMS17": {
+      "citations": 144,
+      "cohorts": {
+        "analog": {
+          "cutoff": 102,
+          "matched": 249,
+          "rank": 3,
+          "size": 249
+        }
+      },
+      "doi": "10.1109/jssc.2017.2697442",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2017.2697442",
+      "year": 2017
+    },
+    "journals/jssc/JiaOTVPLV22": {
+      "citations": 119,
+      "cohorts": {
+        "ai-codesign": {
+          "cutoff": 103,
+          "matched": 212,
+          "rank": 6,
+          "size": 214
+        }
+      },
+      "doi": "10.1109/jssc.2021.3119018",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2021.3119018",
+      "year": 2022
+    },
+    "journals/jssc/JiangHCKM17": {
+      "citations": 124,
+      "cohorts": {
+        "analog": {
+          "cutoff": 102,
+          "matched": 249,
+          "rank": 7,
+          "size": 249
+        }
+      },
+      "doi": "10.1109/jssc.2016.2624989",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2016.2624989",
+      "year": 2017
+    },
+    "journals/jssc/JiangSC18": {
+      "citations": 97,
+      "cohorts": {
+        "analog": {
+          "cutoff": 90,
+          "matched": 305,
+          "rank": 10,
+          "size": 306
+        }
+      },
+      "doi": "10.1109/jssc.2018.2837044",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2018.2837044",
+      "year": 2018
+    },
+    "journals/jssc/JiangYSS20": {
+      "citations": 329,
+      "cohorts": {
+        "digital": {
+          "cutoff": 139,
+          "matched": 198,
+          "rank": 2,
+          "size": 204
+        }
+      },
+      "doi": "10.1109/jssc.2020.2992886",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2020.2992886",
+      "year": 2020
+    },
+    "journals/jssc/JiangZZCM20": {
+      "citations": 95,
+      "cohorts": {
+        "analog": {
+          "cutoff": 82,
+          "matched": 279,
+          "rank": 7,
+          "size": 279
+        }
+      },
+      "doi": "10.1109/jssc.2019.2948170",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2019.2948170",
+      "year": 2020
+    },
+    "journals/jssc/JoshiMB20": {
+      "citations": 85,
+      "cohorts": {
+        "analog": {
+          "cutoff": 82,
+          "matched": 279,
+          "rank": 10,
+          "size": 279
+        }
+      },
+      "doi": "10.1109/jssc.2020.2978033",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2020.2978033",
+      "year": 2020
+    },
+    "journals/jssc/Khaddam-Aljameh22": {
+      "citations": 159,
+      "cohorts": {
+        "analog": {
+          "cutoff": 69,
+          "matched": 260,
+          "rank": 2,
+          "size": 260
+        }
+      },
+      "doi": "10.1109/jssc.2022.3140414",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2022.3140414",
+      "year": 2022
+    },
+    "journals/jssc/KhairiKLSCLGSRL23": {
+      "citations": 62,
+      "cohorts": {
+        "analog": {
+          "cutoff": 48,
+          "matched": 241,
+          "rank": 4,
+          "size": 242
+        }
+      },
+      "doi": "10.1109/jssc.2022.3211475",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2022.3211475",
+      "year": 2023
+    },
+    "journals/jssc/Kim21": {
+      "citations": 102,
+      "cohorts": {
+        "analog": {
+          "cutoff": 75,
+          "matched": 249,
+          "rank": 6,
+          "size": 249
+        }
+      },
+      "doi": "10.1109/jssc.2021.3059909",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2021.3059909",
+      "year": 2021
+    },
+    "journals/jssc/KimJCWMC18": {
+      "citations": 104,
+      "cohorts": {
+        "analog": {
+          "cutoff": 90,
+          "matched": 305,
+          "rank": 7,
+          "size": 306
+        }
+      },
+      "doi": "10.1109/jssc.2018.2870555",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2018.2870555",
+      "year": 2018
+    },
+    "journals/jssc/KimKBBKKLMWYKLS22": {
+      "citations": 95,
+      "cohorts": {
+        "analog": {
+          "cutoff": 69,
+          "matched": 260,
+          "rank": 7,
+          "size": 260
+        }
+      },
+      "doi": "10.1109/jssc.2021.3108969",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2021.3108969",
+      "year": 2022
+    },
+    "journals/jssc/KimKUKKY23": {
+      "citations": 53,
+      "cohorts": {
+        "analog": {
+          "cutoff": 48,
+          "matched": 241,
+          "rank": 7,
+          "size": 242
+        }
+      },
+      "doi": "10.1109/jssc.2023.3273238",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2023.3273238",
+      "year": 2023
+    },
+    "journals/jssc/KimYKK21": {
+      "citations": 204,
+      "cohorts": {
+        "ai-codesign": {
+          "cutoff": 154,
+          "matched": 168,
+          "rank": 3,
+          "size": 168
+        },
+        "digital": {
+          "cutoff": 107,
+          "matched": 201,
+          "rank": 3,
+          "size": 204
+        }
+      },
+      "doi": "10.1109/jssc.2021.3061508",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2021.3061508",
+      "year": 2021
+    },
+    "journals/jssc/KrupnikPLSEKSLV20": {
+      "citations": 95,
+      "cohorts": {
+        "analog": {
+          "cutoff": 82,
+          "matched": 279,
+          "rank": 7,
+          "size": 279
+        }
+      },
+      "doi": "10.1109/jssc.2019.2959511",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2019.2959511",
+      "year": 2020
+    },
+    "journals/jssc/KullLMBFMKCOT18": {
+      "citations": 92,
+      "cohorts": {
+        "analog": {
+          "cutoff": 90,
+          "matched": 305,
+          "rank": 13,
+          "size": 306
+        }
+      },
+      "doi": "10.1109/jssc.2018.2859757",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2018.2859757",
+      "year": 2018
+    },
+    "journals/jssc/KumarKB22": {
+      "citations": 117,
+      "cohorts": {
+        "analog": {
+          "cutoff": 69,
+          "matched": 260,
+          "rank": 6,
+          "size": 260
+        }
+      },
+      "doi": "10.1109/jssc.2022.3171790",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2022.3171790",
+      "year": 2022
+    },
+    "journals/jssc/KunduLWWK19": {
+      "citations": 85,
+      "cohorts": {
+        "analog": {
+          "cutoff": 79,
+          "matched": 259,
+          "rank": 10,
+          "size": 259
+        }
+      },
+      "doi": "10.1109/jssc.2018.2870558",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2018.2870558",
+      "year": 2019
+    },
+    "journals/jssc/LagosHMWC19": {
+      "citations": 86,
+      "cohorts": {
+        "analog": {
+          "cutoff": 79,
+          "matched": 259,
+          "rank": 8,
+          "size": 259
+        }
+      },
+      "doi": "10.1109/jssc.2018.2879923",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2018.2879923",
+      "year": 2019
+    },
+    "journals/jssc/LagosHMWC19a": {
+      "citations": 90,
+      "cohorts": {
+        "analog": {
+          "cutoff": 79,
+          "matched": 259,
+          "rank": 3,
+          "size": 259
+        }
+      },
+      "doi": "10.1109/jssc.2018.2889680",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2018.2889680",
+      "year": 2019
+    },
+    "journals/jssc/LagosMHDSMC22": {
+      "citations": 69,
+      "cohorts": {
+        "analog": {
+          "cutoff": 69,
+          "matched": 260,
+          "rank": 12,
+          "size": 260
+        }
+      },
+      "doi": "10.1109/jssc.2021.3133829",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2021.3133829",
+      "year": 2022
+    },
+    "journals/jssc/LeeKKSKY19": {
+      "citations": 315,
+      "cohorts": {
+        "ai-codesign": {
+          "cutoff": 239,
+          "matched": 121,
+          "rank": 4,
+          "size": 121
+        }
+      },
+      "doi": "10.1109/jssc.2018.2865489",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2018.2865489",
+      "year": 2019
+    },
+    "journals/jssc/LiBKSKRJC21": {
+      "citations": 116,
+      "cohorts": {
+        "analog": {
+          "cutoff": 75,
+          "matched": 249,
+          "rank": 4,
+          "size": 249
+        }
+      },
+      "doi": "10.1109/jssc.2020.3022851",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2020.3022851",
+      "year": 2021
+    },
+    "journals/jssc/LiGQX23": {
+      "citations": 60,
+      "cohorts": {
+        "analog": {
+          "cutoff": 48,
+          "matched": 241,
+          "rank": 5,
+          "size": 242
+        }
+      },
+      "doi": "10.1109/jssc.2023.3235347",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2023.3235347",
+      "year": 2023
+    },
+    "journals/jssc/LiQGPS18": {
+      "citations": 131,
+      "cohorts": {
+        "analog": {
+          "cutoff": 90,
+          "matched": 305,
+          "rank": 3,
+          "size": 306
+        }
+      },
+      "doi": "10.1109/jssc.2018.2871081",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2018.2871081",
+      "year": 2018
+    },
+    "journals/jssc/LiSHJY22": {
+      "citations": 78,
+      "cohorts": {
+        "analog": {
+          "cutoff": 69,
+          "matched": 260,
+          "rank": 10,
+          "size": 260
+        }
+      },
+      "doi": "10.1109/jssc.2022.3163197",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2022.3163197",
+      "year": 2022
+    },
+    "journals/jssc/LimLPJC18": {
+      "citations": 105,
+      "cohorts": {
+        "analog": {
+          "cutoff": 90,
+          "matched": 305,
+          "rank": 6,
+          "size": 306
+        }
+      },
+      "doi": "10.1109/jssc.2018.2841984",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2018.2841984",
+      "year": 2018
+    },
+    "journals/jssc/LinWL18": {
+      "citations": 90,
+      "cohorts": {
+        "analog": {
+          "cutoff": 90,
+          "matched": 305,
+          "rank": 15,
+          "size": 306
+        }
+      },
+      "doi": "10.1109/jssc.2018.2793535",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2018.2793535",
+      "year": 2018
+    },
+    "journals/jssc/LiuHM18": {
+      "citations": 102,
+      "cohorts": {
+        "analog": {
+          "cutoff": 90,
+          "matched": 305,
+          "rank": 9,
+          "size": 306
+        }
+      },
+      "doi": "10.1109/jssc.2017.2755683",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2017.2755683",
+      "year": 2018
+    },
+    "journals/jssc/LiuLGWS19": {
+      "citations": 87,
+      "cohorts": {
+        "analog": {
+          "cutoff": 79,
+          "matched": 259,
+          "rank": 7,
+          "size": 259
+        }
+      },
+      "doi": "10.1109/jssc.2018.2879955",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2018.2879955",
+      "year": 2019
+    },
+    "journals/jssc/LiuTZSS20": {
+      "citations": 89,
+      "cohorts": {
+        "analog": {
+          "cutoff": 82,
+          "matched": 279,
+          "rank": 9,
+          "size": 279
+        }
+      },
+      "doi": "10.1109/jssc.2020.3016656",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2020.3016656",
+      "year": 2020
+    },
+    "journals/jssc/LiuWGZTHS21": {
+      "citations": 86,
+      "cohorts": {
+        "analog": {
+          "cutoff": 75,
+          "matched": 249,
+          "rank": 8,
+          "size": 249
+        }
+      },
+      "doi": "10.1109/jssc.2021.3087661",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2021.3087661",
+      "year": 2021
+    },
+    "journals/jssc/MaDCWZWQLC20": {
+      "citations": 122,
+      "cohorts": {
+        "analog": {
+          "cutoff": 82,
+          "matched": 279,
+          "rank": 4,
+          "size": 279
+        }
+      },
+      "doi": "10.1109/jssc.2019.2950184",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2019.2950184",
+      "year": 2020
+    },
+    "journals/jssc/MagodBM18": {
+      "citations": 94,
+      "cohorts": {
+        "analog": {
+          "cutoff": 90,
+          "matched": 305,
+          "rank": 12,
+          "size": 306
+        }
+      },
+      "doi": "10.1109/jssc.2018.2820708",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2018.2820708",
+      "year": 2018
+    },
+    "journals/jssc/MoyHRWCWSV17": {
+      "citations": 102,
+      "cohorts": {
+        "analog": {
+          "cutoff": 102,
+          "matched": 249,
+          "rank": 12,
+          "size": 249
+        }
+      },
+      "doi": "10.1109/jssc.2016.2598295",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2016.2598295",
+      "year": 2017
+    },
+    "journals/jssc/ParkCNY18": {
+      "citations": 91,
+      "cohorts": {
+        "analog": {
+          "cutoff": 90,
+          "matched": 305,
+          "rank": 14,
+          "size": 306
+        }
+      },
+      "doi": "10.1109/jssc.2017.2764053",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2017.2764053",
+      "year": 2018
+    },
+    "journals/jssc/ParkJKL23": {
+      "citations": 52,
+      "cohorts": {
+        "analog": {
+          "cutoff": 48,
+          "matched": 241,
+          "rank": 9,
+          "size": 242
+        }
+      },
+      "doi": "10.1109/jssc.2023.3279843",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2023.3279843",
+      "year": 2023
+    },
+    "journals/jssc/PengRC21": {
+      "citations": 103,
+      "cohorts": {
+        "analog": {
+          "cutoff": 75,
+          "matched": 249,
+          "rank": 5,
+          "size": 249
+        }
+      },
+      "doi": "10.1109/jssc.2021.3073068",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2021.3073068",
+      "year": 2021
+    },
+    "journals/jssc/RamkajSST18": {
+      "citations": 115,
+      "cohorts": {
+        "analog": {
+          "cutoff": 90,
+          "matched": 305,
+          "rank": 4,
+          "size": 306
+        }
+      },
+      "doi": "10.1109/jssc.2018.2822823",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2018.2822823",
+      "year": 2018
+    },
+    "journals/jssc/Roshan-ZamirEYP17": {
+      "citations": 108,
+      "cohorts": {
+        "analog": {
+          "cutoff": 102,
+          "matched": 249,
+          "rank": 10,
+          "size": 249
+        }
+      },
+      "doi": "10.1109/jssc.2017.2705070",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2017.2705070",
+      "year": 2017
+    },
+    "journals/jssc/RossiCEMTMGPLCF22": {
+      "citations": 119,
+      "cohorts": {
+        "ai-codesign": {
+          "cutoff": 103,
+          "matched": 212,
+          "rank": 6,
+          "size": 214
+        }
+      },
+      "doi": "10.1109/jssc.2021.3114881",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2021.3114881",
+      "year": 2022
+    },
+    "journals/jssc/SanticcioliMBPC20": {
+      "citations": 105,
+      "cohorts": {
+        "analog": {
+          "cutoff": 82,
+          "matched": 279,
+          "rank": 5,
+          "size": 279
+        }
+      },
+      "doi": "10.1109/jssc.2020.3019344",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2020.3019344",
+      "year": 2020
+    },
+    "journals/jssc/SharmaK19": {
+      "citations": 79,
+      "cohorts": {
+        "analog": {
+          "cutoff": 79,
+          "matched": 259,
+          "rank": 12,
+          "size": 259
+        }
+      },
+      "doi": "10.1109/jssc.2018.2889690",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2018.2889690",
+      "year": 2019
+    },
+    "journals/jssc/ShenSFGCMMKC18": {
+      "citations": 147,
+      "cohorts": {
+        "analog": {
+          "cutoff": 90,
+          "matched": 305,
+          "rank": 1,
+          "size": 306
+        }
+      },
+      "doi": "10.1109/jssc.2017.2784761",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2017.2784761",
+      "year": 2018
+    },
+    "journals/jssc/SiLYLHTLCCTHWCW20": {
+      "citations": 238,
+      "cohorts": {
+        "ai-codesign": {
+          "cutoff": 140,
+          "matched": 160,
+          "rank": 4,
+          "size": 160
+        }
+      },
+      "doi": "10.1109/jssc.2019.2952773",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2019.2952773",
+      "year": 2020
+    },
+    "journals/jssc/SiTHSLWLWLCCSLL21": {
+      "citations": 161,
+      "cohorts": {
+        "digital": {
+          "cutoff": 107,
+          "matched": 201,
+          "rank": 5,
+          "size": 204
+        }
+      },
+      "doi": "10.1109/jssc.2021.3073254",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2021.3073254",
+      "year": 2021
+    },
+    "journals/jssc/SinangilENASKLW21": {
+      "citations": 195,
+      "cohorts": {
+        "digital": {
+          "cutoff": 107,
+          "matched": 201,
+          "rank": 4,
+          "size": 204
+        }
+      },
+      "doi": "10.1109/jssc.2020.3031290",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2020.3031290",
+      "year": 2021
+    },
+    "journals/jssc/SuCLLLWCHRPJHCMLSCLWSLLHTC23": {
+      "citations": 77,
+      "cohorts": {
+        "digital": {
+          "cutoff": 70,
+          "matched": 259,
+          "rank": 10,
+          "size": 261
+        }
+      },
+      "doi": "10.1109/jssc.2022.3199077",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2022.3199077",
+      "year": 2023
+    },
+    "journals/jssc/SuleimanZCKS19": {
+      "citations": 154,
+      "cohorts": {
+        "digital": {
+          "cutoff": 134,
+          "matched": 188,
+          "rank": 6,
+          "size": 189
+        }
+      },
+      "doi": "10.1109/jssc.2018.2886342",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2018.2886342",
+      "year": 2019
+    },
+    "journals/jssc/SunWZEG19": {
+      "citations": 89,
+      "cohorts": {
+        "analog": {
+          "cutoff": 79,
+          "matched": 259,
+          "rank": 6,
+          "size": 259
+        }
+      },
+      "doi": "10.1109/jssc.2018.2884352",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2018.2884352",
+      "year": 2019
+    },
+    "journals/jssc/TangYLWSPS23": {
+      "citations": 51,
+      "cohorts": {
+        "analog": {
+          "cutoff": 48,
+          "matched": 241,
+          "rank": 10,
+          "size": 242
+        }
+      },
+      "doi": "10.1109/jssc.2023.3268719",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2023.3268719",
+      "year": 2023
+    },
+    "journals/jssc/TangYZHLSMSLPS20": {
+      "citations": 161,
+      "cohorts": {
+        "analog": {
+          "cutoff": 82,
+          "matched": 279,
+          "rank": 2,
+          "size": 279
+        }
+      },
+      "doi": "10.1109/jssc.2020.3020194",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2020.3020194",
+      "year": 2020
+    },
+    "journals/jssc/Tu00L0DLW0Y23": {
+      "citations": 104,
+      "cohorts": {
+        "ai-arch-opt": {
+          "cutoff": 104,
+          "matched": 64,
+          "rank": 3,
+          "size": 71
+        },
+        "ai-codesign": {
+          "cutoff": 70,
+          "matched": 240,
+          "rank": 5,
+          "size": 244
+        }
+      },
+      "doi": "10.1109/jssc.2022.3213542",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2022.3213542",
+      "year": 2023
+    },
+    "journals/jssc/ValaviRNV19": {
+      "citations": 327,
+      "cohorts": {
+        "ai-codesign": {
+          "cutoff": 239,
+          "matched": 121,
+          "rank": 3,
+          "size": 121
+        }
+      },
+      "doi": "10.1109/jssc.2019.2899730",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2019.2899730",
+      "year": 2019
+    },
+    "journals/jssc/WangLDDLC23": {
+      "citations": 161,
+      "cohorts": {
+        "digital": {
+          "cutoff": 70,
+          "matched": 259,
+          "rank": 1,
+          "size": 261
+        }
+      },
+      "doi": "10.1109/jssc.2022.3232601",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2022.3232601",
+      "year": 2023
+    },
+    "journals/jssc/WangSUMM19": {
+      "citations": 86,
+      "cohorts": {
+        "analog": {
+          "cutoff": 79,
+          "matched": 259,
+          "rank": 8,
+          "size": 259
+        }
+      },
+      "doi": "10.1109/jssc.2018.2888872",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2018.2888872",
+      "year": 2019
+    },
+    "journals/jssc/WangWGTL21": {
+      "citations": 84,
+      "cohorts": {
+        "analog": {
+          "cutoff": 75,
+          "matched": 249,
+          "rank": 9,
+          "size": 249
+        }
+      },
+      "doi": "10.1109/jssc.2021.3108620",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2021.3108620",
+      "year": 2021
+    },
+    "journals/jssc/WuYGCCLBSC21": {
+      "citations": 169,
+      "cohorts": {
+        "analog": {
+          "cutoff": 75,
+          "matched": 249,
+          "rank": 1,
+          "size": 249
+        }
+      },
+      "doi": "10.1109/jssc.2021.3111134",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2021.3111134",
+      "year": 2021
+    },
+    "journals/jssc/WuYGNCHZVLSC19": {
+      "citations": 236,
+      "cohorts": {
+        "analog": {
+          "cutoff": 79,
+          "matched": 259,
+          "rank": 1,
+          "size": 259
+        }
+      },
+      "doi": "10.1109/jssc.2019.2899726",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2019.2899726",
+      "year": 2019
+    },
+    "journals/jssc/YeWZALGLYHXYLSZTDLL23": {
+      "citations": 70,
+      "cohorts": {
+        "digital": {
+          "cutoff": 70,
+          "matched": 259,
+          "rank": 12,
+          "size": 261
+        }
+      },
+      "doi": "10.1109/jssc.2023.3280357",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2023.3280357",
+      "year": 2023
+    },
+    "journals/jssc/YinJSS20": {
+      "citations": 374,
+      "cohorts": {
+        "ai-codesign": {
+          "cutoff": 140,
+          "matched": 160,
+          "rank": 2,
+          "size": 160
+        },
+        "digital": {
+          "cutoff": 139,
+          "matched": 198,
+          "rank": 1,
+          "size": 204
+        }
+      },
+      "doi": "10.1109/jssc.2019.2963616",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2019.2963616",
+      "year": 2020
+    },
+    "journals/jssc/YuLWK17": {
+      "citations": 132,
+      "cohorts": {
+        "analog": {
+          "cutoff": 102,
+          "matched": 249,
+          "rank": 4,
+          "size": 249
+        }
+      },
+      "doi": "10.1109/jssc.2017.2727040",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2017.2727040",
+      "year": 2017
+    },
+    "journals/jssc/YuYCKK22": {
+      "citations": 126,
+      "cohorts": {
+        "ai-codesign": {
+          "cutoff": 103,
+          "matched": 212,
+          "rank": 5,
+          "size": 214
+        },
+        "analog": {
+          "cutoff": 69,
+          "matched": 260,
+          "rank": 3,
+          "size": 260
+        },
+        "digital": {
+          "cutoff": 112,
+          "matched": 220,
+          "rank": 8,
+          "size": 221
+        }
+      },
+      "doi": "10.1109/jssc.2022.3162602",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2022.3162602",
+      "year": 2022
+    },
+    "journals/jssc/ZhangYKSKMKKSS23": {
+      "citations": 79,
+      "cohorts": {
+        "ai-codesign": {
+          "cutoff": 70,
+          "matched": 240,
+          "rank": 10,
+          "size": 244
+        }
+      },
+      "doi": "10.1109/jssc.2022.3211290",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2022.3211290",
+      "year": 2023
+    },
+    "journals/jssc/ZhaoFR23": {
+      "citations": 94,
+      "cohorts": {
+        "analog": {
+          "cutoff": 48,
+          "matched": 241,
+          "rank": 1,
+          "size": 242
+        }
+      },
+      "doi": "10.1109/jssc.2022.3225105",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2022.3225105",
+      "year": 2023
+    },
+    "journals/jssc/ZhuLKKYLDHP23": {
+      "citations": 50,
+      "cohorts": {
+        "analog": {
+          "cutoff": 48,
+          "matched": 241,
+          "rank": 11,
+          "size": 242
+        }
+      },
+      "doi": "10.1109/jssc.2023.3268238",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2023.3268238",
+      "year": 2023
+    },
+    "journals/jssc/ZhuangGLTZCS19": {
+      "citations": 129,
+      "cohorts": {
+        "analog": {
+          "cutoff": 79,
+          "matched": 259,
+          "rank": 2,
+          "size": 259
+        }
+      },
+      "doi": "10.1109/jssc.2019.2900150",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/jssc.2019.2900150",
+      "year": 2019
+    },
+    "journals/taco/MinerviniPURQMRFRGMVHCKBPMOKKDVC23": {
+      "citations": 70,
+      "cohorts": {
+        "digital": {
+          "cutoff": 70,
+          "matched": 259,
+          "rank": 12,
+          "size": 261
+        }
+      },
+      "doi": "10.1145/3575861",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1145/3575861",
+      "year": 2023
+    },
+    "journals/tc/DangMG23": {
+      "citations": 87,
+      "cohorts": {
+        "digital": {
+          "cutoff": 70,
+          "matched": 259,
+          "rank": 7,
+          "size": 261
+        }
+      },
+      "doi": "10.1109/tc.2022.3222954",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tc.2022.3222954",
+      "year": 2023
+    },
+    "journals/tc/MeiHJGV21": {
+      "citations": 170,
+      "cohorts": {
+        "ai-codesign": {
+          "cutoff": 154,
+          "matched": 168,
+          "rank": 5,
+          "size": 168
+        }
+      },
+      "doi": "10.1109/tc.2021.3059962",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tc.2021.3059962",
+      "year": 2021
+    },
+    "journals/tcad/AlaghiQH18": {
+      "citations": 253,
+      "cohorts": {
+        "eda": {
+          "cutoff": 81,
+          "matched": 496,
+          "rank": 5,
+          "size": 497
+        }
+      },
+      "doi": "10.1109/tcad.2017.2778107",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2017.2778107",
+      "year": 2018
+    },
+    "journals/tcad/AlrahisKKAS22": {
+      "citations": 45,
+      "cohorts": {
+        "eda": {
+          "cutoff": 43,
+          "matched": 710,
+          "rank": 26,
+          "size": 712
+        }
+      },
+      "doi": "10.1109/tcad.2022.3197521",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2022.3197521",
+      "year": 2022
+    },
+    "journals/tcad/AlrahisSKPSMAS22": {
+      "citations": 105,
+      "cohorts": {
+        "eda": {
+          "cutoff": 43,
+          "matched": 710,
+          "rank": 7,
+          "size": 712
+        }
+      },
+      "doi": "10.1109/tcad.2021.3110807",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2021.3110807",
+      "year": 2022
+    },
+    "journals/tcad/AndriCRB18": {
+      "citations": 182,
+      "cohorts": {
+        "eda": {
+          "cutoff": 81,
+          "matched": 496,
+          "rank": 8,
+          "size": 497
+        }
+      },
+      "doi": "10.1109/tcad.2017.2682138",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2017.2682138",
+      "year": 2018
+    },
+    "journals/tcad/AngiziHAF20": {
+      "citations": 106,
+      "cohorts": {
+        "eda": {
+          "cutoff": 60,
+          "matched": 679,
+          "rank": 8,
+          "size": 679
+        }
+      },
+      "doi": "10.1109/tcad.2019.2907886",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2019.2907886",
+      "year": 2020
+    },
+    "journals/tcad/AsokanNRST18": {
+      "citations": 81,
+      "cohorts": {
+        "eda": {
+          "cutoff": 81,
+          "matched": 496,
+          "rank": 24,
+          "size": 497
+        }
+      },
+      "doi": "10.1109/tcad.2018.2858422",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2018.2858422",
+      "year": 2018
+    },
+    "journals/tcad/BudakGSPSL22": {
+      "citations": 126,
+      "cohorts": {
+        "analog": {
+          "cutoff": 69,
+          "matched": 260,
+          "rank": 3,
+          "size": 260
+        },
+        "eda": {
+          "cutoff": 43,
+          "matched": 710,
+          "rank": 4,
+          "size": 712
+        }
+      },
+      "doi": "10.1109/tcad.2021.3081405",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2021.3081405",
+      "year": 2022
+    },
+    "journals/tcad/BurgholzerW21": {
+      "citations": 108,
+      "cohorts": {
+        "eda": {
+          "cutoff": 55,
+          "matched": 452,
+          "rank": 5,
+          "size": 452
+        }
+      },
+      "doi": "10.1109/tcad.2020.3032630",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2020.3032630",
+      "year": 2021
+    },
+    "journals/tcad/CaiTXLWY20": {
+      "citations": 62,
+      "cohorts": {
+        "eda": {
+          "cutoff": 60,
+          "matched": 679,
+          "rank": 29,
+          "size": 679
+        }
+      },
+      "doi": "10.1109/tcad.2019.2917852",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2019.2917852",
+      "year": 2020
+    },
+    "journals/tcad/CaoXZWCH19": {
+      "citations": 106,
+      "cohorts": {
+        "eda": {
+          "cutoff": 76,
+          "matched": 423,
+          "rank": 15,
+          "size": 423
+        }
+      },
+      "doi": "10.1109/tcad.2018.2873239",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2018.2873239",
+      "year": 2019
+    },
+    "journals/tcad/ChaiZLLWH23": {
+      "citations": 81,
+      "cohorts": {
+        "eda": {
+          "cutoff": 40,
+          "matched": 759,
+          "rank": 6,
+          "size": 762
+        }
+      },
+      "doi": "10.1109/tcad.2023.3287970",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2023.3287970",
+      "year": 2023
+    },
+    "journals/tcad/CharlesLM20": {
+      "citations": 73,
+      "cohorts": {
+        "eda": {
+          "cutoff": 60,
+          "matched": 679,
+          "rank": 22,
+          "size": 679
+        }
+      },
+      "doi": "10.1109/tcad.2020.2972524",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2020.2972524",
+      "year": 2020
+    },
+    "journals/tcad/ChatterjeeSN18": {
+      "citations": 97,
+      "cohorts": {
+        "eda": {
+          "cutoff": 81,
+          "matched": 496,
+          "rank": 20,
+          "size": 497
+        }
+      },
+      "doi": "10.1109/tcad.2017.2666723",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2017.2666723",
+      "year": 2018
+    },
+    "journals/tcad/ChenGFL22": {
+      "citations": 43,
+      "cohorts": {
+        "eda": {
+          "cutoff": 43,
+          "matched": 710,
+          "rank": 33,
+          "size": 712
+        }
+      },
+      "doi": "10.1109/tcad.2022.3158834",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2022.3158834",
+      "year": 2022
+    },
+    "journals/tcad/ChenPY18": {
+      "citations": 642,
+      "cohorts": {
+        "eda": {
+          "cutoff": 81,
+          "matched": 496,
+          "rank": 1,
+          "size": 497
+        }
+      },
+      "doi": "10.1109/tcad.2018.2789723",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2018.2789723",
+      "year": 2018
+    },
+    "journals/tcad/ChengKKW19": {
+      "citations": 217,
+      "cohorts": {
+        "eda": {
+          "cutoff": 76,
+          "matched": 423,
+          "rank": 4,
+          "size": 423
+        }
+      },
+      "doi": "10.1109/tcad.2018.2859220",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2018.2859220",
+      "year": 2019
+    },
+    "journals/tcad/ContiSB18": {
+      "citations": 132,
+      "cohorts": {
+        "eda": {
+          "cutoff": 81,
+          "matched": 496,
+          "rank": 12,
+          "size": 497
+        }
+      },
+      "doi": "10.1109/tcad.2018.2857019",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2018.2857019",
+      "year": 2018
+    },
+    "journals/tcad/CoskunEJKMNS20": {
+      "citations": 61,
+      "cohorts": {
+        "eda": {
+          "cutoff": 60,
+          "matched": 679,
+          "rank": 31,
+          "size": 679
+        }
+      },
+      "doi": "10.1109/tcad.2020.2970019",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2020.2970019",
+      "year": 2020
+    },
+    "journals/tcad/CuiCCQW22": {
+      "citations": 96,
+      "cohorts": {
+        "eda": {
+          "cutoff": 43,
+          "matched": 710,
+          "rank": 8,
+          "size": 712
+        }
+      },
+      "doi": "10.1109/tcad.2021.3110743",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2021.3110743",
+      "year": 2022
+    },
+    "journals/tcad/CuiCZW23": {
+      "citations": 61,
+      "cohorts": {
+        "eda": {
+          "cutoff": 40,
+          "matched": 759,
+          "rank": 13,
+          "size": 762
+        }
+      },
+      "doi": "10.1109/tcad.2022.3205551",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2022.3205551",
+      "year": 2023
+    },
+    "journals/tcad/DaiHCZSL00Y19": {
+      "citations": 110,
+      "cohorts": {
+        "eda": {
+          "cutoff": 76,
+          "matched": 423,
+          "rank": 14,
+          "size": 423
+        }
+      },
+      "doi": "10.1109/tcad.2018.2821565",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2018.2821565",
+      "year": 2019
+    },
+    "journals/tcad/DanopoulosZSSH23": {
+      "citations": 56,
+      "cohorts": {
+        "eda": {
+          "cutoff": 40,
+          "matched": 759,
+          "rank": 18,
+          "size": 762
+        }
+      },
+      "doi": "10.1109/tcad.2022.3212645",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2022.3212645",
+      "year": 2023
+    },
+    "journals/tcad/Deng0LS23": {
+      "citations": 70,
+      "cohorts": {
+        "eda": {
+          "cutoff": 40,
+          "matched": 759,
+          "rank": 9,
+          "size": 762
+        }
+      },
+      "doi": "10.1109/tcad.2022.3228896",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2022.3228896",
+      "year": 2023
+    },
+    "journals/tcad/DumontLM21": {
+      "citations": 55,
+      "cohorts": {
+        "eda": {
+          "cutoff": 55,
+          "matched": 452,
+          "rank": 22,
+          "size": 452
+        }
+      },
+      "doi": "10.1109/tcad.2020.3003287",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2020.3003287",
+      "year": 2021
+    },
+    "journals/tcad/ElgammalMB22": {
+      "citations": 44,
+      "cohorts": {
+        "eda": {
+          "cutoff": 43,
+          "matched": 710,
+          "rank": 29,
+          "size": 712
+        }
+      },
+      "doi": "10.1109/tcad.2021.3109863",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2021.3109863",
+      "year": 2022
+    },
+    "journals/tcad/FanFQLNRL22": {
+      "citations": 59,
+      "cohorts": {
+        "eda": {
+          "cutoff": 43,
+          "matched": 710,
+          "rank": 13,
+          "size": 712
+        }
+      },
+      "doi": "10.1109/tcad.2022.3160948",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2022.3160948",
+      "year": 2022
+    },
+    "journals/tcad/GengCMZY23": {
+      "citations": 44,
+      "cohorts": {
+        "eda": {
+          "cutoff": 40,
+          "matched": 759,
+          "rank": 29,
+          "size": 762
+        }
+      },
+      "doi": "10.1109/tcad.2022.3167858",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2022.3167858",
+      "year": 2023
+    },
+    "journals/tcad/GerminianiP22": {
+      "citations": 46,
+      "cohorts": {
+        "eda": {
+          "cutoff": 43,
+          "matched": 710,
+          "rank": 23,
+          "size": 712
+        }
+      },
+      "doi": "10.1109/tcad.2022.3197525",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2022.3197525",
+      "year": 2022
+    },
+    "journals/tcad/GongWLCZ18": {
+      "citations": 119,
+      "cohorts": {
+        "digital": {
+          "cutoff": 93,
+          "matched": 140,
+          "rank": 5,
+          "size": 143
+        },
+        "eda": {
+          "cutoff": 81,
+          "matched": 496,
+          "rank": 16,
+          "size": 497
+        }
+      },
+      "doi": "10.1109/tcad.2018.2857078",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2018.2857078",
+      "year": 2018
+    },
+    "journals/tcad/GuCLYWO21": {
+      "citations": 72,
+      "cohorts": {
+        "eda": {
+          "cutoff": 55,
+          "matched": 452,
+          "rank": 14,
+          "size": 452
+        }
+      },
+      "doi": "10.1109/tcad.2020.3036807",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2020.3036807",
+      "year": 2021
+    },
+    "journals/tcad/GuoHL23": {
+      "citations": 42,
+      "cohorts": {
+        "eda": {
+          "cutoff": 40,
+          "matched": 759,
+          "rank": 31,
+          "size": 762
+        }
+      },
+      "doi": "10.1109/tcad.2023.3286261",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2023.3286261",
+      "year": 2023
+    },
+    "journals/tcad/GuoSQYWYHWY18": {
+      "citations": 517,
+      "cohorts": {
+        "digital": {
+          "cutoff": 93,
+          "matched": 140,
+          "rank": 1,
+          "size": 143
+        },
+        "eda": {
+          "cutoff": 81,
+          "matched": 496,
+          "rank": 2,
+          "size": 497
+        }
+      },
+      "doi": "10.1109/tcad.2017.2705069",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2017.2705069",
+      "year": 2018
+    },
+    "journals/tcad/HakhamaneshiNPAS23": {
+      "citations": 53,
+      "cohorts": {
+        "analog": {
+          "cutoff": 48,
+          "matched": 241,
+          "rank": 7,
+          "size": 242
+        },
+        "eda": {
+          "cutoff": 40,
+          "matched": 759,
+          "rank": 22,
+          "size": 762
+        }
+      },
+      "doi": "10.1109/tcad.2022.3217421",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2022.3217421",
+      "year": 2023
+    },
+    "journals/tcad/HanWXZZXZ23": {
+      "citations": 45,
+      "cohorts": {
+        "eda": {
+          "cutoff": 40,
+          "matched": 759,
+          "rank": 27,
+          "size": 762
+        }
+      },
+      "doi": "10.1109/tcad.2023.3274922",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2023.3274922",
+      "year": 2023
+    },
+    "journals/tcad/HuCSBKL21": {
+      "citations": 205,
+      "cohorts": {
+        "eda": {
+          "cutoff": 55,
+          "matched": 452,
+          "rank": 2,
+          "size": 452
+        }
+      },
+      "doi": "10.1109/tcad.2020.3047976",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2020.3047976",
+      "year": 2021
+    },
+    "journals/tcad/HuCYWL17": {
+      "citations": 106,
+      "cohorts": {
+        "eda": {
+          "cutoff": 61,
+          "matched": 414,
+          "rank": 8,
+          "size": 419
+        }
+      },
+      "doi": "10.1109/tcad.2016.2618866",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2016.2618866",
+      "year": 2017
+    },
+    "journals/tcad/HuangGLW21": {
+      "citations": 70,
+      "cohorts": {
+        "eda": {
+          "cutoff": 55,
+          "matched": 452,
+          "rank": 16,
+          "size": 452
+        }
+      },
+      "doi": "10.1109/tcad.2020.3007319",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2020.3007319",
+      "year": 2021
+    },
+    "journals/tcad/HuangLJJC20": {
+      "citations": 63,
+      "cohorts": {
+        "eda": {
+          "cutoff": 60,
+          "matched": 679,
+          "rank": 28,
+          "size": 679
+        }
+      },
+      "doi": "10.1109/tcad.2020.3013045",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2020.3013045",
+      "year": 2020
+    },
+    "journals/tcad/HurRABEPK20": {
+      "citations": 103,
+      "cohorts": {
+        "eda": {
+          "cutoff": 60,
+          "matched": 679,
+          "rank": 9,
+          "size": 679
+        }
+      },
+      "doi": "10.1109/tcad.2019.2931188",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2019.2931188",
+      "year": 2020
+    },
+    "journals/tcad/ImaniBDRSRR20": {
+      "citations": 101,
+      "cohorts": {
+        "eda": {
+          "cutoff": 60,
+          "matched": 679,
+          "rank": 10,
+          "size": 679
+        }
+      },
+      "doi": "10.1109/tcad.2019.2954472",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2019.2954472",
+      "year": 2020
+    },
+    "journals/tcad/ImaniYMGNHR20": {
+      "citations": 80,
+      "cohorts": {
+        "eda": {
+          "cutoff": 60,
+          "matched": 679,
+          "rank": 16,
+          "size": 679
+        }
+      },
+      "doi": "10.1109/tcad.2019.2952544",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2019.2952544",
+      "year": 2020
+    },
+    "journals/tcad/JainSRR21": {
+      "citations": 114,
+      "cohorts": {
+        "eda": {
+          "cutoff": 55,
+          "matched": 452,
+          "rank": 4,
+          "size": 452
+        }
+      },
+      "doi": "10.1109/tcad.2020.3000185",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2020.3000185",
+      "year": 2021
+    },
+    "journals/tcad/JiangLMYY22": {
+      "citations": 43,
+      "cohorts": {
+        "eda": {
+          "cutoff": 43,
+          "matched": 710,
+          "rank": 33,
+          "size": 712
+        }
+      },
+      "doi": "10.1109/tcad.2021.3109556",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2021.3109556",
+      "year": 2022
+    },
+    "journals/tcad/JiangYDHS20": {
+      "citations": 61,
+      "cohorts": {
+        "eda": {
+          "cutoff": 60,
+          "matched": 679,
+          "rank": 31,
+          "size": 679
+        }
+      },
+      "doi": "10.1109/tcad.2020.3012863",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2020.3012863",
+      "year": 2020
+    },
+    "journals/tcad/JiangYH23": {
+      "citations": 45,
+      "cohorts": {
+        "eda": {
+          "cutoff": 40,
+          "matched": 759,
+          "rank": 27,
+          "size": 762
+        }
+      },
+      "doi": "10.1109/tcad.2022.3198246",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2022.3198246",
+      "year": 2023
+    },
+    "journals/tcad/JiangYSZGDSH20": {
+      "citations": 128,
+      "cohorts": {
+        "eda": {
+          "cutoff": 60,
+          "matched": 679,
+          "rank": 5,
+          "size": 679
+        }
+      },
+      "doi": "10.1109/tcad.2020.2986127",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2020.2986127",
+      "year": 2020
+    },
+    "journals/tcad/KukkalaTP20": {
+      "citations": 70,
+      "cohorts": {
+        "eda": {
+          "cutoff": 60,
+          "matched": 679,
+          "rank": 23,
+          "size": 679
+        }
+      },
+      "doi": "10.1109/tcad.2020.3012749",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2020.3012749",
+      "year": 2020
+    },
+    "journals/tcad/LahtiSVH19": {
+      "citations": 159,
+      "cohorts": {
+        "eda": {
+          "cutoff": 76,
+          "matched": 423,
+          "rank": 6,
+          "size": 423
+        }
+      },
+      "doi": "10.1109/tcad.2018.2834439",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2018.2834439",
+      "year": 2019
+    },
+    "journals/tcad/LaoSAA22": {
+      "citations": 58,
+      "cohorts": {
+        "eda": {
+          "cutoff": 43,
+          "matched": 710,
+          "rank": 16,
+          "size": 712
+        }
+      },
+      "doi": "10.1109/tcad.2021.3057583",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2021.3057583",
+      "year": 2022
+    },
+    "journals/tcad/LeePHKKGLC21": {
+      "citations": 56,
+      "cohorts": {
+        "eda": {
+          "cutoff": 55,
+          "matched": 452,
+          "rank": 21,
+          "size": 452
+        }
+      },
+      "doi": "10.1109/tcad.2020.3037885",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2020.3037885",
+      "year": 2021
+    },
+    "journals/tcad/LeeRMBM22": {
+      "citations": 45,
+      "cohorts": {
+        "eda": {
+          "cutoff": 43,
+          "matched": 710,
+          "rank": 26,
+          "size": 712
+        }
+      },
+      "doi": "10.1109/tcad.2021.3108704",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2021.3108704",
+      "year": 2022
+    },
+    "journals/tcad/Li0H023": {
+      "citations": 53,
+      "cohorts": {
+        "eda": {
+          "cutoff": 40,
+          "matched": 759,
+          "rank": 22,
+          "size": 762
+        }
+      },
+      "doi": "10.1109/tcad.2022.3230359",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2022.3230359",
+      "year": 2023
+    },
+    "journals/tcad/LiLLC22": {
+      "citations": 46,
+      "cohorts": {
+        "eda": {
+          "cutoff": 43,
+          "matched": 710,
+          "rank": 23,
+          "size": 712
+        }
+      },
+      "doi": "10.1109/tcad.2021.3082868",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2021.3082868",
+      "year": 2022
+    },
+    "journals/tcad/LiWLZL20": {
+      "citations": 133,
+      "cohorts": {
+        "eda": {
+          "cutoff": 60,
+          "matched": 679,
+          "rank": 4,
+          "size": 679
+        }
+      },
+      "doi": "10.1109/tcad.2019.2961322",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2019.2961322",
+      "year": 2020
+    },
+    "journals/tcad/LiangLJXHZL22": {
+      "citations": 48,
+      "cohorts": {
+        "eda": {
+          "cutoff": 43,
+          "matched": 710,
+          "rank": 21,
+          "size": 712
+        }
+      },
+      "doi": "10.1109/tcad.2021.3066563",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2021.3066563",
+      "year": 2022
+    },
+    "journals/tcad/LiangLXY20": {
+      "citations": 138,
+      "cohorts": {
+        "eda": {
+          "cutoff": 60,
+          "matched": 679,
+          "rank": 3,
+          "size": 679
+        }
+      },
+      "doi": "10.1109/tcad.2019.2897701",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2019.2897701",
+      "year": 2020
+    },
+    "journals/tcad/LiaoGGLLY23": {
+      "citations": 49,
+      "cohorts": {
+        "eda": {
+          "cutoff": 40,
+          "matched": 759,
+          "rank": 24,
+          "size": 762
+        }
+      },
+      "doi": "10.1109/tcad.2023.3240132",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2023.3240132",
+      "year": 2023
+    },
+    "journals/tcad/LimayeKKKS21": {
+      "citations": 84,
+      "cohorts": {
+        "eda": {
+          "cutoff": 55,
+          "matched": 452,
+          "rank": 10,
+          "size": 452
+        }
+      },
+      "doi": "10.1109/tcad.2020.3029133",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2020.3029133",
+      "year": 2021
+    },
+    "journals/tcad/LinCLL21": {
+      "citations": 82,
+      "cohorts": {
+        "eda": {
+          "cutoff": 55,
+          "matched": 452,
+          "rank": 11,
+          "size": 452
+        }
+      },
+      "doi": "10.1109/tcad.2020.3018403",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2020.3018403",
+      "year": 2021
+    },
+    "journals/tcad/LinJGLDRKP21": {
+      "citations": 154,
+      "cohorts": {
+        "ai-codesign": {
+          "cutoff": 154,
+          "matched": 168,
+          "rank": 8,
+          "size": 168
+        },
+        "eda": {
+          "cutoff": 55,
+          "matched": 452,
+          "rank": 3,
+          "size": 452
+        }
+      },
+      "doi": "10.1109/tcad.2020.3003843",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2020.3003843",
+      "year": 2021
+    },
+    "journals/tcad/LinLGRKP20": {
+      "citations": 60,
+      "cohorts": {
+        "eda": {
+          "cutoff": 60,
+          "matched": 679,
+          "rank": 33,
+          "size": 679
+        }
+      },
+      "doi": "10.1109/tcad.2020.2971531",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2020.2971531",
+      "year": 2020
+    },
+    "journals/tcad/LinLYW23": {
+      "citations": 40,
+      "cohorts": {
+        "eda": {
+          "cutoff": 40,
+          "matched": 759,
+          "rank": 35,
+          "size": 762
+        }
+      },
+      "doi": "10.1109/tcad.2022.3184281",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2022.3184281",
+      "year": 2023
+    },
+    "journals/tcad/LinWXZI23": {
+      "citations": 149,
+      "cohorts": {
+        "eda": {
+          "cutoff": 40,
+          "matched": 759,
+          "rank": 2,
+          "size": 762
+        }
+      },
+      "doi": "10.1109/tcad.2022.3186516",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2022.3186516",
+      "year": 2023
+    },
+    "journals/tcad/LinWYHXS23": {
+      "citations": 143,
+      "cohorts": {
+        "eda": {
+          "cutoff": 40,
+          "matched": 759,
+          "rank": 3,
+          "size": 762
+        }
+      },
+      "doi": "10.1109/tcad.2023.3287760",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2023.3287760",
+      "year": 2023
+    },
+    "journals/tcad/LuSYSLS17": {
+      "citations": 71,
+      "cohorts": {
+        "eda": {
+          "cutoff": 61,
+          "matched": 414,
+          "rank": 18,
+          "size": 419
+        }
+      },
+      "doi": "10.1109/tcad.2017.2666604",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2017.2666604",
+      "year": 2017
+    },
+    "journals/tcad/MaCVS20": {
+      "citations": 69,
+      "cohorts": {
+        "eda": {
+          "cutoff": 60,
+          "matched": 679,
+          "rank": 24,
+          "size": 679
+        }
+      },
+      "doi": "10.1109/tcad.2018.2884972",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2018.2884972",
+      "year": 2020
+    },
+    "journals/tcad/MahzoonGD22": {
+      "citations": 50,
+      "cohorts": {
+        "eda": {
+          "cutoff": 43,
+          "matched": 710,
+          "rank": 20,
+          "size": 712
+        }
+      },
+      "doi": "10.1109/tcad.2021.3083682",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2021.3083682",
+      "year": 2022
+    },
+    "journals/tcad/MarchandBMBCF18": {
+      "citations": 129,
+      "cohorts": {
+        "eda": {
+          "cutoff": 81,
+          "matched": 496,
+          "rank": 14,
+          "size": 497
+        }
+      },
+      "doi": "10.1109/tcad.2017.2702607",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2017.2702607",
+      "year": 2018
+    },
+    "journals/tcad/MessarisSSKNP18": {
+      "citations": 104,
+      "cohorts": {
+        "eda": {
+          "cutoff": 81,
+          "matched": 496,
+          "rank": 17,
+          "size": 497
+        }
+      },
+      "doi": "10.1109/tcad.2018.2791468",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2018.2791468",
+      "year": 2018
+    },
+    "journals/tcad/MoitraBKKCP23": {
+      "citations": 41,
+      "cohorts": {
+        "eda": {
+          "cutoff": 40,
+          "matched": 759,
+          "rank": 34,
+          "size": 762
+        }
+      },
+      "doi": "10.1109/tcad.2023.3274918",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2023.3274918",
+      "year": 2023
+    },
+    "journals/tcad/MuRWHCCFYCLL23": {
+      "citations": 72,
+      "cohorts": {
+        "eda": {
+          "cutoff": 40,
+          "matched": 759,
+          "rank": 8,
+          "size": 762
+        }
+      },
+      "doi": "10.1109/tcad.2022.3205552",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2022.3205552",
+      "year": 2023
+    },
+    "journals/tcad/MutluK20": {
+      "citations": 210,
+      "cohorts": {
+        "eda": {
+          "cutoff": 60,
+          "matched": 679,
+          "rank": 1,
+          "size": 679
+        }
+      },
+      "doi": "10.1109/tcad.2019.2915318",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2019.2915318",
+      "year": 2020
+    },
+    "journals/tcad/NiYCLLYHW20": {
+      "citations": 69,
+      "cohorts": {
+        "eda": {
+          "cutoff": 60,
+          "matched": 679,
+          "rank": 24,
+          "size": 679
+        }
+      },
+      "doi": "10.1109/tcad.2019.2946243",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2019.2946243",
+      "year": 2020
+    },
+    "journals/tcad/OlgunHYTOLPEM23": {
+      "citations": 65,
+      "cohorts": {
+        "eda": {
+          "cutoff": 40,
+          "matched": 759,
+          "rank": 12,
+          "size": 762
+        }
+      },
+      "doi": "10.1109/tcad.2023.3282172",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2023.3282172",
+      "year": 2023
+    },
+    "journals/tcad/PanHW21": {
+      "citations": 67,
+      "cohorts": {
+        "eda": {
+          "cutoff": 55,
+          "matched": 452,
+          "rank": 18,
+          "size": 452
+        }
+      },
+      "doi": "10.1109/tcad.2020.3002568",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2020.3002568",
+      "year": 2021
+    },
+    "journals/tcad/PanthSDL17": {
+      "citations": 77,
+      "cohorts": {
+        "eda": {
+          "cutoff": 61,
+          "matched": 414,
+          "rank": 14,
+          "size": 419
+        }
+      },
+      "doi": "10.1109/tcad.2017.2648839",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2017.2648839",
+      "year": 2017
+    },
+    "journals/tcad/PengHJLY21": {
+      "citations": 302,
+      "cohorts": {
+        "ai-codesign": {
+          "cutoff": 154,
+          "matched": 168,
+          "rank": 2,
+          "size": 168
+        },
+        "eda": {
+          "cutoff": 55,
+          "matched": 452,
+          "rank": 1,
+          "size": 452
+        }
+      },
+      "doi": "10.1109/tcad.2020.3043731",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2020.3043731",
+      "year": 2021
+    },
+    "journals/tcad/PutraS20": {
+      "citations": 74,
+      "cohorts": {
+        "eda": {
+          "cutoff": 60,
+          "matched": 679,
+          "rank": 19,
+          "size": 679
+        }
+      },
+      "doi": "10.1109/tcad.2020.3013049",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2020.3013049",
+      "year": 2020
+    },
+    "journals/tcad/RathiP019": {
+      "citations": 118,
+      "cohorts": {
+        "eda": {
+          "cutoff": 76,
+          "matched": 423,
+          "rank": 12,
+          "size": 423
+        }
+      },
+      "doi": "10.1109/tcad.2018.2819366",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2018.2819366",
+      "year": 2019
+    },
+    "journals/tcad/SaadatBP18": {
+      "citations": 94,
+      "cohorts": {
+        "eda": {
+          "cutoff": 81,
+          "matched": 496,
+          "rank": 21,
+          "size": 497
+        }
+      },
+      "doi": "10.1109/tcad.2018.2857262",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2018.2857262",
+      "year": 2018
+    },
+    "journals/tcad/SarkerCKA23": {
+      "citations": 46,
+      "cohorts": {
+        "eda": {
+          "cutoff": 40,
+          "matched": 759,
+          "rank": 26,
+          "size": 762
+        }
+      },
+      "doi": "10.1109/tcad.2022.3218614",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2022.3218614",
+      "year": 2023
+    },
+    "journals/tcad/SchaferW20": {
+      "citations": 153,
+      "cohorts": {
+        "eda": {
+          "cutoff": 60,
+          "matched": 679,
+          "rank": 2,
+          "size": 679
+        }
+      },
+      "doi": "10.1109/tcad.2019.2943570",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2019.2943570",
+      "year": 2020
+    },
+    "journals/tcad/SenguptaBM17": {
+      "citations": 69,
+      "cohorts": {
+        "eda": {
+          "cutoff": 61,
+          "matched": 414,
+          "rank": 19,
+          "size": 419
+        }
+      },
+      "doi": "10.1109/tcad.2016.2597232",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2016.2597232",
+      "year": 2017
+    },
+    "journals/tcad/SenguptaNLAS20": {
+      "citations": 68,
+      "cohorts": {
+        "eda": {
+          "cutoff": 60,
+          "matched": 679,
+          "rank": 26,
+          "size": 679
+        }
+      },
+      "doi": "10.1109/tcad.2020.2968898",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2020.2968898",
+      "year": 2020
+    },
+    "journals/tcad/SeshiaHLZ17": {
+      "citations": 149,
+      "cohorts": {
+        "eda": {
+          "cutoff": 61,
+          "matched": 414,
+          "rank": 3,
+          "size": 419
+        }
+      },
+      "doi": "10.1109/tcad.2016.2633961",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2016.2633961",
+      "year": 2017
+    },
+    "journals/tcad/SettaluriLKMJN22": {
+      "citations": 85,
+      "cohorts": {
+        "analog": {
+          "cutoff": 69,
+          "matched": 260,
+          "rank": 9,
+          "size": 260
+        },
+        "eda": {
+          "cutoff": 43,
+          "matched": 710,
+          "rank": 9,
+          "size": 712
+        }
+      },
+      "doi": "10.1109/tcad.2021.3120547",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2021.3120547",
+      "year": 2022
+    },
+    "journals/tcad/ShiLZ20": {
+      "citations": 126,
+      "cohorts": {
+        "eda": {
+          "cutoff": 60,
+          "matched": 679,
+          "rank": 6,
+          "size": 679
+        }
+      },
+      "doi": "10.1109/tcad.2019.2962115",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2019.2962115",
+      "year": 2020
+    },
+    "journals/tcad/ShinKPPPY18": {
+      "citations": 86,
+      "cohorts": {
+        "eda": {
+          "cutoff": 81,
+          "matched": 496,
+          "rank": 23,
+          "size": 497
+        }
+      },
+      "doi": "10.1109/tcad.2018.2857044",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2018.2857044",
+      "year": 2018
+    },
+    "journals/tcad/SisejkovicMRL22": {
+      "citations": 54,
+      "cohorts": {
+        "eda": {
+          "cutoff": 43,
+          "matched": 710,
+          "rank": 18,
+          "size": 712
+        }
+      },
+      "doi": "10.1109/tcad.2021.3100275",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2021.3100275",
+      "year": 2022
+    },
+    "journals/tcad/SoekenAGM17": {
+      "citations": 75,
+      "cohorts": {
+        "eda": {
+          "cutoff": 61,
+          "matched": 414,
+          "rank": 15,
+          "size": 419
+        }
+      },
+      "doi": "10.1109/tcad.2017.2664059",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2017.2664059",
+      "year": 2017
+    },
+    "journals/tcad/SubramanianKAN17": {
+      "citations": 102,
+      "cohorts": {
+        "eda": {
+          "cutoff": 61,
+          "matched": 414,
+          "rank": 10,
+          "size": 419
+        }
+      },
+      "doi": "10.1109/tcad.2017.2661811",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2017.2661811",
+      "year": 2017
+    },
+    "journals/tcad/SunTYYZ23": {
+      "citations": 102,
+      "cohorts": {
+        "eda": {
+          "cutoff": 40,
+          "matched": 759,
+          "rank": 5,
+          "size": 762
+        }
+      },
+      "doi": "10.1109/tcad.2023.3244885",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2023.3244885",
+      "year": 2023
+    },
+    "journals/tcad/TorresWND18": {
+      "citations": 199,
+      "cohorts": {
+        "eda": {
+          "cutoff": 81,
+          "matched": 496,
+          "rank": 7,
+          "size": 497
+        }
+      },
+      "doi": "10.1109/tcad.2018.2789782",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2018.2789782",
+      "year": 2018
+    },
+    "journals/tcad/TouloupasS22": {
+      "citations": 48,
+      "cohorts": {
+        "eda": {
+          "cutoff": 43,
+          "matched": 710,
+          "rank": 21,
+          "size": 712
+        }
+      },
+      "doi": "10.1109/tcad.2021.3121263",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2021.3121263",
+      "year": 2022
+    },
+    "journals/tcad/TuliJ23": {
+      "citations": 55,
+      "cohorts": {
+        "eda": {
+          "cutoff": 40,
+          "matched": 759,
+          "rank": 20,
+          "size": 762
+        }
+      },
+      "doi": "10.1109/tcad.2023.3273992",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2023.3273992",
+      "year": 2023
+    },
+    "journals/tcad/UllahRSK22": {
+      "citations": 152,
+      "cohorts": {
+        "digital": {
+          "cutoff": 112,
+          "matched": 220,
+          "rank": 5,
+          "size": 221
+        },
+        "eda": {
+          "cutoff": 43,
+          "matched": 710,
+          "rank": 2,
+          "size": 712
+        }
+      },
+      "doi": "10.1109/tcad.2021.3056337",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2021.3056337",
+      "year": 2022
+    },
+    "journals/tcad/VistaR20": {
+      "citations": 62,
+      "cohorts": {
+        "eda": {
+          "cutoff": 60,
+          "matched": 679,
+          "rank": 29,
+          "size": 679
+        }
+      },
+      "doi": "10.1109/tcad.2019.2950376",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2019.2950376",
+      "year": 2020
+    },
+    "journals/tcad/VistaR21": {
+      "citations": 60,
+      "cohorts": {
+        "eda": {
+          "cutoff": 55,
+          "matched": 452,
+          "rank": 20,
+          "size": 452
+        }
+      },
+      "doi": "10.1109/tcad.2020.2999919",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2020.2999919",
+      "year": 2021
+    },
+    "journals/tcad/WalkerDHDYAM17": {
+      "citations": 85,
+      "cohorts": {
+        "eda": {
+          "cutoff": 61,
+          "matched": 414,
+          "rank": 12,
+          "size": 419
+        }
+      },
+      "doi": "10.1109/tcad.2016.2562920",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2016.2562920",
+      "year": 2017
+    },
+    "journals/tcad/WangAZGPM20": {
+      "citations": 111,
+      "cohorts": {
+        "eda": {
+          "cutoff": 60,
+          "matched": 679,
+          "rank": 7,
+          "size": 679
+        }
+      },
+      "doi": "10.1109/tcad.2019.2944584",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2019.2944584",
+      "year": 2020
+    },
+    "journals/tcad/WangGWYGZC22": {
+      "citations": 159,
+      "cohorts": {
+        "ai-codesign": {
+          "cutoff": 103,
+          "matched": 212,
+          "rank": 2,
+          "size": 214
+        },
+        "digital": {
+          "cutoff": 112,
+          "matched": 220,
+          "rank": 3,
+          "size": 221
+        },
+        "eda": {
+          "cutoff": 43,
+          "matched": 710,
+          "rank": 1,
+          "size": 712
+        }
+      },
+      "doi": "10.1109/tcad.2022.3197489",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2022.3197489",
+      "year": 2022
+    },
+    "journals/tcad/WangGYLXZ17": {
+      "citations": 122,
+      "cohorts": {
+        "digital": {
+          "cutoff": 87,
+          "matched": 141,
+          "rank": 4,
+          "size": 156
+        },
+        "eda": {
+          "cutoff": 61,
+          "matched": 414,
+          "rank": 4,
+          "size": 419
+        }
+      },
+      "doi": "10.1109/tcad.2016.2587683",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2016.2587683",
+      "year": 2017
+    },
+    "journals/tcad/WangLRTF22": {
+      "citations": 53,
+      "cohorts": {
+        "eda": {
+          "cutoff": 43,
+          "matched": 710,
+          "rank": 19,
+          "size": 712
+        }
+      },
+      "doi": "10.1109/tcad.2021.3063998",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2021.3063998",
+      "year": 2022
+    },
+    "journals/tcad/WangZHST18": {
+      "citations": 94,
+      "cohorts": {
+        "eda": {
+          "cutoff": 81,
+          "matched": 496,
+          "rank": 21,
+          "size": 497
+        }
+      },
+      "doi": "10.1109/tcad.2017.2772817",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2017.2772817",
+      "year": 2018
+    },
+    "journals/tcad/WeiWZJW23": {
+      "citations": 58,
+      "cohorts": {
+        "eda": {
+          "cutoff": 40,
+          "matched": 759,
+          "rank": 16,
+          "size": 762
+        }
+      },
+      "doi": "10.1109/tcad.2022.3193330",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2022.3193330",
+      "year": 2023
+    },
+    "journals/tcad/WenCWYCYH21": {
+      "citations": 72,
+      "cohorts": {
+        "eda": {
+          "cutoff": 55,
+          "matched": 452,
+          "rank": 14,
+          "size": 452
+        }
+      },
+      "doi": "10.1109/tcad.2020.3019993",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2020.3019993",
+      "year": 2021
+    },
+    "journals/tcad/WenXYYZH19": {
+      "citations": 113,
+      "cohorts": {
+        "eda": {
+          "cutoff": 76,
+          "matched": 423,
+          "rank": 13,
+          "size": 423
+        }
+      },
+      "doi": "10.1109/tcad.2018.2834436",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2018.2834436",
+      "year": 2019
+    },
+    "journals/tcad/WuHZLXC22": {
+      "citations": 61,
+      "cohorts": {
+        "eda": {
+          "cutoff": 43,
+          "matched": 710,
+          "rank": 12,
+          "size": 712
+        }
+      },
+      "doi": "10.1109/tcad.2022.3197696",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2022.3197696",
+      "year": 2022
+    },
+    "journals/tcad/WuXH23": {
+      "citations": 70,
+      "cohorts": {
+        "eda": {
+          "cutoff": 40,
+          "matched": 759,
+          "rank": 9,
+          "size": 762
+        }
+      },
+      "doi": "10.1109/tcad.2022.3185540",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2022.3185540",
+      "year": 2023
+    },
+    "journals/tcad/XieS19": {
+      "citations": 208,
+      "cohorts": {
+        "eda": {
+          "cutoff": 76,
+          "matched": 423,
+          "rank": 5,
+          "size": 423
+        }
+      },
+      "doi": "10.1109/tcad.2018.2801220",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2018.2801220",
+      "year": 2019
+    },
+    "journals/tcad/XingLSJQLWSW20": {
+      "citations": 74,
+      "cohorts": {
+        "eda": {
+          "cutoff": 60,
+          "matched": 679,
+          "rank": 19,
+          "size": 679
+        }
+      },
+      "doi": "10.1109/tcad.2019.2930577",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2019.2930577",
+      "year": 2020
+    },
+    "journals/tcad/XuGCYZKW22": {
+      "citations": 59,
+      "cohorts": {
+        "eda": {
+          "cutoff": 43,
+          "matched": 710,
+          "rank": 13,
+          "size": 712
+        }
+      },
+      "doi": "10.1109/tcad.2021.3131550",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2021.3131550",
+      "year": 2022
+    },
+    "journals/tcad/XuWJSL22": {
+      "citations": 45,
+      "cohorts": {
+        "eda": {
+          "cutoff": 43,
+          "matched": 710,
+          "rank": 26,
+          "size": 712
+        }
+      },
+      "doi": "10.1109/tcad.2021.3116463",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2021.3116463",
+      "year": 2022
+    },
+    "journals/tcad/YanHWSL22": {
+      "citations": 44,
+      "cohorts": {
+        "eda": {
+          "cutoff": 43,
+          "matched": 710,
+          "rank": 29,
+          "size": 712
+        }
+      },
+      "doi": "10.1109/tcad.2021.3121347",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2021.3121347",
+      "year": 2022
+    },
+    "journals/tcad/YangLDMYY20": {
+      "citations": 79,
+      "cohorts": {
+        "eda": {
+          "cutoff": 60,
+          "matched": 679,
+          "rank": 17,
+          "size": 679
+        }
+      },
+      "doi": "10.1109/tcad.2019.2939329",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2019.2939329",
+      "year": 2020
+    },
+    "journals/tcad/YangSZMYY19": {
+      "citations": 98,
+      "cohorts": {
+        "eda": {
+          "cutoff": 76,
+          "matched": 423,
+          "rank": 16,
+          "size": 423
+        }
+      },
+      "doi": "10.1109/tcad.2018.2837078",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2018.2837078",
+      "year": 2019
+    },
+    "journals/tcad/YeCL23": {
+      "citations": 58,
+      "cohorts": {
+        "eda": {
+          "cutoff": 40,
+          "matched": 759,
+          "rank": 16,
+          "size": 762
+        }
+      },
+      "doi": "10.1109/tcad.2022.3179246",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2022.3179246",
+      "year": 2023
+    },
+    "journals/tcad/YesilBK19": {
+      "citations": 90,
+      "cohorts": {
+        "eda": {
+          "cutoff": 76,
+          "matched": 423,
+          "rank": 18,
+          "size": 423
+        }
+      },
+      "doi": "10.1109/tcad.2018.2834399",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2018.2834399",
+      "year": 2019
+    },
+    "journals/tcad/YinMBKP23": {
+      "citations": 61,
+      "cohorts": {
+        "eda": {
+          "cutoff": 40,
+          "matched": 759,
+          "rank": 13,
+          "size": 762
+        }
+      },
+      "doi": "10.1109/tcad.2022.3213211",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2022.3213211",
+      "year": 2023
+    },
+    "journals/tcad/YinWZLW23": {
+      "citations": 44,
+      "cohorts": {
+        "eda": {
+          "cutoff": 40,
+          "matched": 759,
+          "rank": 29,
+          "size": 762
+        }
+      },
+      "doi": "10.1109/tcad.2022.3221694",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2022.3221694",
+      "year": 2023
+    },
+    "journals/tcad/YuCMY23": {
+      "citations": 42,
+      "cohorts": {
+        "eda": {
+          "cutoff": 40,
+          "matched": 759,
+          "rank": 31,
+          "size": 762
+        }
+      },
+      "doi": "10.1109/tcad.2022.3175939",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2022.3175939",
+      "year": 2023
+    },
+    "journals/tcad/YuanSCNRC22": {
+      "citations": 43,
+      "cohorts": {
+        "eda": {
+          "cutoff": 43,
+          "matched": 710,
+          "rank": 33,
+          "size": 712
+        }
+      },
+      "doi": "10.1109/tcad.2021.3079166",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2021.3079166",
+      "year": 2022
+    },
+    "journals/tcad/ZhangHXWCH21": {
+      "citations": 79,
+      "cohorts": {
+        "eda": {
+          "cutoff": 55,
+          "matched": 452,
+          "rank": 12,
+          "size": 452
+        }
+      },
+      "doi": "10.1109/tcad.2020.3046665",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2020.3046665",
+      "year": 2021
+    },
+    "journals/tcad/ZhangSFZPC19": {
+      "citations": 232,
+      "cohorts": {
+        "eda": {
+          "cutoff": 76,
+          "matched": 423,
+          "rank": 3,
+          "size": 423
+        }
+      },
+      "doi": "10.1109/tcad.2017.2785257",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2017.2785257",
+      "year": 2019
+    },
+    "journals/tcad/ZhangYYZZ22": {
+      "citations": 125,
+      "cohorts": {
+        "analog": {
+          "cutoff": 69,
+          "matched": 260,
+          "rank": 5,
+          "size": 260
+        },
+        "eda": {
+          "cutoff": 43,
+          "matched": 710,
+          "rank": 5,
+          "size": 712
+        }
+      },
+      "doi": "10.1109/tcad.2021.3054811",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2021.3054811",
+      "year": 2022
+    },
+    "journals/tcad/ZhaoBG18": {
+      "citations": 480,
+      "cohorts": {
+        "eda": {
+          "cutoff": 81,
+          "matched": 496,
+          "rank": 3,
+          "size": 497
+        }
+      },
+      "doi": "10.1109/tcad.2018.2858384",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2018.2858384",
+      "year": 2018
+    },
+    "journals/tcad/ZhaoZ22": {
+      "citations": 59,
+      "cohorts": {
+        "eda": {
+          "cutoff": 43,
+          "matched": 710,
+          "rank": 13,
+          "size": 712
+        }
+      },
+      "doi": "10.1109/tcad.2022.3153437",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2022.3153437",
+      "year": 2022
+    },
+    "journals/tcad/ZhouCZCWH22": {
+      "citations": 57,
+      "cohorts": {
+        "eda": {
+          "cutoff": 43,
+          "matched": 710,
+          "rank": 17,
+          "size": 712
+        }
+      },
+      "doi": "10.1109/tcad.2021.3068095",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2021.3068095",
+      "year": 2022
+    },
+    "journals/tcad/ZhouLF20": {
+      "citations": 74,
+      "cohorts": {
+        "eda": {
+          "cutoff": 60,
+          "matched": 679,
+          "rank": 19,
+          "size": 679
+        }
+      },
+      "doi": "10.1109/tcad.2020.2969647",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2020.2969647",
+      "year": 2020
+    },
+    "journals/tcad/ZhouLGS23": {
+      "citations": 67,
+      "cohorts": {
+        "eda": {
+          "cutoff": 40,
+          "matched": 759,
+          "rank": 11,
+          "size": 762
+        }
+      },
+      "doi": "10.1109/tcad.2022.3170848",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2022.3170848",
+      "year": 2023
+    },
+    "journals/tcad/ZhouPW22": {
+      "citations": 72,
+      "cohorts": {
+        "analog": {
+          "cutoff": 69,
+          "matched": 260,
+          "rank": 11,
+          "size": 260
+        },
+        "eda": {
+          "cutoff": 43,
+          "matched": 710,
+          "rank": 10,
+          "size": 712
+        }
+      },
+      "doi": "10.1109/tcad.2022.3166637",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2022.3166637",
+      "year": 2022
+    },
+    "journals/tcad/ZhouSZWCHH19": {
+      "citations": 139,
+      "cohorts": {
+        "eda": {
+          "cutoff": 76,
+          "matched": 423,
+          "rank": 8,
+          "size": 423
+        }
+      },
+      "doi": "10.1109/tcad.2018.2883993",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2018.2883993",
+      "year": 2019
+    },
+    "journals/tcad/ZhuSXZDXNCHCXYW23": {
+      "citations": 79,
+      "cohorts": {
+        "eda": {
+          "cutoff": 40,
+          "matched": 759,
+          "rank": 7,
+          "size": 762
+        }
+      },
+      "doi": "10.1109/tcad.2023.3251696",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2023.3251696",
+      "year": 2023
+    },
+    "journals/tcad/ZhuoLGHS20": {
+      "citations": 79,
+      "cohorts": {
+        "eda": {
+          "cutoff": 60,
+          "matched": 679,
+          "rank": 17,
+          "size": 679
+        }
+      },
+      "doi": "10.1109/tcad.2019.2917844",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2019.2917844",
+      "year": 2020
+    },
+    "journals/tcad/ZulehnerPW19": {
+      "citations": 305,
+      "cohorts": {
+        "eda": {
+          "cutoff": 76,
+          "matched": 423,
+          "rank": 1,
+          "size": 423
+        }
+      },
+      "doi": "10.1109/tcad.2018.2846658",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2018.2846658",
+      "year": 2019
+    },
+    "journals/tcad/ZulehnerW19": {
+      "citations": 133,
+      "cohorts": {
+        "eda": {
+          "cutoff": 76,
+          "matched": 423,
+          "rank": 9,
+          "size": 423
+        }
+      },
+      "doi": "10.1109/tcad.2018.2834427",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcad.2018.2834427",
+      "year": 2019
+    },
+    "journals/tches/XingL21": {
+      "citations": 222,
+      "cohorts": {
+        "digital": {
+          "cutoff": 107,
+          "matched": 201,
+          "rank": 2,
+          "size": 204
+        }
+      },
+      "doi": "10.46586/tches.v2021.i2.328-356",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.46586/tches.v2021.i2.328-356",
+      "year": 2021
+    },
+    "journals/tcsv/ChenYLCH18": {
+      "citations": 138,
+      "cohorts": {
+        "digital": {
+          "cutoff": 93,
+          "matched": 140,
+          "rank": 4,
+          "size": 143
+        }
+      },
+      "doi": "10.1109/tcsvt.2017.2703946",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tcsvt.2017.2703946",
+      "year": 2018
+    },
+    "journals/tmc/WangXLXHZ23": {
+      "citations": 111,
+      "cohorts": {
+        "ai-arch-opt": {
+          "cutoff": 104,
+          "matched": 64,
+          "rank": 2,
+          "size": 71
+        }
+      },
+      "doi": "10.1109/tmc.2022.3147792",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tmc.2022.3147792",
+      "year": 2023
+    },
+    "journals/tnn/AimarMCRTLMCLLD19": {
+      "citations": 239,
+      "cohorts": {
+        "ai-codesign": {
+          "cutoff": 239,
+          "matched": 121,
+          "rank": 6,
+          "size": 121
+        }
+      },
+      "doi": "10.1109/tnnls.2018.2852335",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tnnls.2018.2852335",
+      "year": 2019
+    },
+    "journals/tnn/HuangWCLZLH22": {
+      "citations": 112,
+      "cohorts": {
+        "ai-codesign": {
+          "cutoff": 103,
+          "matched": 212,
+          "rank": 8,
+          "size": 214
+        },
+        "digital": {
+          "cutoff": 112,
+          "matched": 220,
+          "rank": 11,
+          "size": 221
+        }
+      },
+      "doi": "10.1109/tnnls.2021.3055814",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tnnls.2021.3055814",
+      "year": 2022
+    },
+    "journals/todaes/CaiLLLTWZH22": {
+      "citations": 142,
+      "cohorts": {
+        "eda": {
+          "cutoff": 43,
+          "matched": 710,
+          "rank": 3,
+          "size": 712
+        }
+      },
+      "doi": "10.1145/3486618",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1145/3486618",
+      "year": 2022
+    },
+    "journals/todaes/FerrettiCZAP23": {
+      "citations": 40,
+      "cohorts": {
+        "eda": {
+          "cutoff": 40,
+          "matched": 759,
+          "rank": 35,
+          "size": 762
+        }
+      },
+      "doi": "10.1145/3570925",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1145/3570925",
+      "year": 2023
+    },
+    "journals/todaes/IslamK19": {
+      "citations": 78,
+      "cohorts": {
+        "eda": {
+          "cutoff": 76,
+          "matched": 423,
+          "rank": 20,
+          "size": 423
+        }
+      },
+      "doi": "10.1145/3315669",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1145/3315669",
+      "year": 2019
+    },
+    "journals/todaes/MundhenkPMSLFC17": {
+      "citations": 88,
+      "cohorts": {
+        "eda": {
+          "cutoff": 61,
+          "matched": 414,
+          "rank": 11,
+          "size": 419
+        }
+      },
+      "doi": "10.1145/2960407",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1145/2960407",
+      "year": 2017
+    },
+    "journals/todaes/ShamsiLPFPJ19": {
+      "citations": 88,
+      "cohorts": {
+        "eda": {
+          "cutoff": 76,
+          "matched": 423,
+          "rank": 19,
+          "size": 423
+        }
+      },
+      "doi": "10.1145/3342099",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1145/3342099",
+      "year": 2019
+    },
+    "journals/todaes/SohrabizadehYGC22": {
+      "citations": 106,
+      "cohorts": {
+        "eda": {
+          "cutoff": 43,
+          "matched": 710,
+          "rank": 6,
+          "size": 712
+        }
+      },
+      "doi": "10.1145/3494534",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1145/3494534",
+      "year": 2022
+    },
+    "journals/todaes/SunCLCYY22": {
+      "citations": 44,
+      "cohorts": {
+        "eda": {
+          "cutoff": 43,
+          "matched": 710,
+          "rank": 29,
+          "size": 712
+        }
+      },
+      "doi": "10.1145/3503540",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1145/3503540",
+      "year": 2022
+    },
+    "journals/todaes/XuRSVFT19": {
+      "citations": 76,
+      "cohorts": {
+        "eda": {
+          "cutoff": 76,
+          "matched": 423,
+          "rank": 21,
+          "size": 423
+        }
+      },
+      "doi": "10.1145/3315571",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1145/3315571",
+      "year": 2019
+    },
+    "journals/trets/BobdaMCETVEKHLH22": {
+      "citations": 153,
+      "cohorts": {
+        "digital": {
+          "cutoff": 112,
+          "matched": 220,
+          "rank": 4,
+          "size": 221
+        }
+      },
+      "doi": "10.1145/3506713",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1145/3506713",
+      "year": 2022
+    },
+    "journals/trets/LiuDJXLZX17": {
+      "citations": 99,
+      "cohorts": {
+        "digital": {
+          "cutoff": 87,
+          "matched": 141,
+          "rank": 6,
+          "size": 156
+        }
+      },
+      "doi": "10.1145/3079758",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1145/3079758",
+      "year": 2017
+    },
+    "journals/trets/MurrayPZWELSGWW20": {
+      "citations": 306,
+      "cohorts": {
+        "digital": {
+          "cutoff": 139,
+          "matched": 198,
+          "rank": 3,
+          "size": 204
+        }
+      },
+      "doi": "10.1145/3388617",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1145/3388617",
+      "year": 2020
+    },
+    "journals/trets/NechiGMMBB23": {
+      "citations": 86,
+      "cohorts": {
+        "ai-codesign": {
+          "cutoff": 70,
+          "matched": 240,
+          "rank": 8,
+          "size": 244
+        },
+        "digital": {
+          "cutoff": 70,
+          "matched": 259,
+          "rank": 8,
+          "size": 261
+        }
+      },
+      "doi": "10.1145/3613963",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1145/3613963",
+      "year": 2023
+    },
+    "journals/tvlsi/CavalcanteSZSB20": {
+      "citations": 139,
+      "cohorts": {
+        "digital": {
+          "cutoff": 139,
+          "matched": 198,
+          "rank": 9,
+          "size": 204
+        }
+      },
+      "doi": "10.1109/tvlsi.2019.2950087",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tvlsi.2019.2950087",
+      "year": 2020
+    },
+    "journals/tvlsi/GautschiSTLPRFG17": {
+      "citations": 478,
+      "cohorts": {
+        "digital": {
+          "cutoff": 87,
+          "matched": 141,
+          "rank": 2,
+          "size": 156
+        }
+      },
+      "doi": "10.1109/tvlsi.2017.2654506",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tvlsi.2017.2654506",
+      "year": 2017
+    },
+    "journals/tvlsi/GharpindeTDS18": {
+      "citations": 81,
+      "cohorts": {
+        "eda": {
+          "cutoff": 81,
+          "matched": 496,
+          "rank": 24,
+          "size": 497
+        }
+      },
+      "doi": "10.1109/tvlsi.2017.2763171",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tvlsi.2017.2763171",
+      "year": 2018
+    },
+    "journals/tvlsi/KalaJMS19": {
+      "citations": 134,
+      "cohorts": {
+        "digital": {
+          "cutoff": 134,
+          "matched": 188,
+          "rank": 9,
+          "size": 189
+        }
+      },
+      "doi": "10.1109/tvlsi.2019.2941250",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tvlsi.2019.2941250",
+      "year": 2019
+    },
+    "journals/tvlsi/LiSZZZ23": {
+      "citations": 83,
+      "cohorts": {
+        "ai-codesign": {
+          "cutoff": 70,
+          "matched": 240,
+          "rank": 9,
+          "size": 244
+        }
+      },
+      "doi": "10.1109/tvlsi.2023.3279349",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tvlsi.2023.3279349",
+      "year": 2023
+    },
+    "journals/tvlsi/LianLSDZJ19": {
+      "citations": 152,
+      "cohorts": {
+        "digital": {
+          "cutoff": 134,
+          "matched": 188,
+          "rank": 7,
+          "size": 189
+        }
+      },
+      "doi": "10.1109/tvlsi.2019.2913958",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tvlsi.2019.2913958",
+      "year": 2019
+    },
+    "journals/tvlsi/NguyenNKL19": {
+      "citations": 427,
+      "cohorts": {
+        "ai-codesign": {
+          "cutoff": 239,
+          "matched": 121,
+          "rank": 1,
+          "size": 121
+        },
+        "digital": {
+          "cutoff": 134,
+          "matched": 188,
+          "rank": 2,
+          "size": 189
+        }
+      },
+      "doi": "10.1109/tvlsi.2019.2905242",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tvlsi.2019.2905242",
+      "year": 2019
+    },
+    "journals/tvlsi/PengHLZXWLCZ19": {
+      "citations": 179,
+      "cohorts": {
+        "digital": {
+          "cutoff": 134,
+          "matched": 188,
+          "rank": 4,
+          "size": 189
+        }
+      },
+      "doi": "10.1109/tvlsi.2018.2879341",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tvlsi.2018.2879341",
+      "year": 2019
+    },
+    "journals/tvlsi/SridharanSRR23": {
+      "citations": 71,
+      "cohorts": {
+        "ai-codesign": {
+          "cutoff": 70,
+          "matched": 240,
+          "rank": 11,
+          "size": 244
+        }
+      },
+      "doi": "10.1109/tvlsi.2023.3282046",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tvlsi.2023.3282046",
+      "year": 2023
+    },
+    "journals/tvlsi/YuWZWH20": {
+      "citations": 140,
+      "cohorts": {
+        "ai-codesign": {
+          "cutoff": 140,
+          "matched": 160,
+          "rank": 8,
+          "size": 160
+        },
+        "digital": {
+          "cutoff": 139,
+          "matched": 198,
+          "rank": 8,
+          "size": 204
+        }
+      },
+      "doi": "10.1109/tvlsi.2019.2939726",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tvlsi.2019.2939726",
+      "year": 2020
+    },
+    "journals/tvlsi/ZarubaB19": {
+      "citations": 443,
+      "cohorts": {
+        "digital": {
+          "cutoff": 134,
+          "matched": 188,
+          "rank": 1,
+          "size": 189
+        }
+      },
+      "doi": "10.1109/tvlsi.2019.2926114",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/tvlsi.2019.2926114",
+      "year": 2019
+    },
+    "journals/twc/AbbasGZ17": {
+      "citations": 126,
+      "cohorts": {
+        "analog": {
+          "cutoff": 102,
+          "matched": 249,
+          "rank": 6,
+          "size": 249
+        }
+      },
+      "doi": "10.1109/twc.2017.2757919",
+      "fetchedAt": "2026-12-08",
+      "url": "https://api.crossref.org/works/10.1109/twc.2017.2757919",
+      "year": 2017
+    }
+  },
+  "schemaVersion": 1,
+  "source": "Crossref",
+  "throughYear": 2023
+}

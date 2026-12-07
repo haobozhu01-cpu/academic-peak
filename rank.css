@@ -106,3 +106,9 @@ select { background:var(--bg); border:1px solid var(--strong); border-radius:5px
 .author-btn .byline { color:var(--muted); font-weight:450; } .person-detail p { overflow-wrap:anywhere; }
 
 .rank-output .missing-institution { white-space:normal; overflow:visible; } .missing-institution a { text-underline-offset:2px; }
+.score-breakdown { margin:9px 0; padding:7px 0; border-block:1px solid var(--line); }
+.score-parts,.score-parts > div { display:flex; flex-wrap:wrap; align-items:baseline; }
+.score-parts { margin:4px 0; gap:4px 18px; }
+.score-parts dt { color:var(--muted); font-size:12px; }
+.score-parts dd { margin:0 0 0 5px; font-weight:600; font-variant-numeric:tabular-nums; }
+.classic-evidence li + li { margin-top:5px; }

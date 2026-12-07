@@ -1,32 +1,40 @@
 {
-  "affiliationCount": 100175,
+  "affiliationCount": 100176,
   "affiliationsPath": "data/affiliations.jsonl.gz",
   "asOf": "2026-12-08",
   "authorNames": {
-    "count": 88,
+    "count": 96,
     "path": "data/author-names.json",
-    "sha256": "2aad306c53627a7f4e8a10acfe7ded6ef088485e104bada26b8c952cd17cce8e"
+    "sha256": "d5076d7ac547d1ebfad2860baf5cedd254fbc62cf83f2a60ef58f93a51ddb81d"
   },
   "authorSignaturesWithID": 2907020,
   "authorSignaturesWithoutID": 250788,
+  "classicEvidence": {
+    "bytes": 158318,
+    "count": 372,
+    "path": "data/classic-evidence.json",
+    "sha256": "baedd0ea961bf38a004add46487bff97460a2ed00ea43c809322d8c2f8564244"
+  },
   "coveragePath": "data/coverage.json",
   "curatedAxes": {
+    "ai-arch-opt": "AI 算法与体系结构优化",
     "ai-codesign": "AI 算法与体系结构与芯片的协同优化设计",
     "analog": "模拟电路设计",
     "digital": "数字集成电路设计",
     "eda": "EDA",
     "robotics": "芯片与机器人"
   },
-  "curatedCount": 12,
+  "curatedCount": 18,
   "curatedPath": "data/curated.json",
   "dtcoCount": 73,
   "dtcoPath": "data/dtco.json",
   "fieldCounts": {
-    "ai-codesign": 1658,
-    "analog": 2881,
-    "digital": 2193,
+    "ai-arch-opt": 768,
+    "ai-codesign": 1807,
+    "analog": 2925,
+    "digital": 2409,
     "eda": 6307,
-    "robotics": 88
+    "robotics": 99
   },
   "files": [
     {
@@ -104,12 +112,12 @@
   "focusPath": "data/focus.json",
   "lastYear": 2026,
   "ratingInput": {
-    "bytes": 1854726,
-    "count": 12085,
+    "bytes": 2128519,
+    "count": 12912,
     "path": "data/rating-input.json.gz",
-    "people": 29550,
+    "people": 32141,
     "schemaVersion": 1,
-    "sha256": "e0a90eca0251462a2b62ec7da18547fcda86a39f094cb1d15941a155a9f14411"
+    "sha256": "0722cc63566035d53a9c560c66b0fb522d23b49d3eb0253eafb7e46dc9053790"
   },
   "recognitionCounts": {
     "Anantha P. Chandrakasan Award for Distinguished-Technical-Paper": 1,
@@ -126,11 +134,17 @@
   },
   "recognitionCoveragePath": "data/recognition-coverage.json",
   "recognitionPath": "data/recognition.json",
+  "researchGroups": {
+    "count": 6,
+    "members": 22,
+    "path": "data/research-groups.json",
+    "sha256": "9a9bceb25f749b3906ff01f93862de16e8f91671febcb77d5728a31bbb916875"
+  },
   "schemaVersion": 1,
   "scholarProfiles": {
-    "count": 28,
+    "count": 22,
     "path": "data/scholar-profiles.json",
-    "sha256": "130b03ae53e5070a2eaba05dba112b0b882d357cc05d883ff53e00d4e0c79939"
+    "sha256": "d77217100c4dbefec6c9d78de050f4cdbd2847ab112b453636efe6eef07244e2"
   },
   "sourcesPath": "data/sources.json",
   "total": 672213,

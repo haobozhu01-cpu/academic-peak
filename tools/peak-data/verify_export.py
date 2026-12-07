@@ -52,7 +52,8 @@ def verify(data):
     for venue in report['venues']:
         check(counts[venue['id']] == venue['count'], f"Venue coverage mismatch {venue['id']}")
     groups = load(root/manifest['focusPath'])['fields']
-    check(set(groups) == {'analog','digital','eda','ai-codesign','robotics'}, 'Field set')
+    tracks = load(root/'tracks.json')
+    check(set(groups) == {track['id'] for track in tracks}, 'Field set')
     for tag, info in groups.items():
         path = root/info['path']
         check(hashlib.sha256(path.read_bytes()).hexdigest()==info['sha256'], path)
@@ -87,6 +88,24 @@ def verify(data):
     works=rating_data['papers']
     check(len(works)==len({p['key'] for p in works})==info['count'], 'Rating input count')
     check(all(p['key'] in keys and p['tags'] and p['level'] in ('A','B','补充') and set(p['authorIds'])<=people for p in works), 'Rating input records')
+    classic_info=manifest['classicEvidence']
+    historic_path=root/classic_info['path']
+    historic=load(historic_path)
+    check(hashlib.sha256(historic_path.read_bytes()).hexdigest()==classic_info['sha256']
+          and len(historic['papers'])==classic_info['count'], 'Historical citation integrity')
+    check(historic['throughYear']==manifest['lastYear']-3 and historic['asOf']==manifest['asOf'], 'Scoring years')
+    check({w['key']:w['classic'] for w in works if 'classic' in w}==historic['papers'], 'Embedded citation evidence')
+    check(all(r['year']<=historic['throughYear'] and r['citations']>=20 and r['cohorts']
+              for r in historic['papers'].values()), 'Historical eligibility')
+    teams_info=manifest['researchGroups']
+    teams_path=root/teams_info['path']
+    teams=load(teams_path)
+    check(hashlib.sha256(teams_path.read_bytes()).hexdigest()==teams_info['sha256'] and
+          set(teams['members'])=={a['id'] for a in rating_data['people'] if a.get('researchGroup')}, 'Team evidence')
+    check(all(len(g['evidence'])>=2 and all(manifest['lastYear']-2<=p['year']<=manifest['lastYear']
+              for p in g['evidence']) for g in teams['groups'].values()), 'Team publications')
+    check(all(r['recentWorks']+r['historicalHighCitedCount']==r['works'] and r.get('institutionBonus',0)>=0
+              for r in ranking if 'recentWorks' in r and 'historicalHighCitedCount' in r), 'Rank breakdown')
     dtco = load(root/manifest['dtcoPath'])
     check(len(dtco['papers']) == dtco['total'] == manifest['dtcoCount'] == sum(dtco['byYear'].values()), 'DTCO counts')
     check(all(r['key'] in keys and r['basis'] in ('title','abstract') and urlsplit(r['evidenceUrl']).scheme in ('http','https') for r in dtco['papers']), 'DTCO evidence')

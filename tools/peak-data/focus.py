@@ -1,4 +1,4 @@
-"""Conservative, nonexclusive candidate labels for the five public research areas.
+"""Conservative, nonexclusive candidate labels for the public research areas.
 
 Only the work title, a small set of dedicated venue IDs, and cited reading-list
 records are evidence. A label is for browsing and has no ranking weight.
@@ -10,7 +10,9 @@ import unicodedata
 from functools import lru_cache
 from pathlib import Path
 
-AREAS = ("analog", "digital", "eda", "ai-codesign", "robotics")
+from ai_arch_opt import TOPICS as AI_ARCH_TOPICS, classify_title as classify_ai_arch
+
+AREAS = ("analog", "digital", "eda", "ai-codesign", "ai-arch-opt", "robotics")
 EDA_VENUES = {
     "journals/tcad": "IEEE TCAD",
     "journals/todaes": "ACM TODAES",
@@ -50,7 +52,9 @@ ANALOG = terms(
     r"serdes|(?:clock and data recovery|clock recovery) circuits?|dc dc converters?|buck (?:boost )?converters?|current steering dacs?|bias current generators?|"
     r"(?:rf|millimeter wave|mmwave|radio frequency) (?:receivers?|transceivers?|mixers?|power amplifiers?)"
 )
-ANALOG_SHORT = terms(r"adcs?|dacs?|plls?|ldos?|vcos?|op amps?|pam\s*4 transceivers?")
+ANALOG_SHORT = terms(
+    r"adcs?|dacs?|plls?|ldos?|vcos?|op amps?|(?:pam\s*4|nrz) (?:transceivers?|receivers?|transmitters?)"
+)
 SILICON = terms(
     r"cmos|finfet|bicmos|asics?|chips?|on chip|mixed signal|fabricated|"
     r"\d+\s*nm(?:\s+(?:cmos|technology|process))?|integrated circuits?"
@@ -65,7 +69,10 @@ DIGITAL = terms(
     r"(?:protocols?|mechanisms?|microarchitectures?|units?|circuits?)"
 )
 DIGITAL_CONTEXT = terms(
-    r"system on (?:a )?chip|memory controllers?|dram controllers?|clock gating|power gating|multi voltage domains?|cache coherence|built in self test|scan chains?|scan compression|scan architectures?|out of order (?:processors?|cores?)"
+    r"system on (?:a )?chip|memory controllers?|dram controllers?|clock gating|power gating|multi voltage domains?|cache coherence|built in self test|scan chains?|scan compression|scan architectures?|out of order (?:processors?|cores?)|"
+    r"(?:die to die|through silicon|thru silicon|3 ?d ?ic) interconnects?|(?:through|thru) silicon interfaces?|"
+    r"programmable interconnect fabrics?|networks? on (?:active )?interposers?|"
+    r"(?:compute|computing) in memory macros?|(?:sram|rram) macros?|cim (?:accelerators?|macros?|architectures?)"
 )
 FPGA = terms(r"fpgas?|field programmable gate arrays?")
 HARDWARE_DESIGN = terms(
@@ -92,7 +99,9 @@ AI = terms(
     r"neural networks?|(?:deep|machine) learning|(?:deep|convolutional|graph|spiking|recurrent) neural|"
     r"large language models?|llms?|[dcgr]nns?|transformer (?:models?|inference|training|networks?)|"
     r"transformers|deep neural network inference|tensor processing units?|neural processing units?|"
-    r"vision transformers?|self attention|diffusion models?|artificial intelligence|ai inference|point neural"
+    r"vision transformers?|self attention|diffusion models?|artificial intelligence|ai inference|point neural|"
+    r"transformer (?:accelerators?|processors?|deployment)|mixture of experts?|vision language models?|vlms?|"
+    r"neural radiance fields?|nerf"
 )
 POWER_TRANSFORMER = terms(
     r"(?:power|solid state|distribution|current|planar|high frequency|isolation|impedance) transformers?"
@@ -107,6 +116,12 @@ AI_HARDWARE = terms(
 AI_COMPUTE = terms(
     r"accelerators?|acceleration|inference engines?|processors?|coprocessors?|dataflow engines?"
 )
+AI_CIRCUIT_PLATFORM = terms(
+    r"(?:compute|computing|processing) (?:in|near) memory|near memory (?:tile )?processing units?|"
+    r"(?:cim|rram|sram) (?:macros?|accelerators?)|(?:npu|hbm) pim|pim (?:systems?|architectures?)|"
+    r"(?:multi )?chiplet (?:systems?|architectures?)"
+)
+PROCESSOR = terms(r"(?:co)?processors?|accelerators?")
 GPU = terms(r"gpus?|gpu based|graphics processing units?")
 GPU_MECHANISM = terms(
     r"kernels?|compilers?|tiling|operator fusion|memory hierarchy|tensor cores?|memory movement|io aware"
@@ -132,22 +147,12 @@ def normalized_doi(value):
 def curated():
     by_key, by_doi = {}, {}
     here = Path(__file__).resolve().parent
-    for filename in (
-        "curated-hardware.json",
-        "curated-dtco.json",
-        "curated-robotics.json",
-    ):
-        for item in json.loads((here / filename).read_text()):
-            reasons = {
-                axis: "已核对精选原文。" + item["why"]
-                for axis in item["axes"]
-                if axis in AREAS
-            }
-            if reasons:
-                if item.get("key"):
-                    by_key[item["key"]] = reasons
-                if item.get("doi"):
-                    by_doi[normalized_doi(item["doi"])] = reasons
+    for path in sorted(here.glob("curated-*.json")):
+        for item in json.loads(path.read_text()):
+            if item.get("key"):
+                by_key[item["key"]] = item
+            if item.get("doi"):
+                by_doi[normalized_doi(item["doi"])] = item
     return by_key, by_doi
 
 
@@ -167,11 +172,17 @@ def classify(work):
     reviewed = by_doi.get(normalized_doi(work.get("doi"))) or by_key.get(
         work.get("key")
     )
-    if reviewed:
-        return reviewed.copy()
     title = cleaned(work.get("title"))
     venue = work.get("venue")
-    labels = {}
+    labels = {axis: "已核对精选原文。" + reviewed["why"]
+              for axis in (reviewed or {}).get("axes", []) if axis in AREAS}
+    joint_reason = classify_ai_arch(work,title)
+    if joint_reason:
+        labels.setdefault("ai-arch-opt",joint_reason)
+    # Preserve previously audited classifications. New joint-only selections
+    # also pass through the original rules so they do not remove other labels.
+    if reviewed and any(axis != "ai-arch-opt" for axis in reviewed["axes"]):
+        return labels
     analog = ANALOG.search(title)
     if analog:
         labels["analog"] = evidence(analog)
@@ -228,12 +239,14 @@ def classify(work):
     ai = AI.search(title)
     if (
         ai
-        and ai.group(0).casefold() == "transformers"
+        and "transformer" in ai.group(0).casefold()
         and POWER_TRANSFORMER.search(title)
     ):
         ai = AI.search(POWER_TRANSFORMER.sub(" ", title))
     if ai:
         implementation = AI_HARDWARE.search(title)
+        if not implementation and venue in ARCH_VENUES:
+            implementation = AI_CIRCUIT_PLATFORM.search(title)
         if implementation:
             labels["ai-codesign"] = (
                 joint(ai, implementation)
@@ -262,11 +275,11 @@ def classify(work):
         hardware = ROBOT_HW.search(title)
         if hardware:
             labels["robotics"] = joint(robot, hardware)
-        elif venue in CIRCUIT_VENUES:
+        elif venue in CIRCUIT_VENUES or (venue in ARCH_VENUES and PROCESSOR.search(title)):
             engine = AI_COMPUTE.search(title)
             if engine:
                 labels["robotics"] = (
-                    joint(robot, engine) + "来源属于芯片或电路设计刊会。"
+                    joint(robot, engine) + "来源属于芯片或体系结构刊会。"
                 )
     return labels
 
@@ -278,13 +291,13 @@ SUBTOPIC_PATTERNS = {
     "analog.adc": r"adcs?|analog to digital (?:converters?|conversion)|successive approximation converters?",
     "analog.dac": r"dacs?|digital to analog (?:converters?|conversion)|current steering (?:converters?|dacs?)",
     "analog.pll-cdr": r"plls?|phase locked loops?|clock (?:and data|data) recovery|clock recovery (?:circuit|loop)s?",
-    "analog.serdes": r"serdes|serializers? deserializers?|(?:pam\s*4|wireline|electrical) (?:links?|transceivers?|receivers?)|wireline (?:analog )?front ends?",
+    "analog.serdes": r"serdes|serializers? deserializers?|(?:nrz|pam\s*4|wireline|electrical) (?:links?|transceivers?|receivers?|transmitters?)|wireline (?:analog )?front ends?",
     "analog.rf": r"(?:rf|mm ?wave|millimeter wave|radio frequency|sub thz) (?:transceivers?|transmitters?|receivers?|front ends?|mixers?|power amplifiers?)|rf cmos",
     "analog.pmic": r"low dropout (?:voltage )?regulators?|ldos?|power management (?:integrated circuits?|ics?)|pmics?|(?:buck|boost|buck boost|dc dc) converters?|on chip voltage regulators?",
     "analog.reference": r"bandgap (?:voltage )?references?|voltage reference circuits?|current reference circuits?|bias current generators?|biasing circuits?",
     "digital.rtl": r"register transfer level|rtl (?:design|implementation|microarchitecture|logic|code|verification)|(?:finite state machine|fsm) (?:logic|implementation|controller)",
     "digital.soc": r"system(?:s)? on (?:a )?chip|(?:amba|axi|ahb) (?:protocol|bus|interconnect)|on chip (?:system )?bus|soc (?:bus|subsystems?|integration|architectures?)",
-    "digital.noc": r"networks? on (?:a )?chip|on chip (?:networks?|interconnects?)|(?:noc|chiplet) (?:interconnects?|routers?|fabric)",
+    "digital.noc": r"networks? on (?:a )?chip|on chip (?:networks?|interconnects?)|(?:noc|chiplet) (?:interconnects?|routers?|fabric)|networks? on (?:active )?interposers?|die to die interconnects? with (?:replay|flow control|packet routing)",
     "digital.cpu": r"risc v|instruction set (?:architectures?|extensions?)|out of order (?:cores?|execution|processors?)|(?:processor|cpu) pipelines?|branch predictors?",
     "digital.memory": r"cache (?:controller|coheren(?:ce|cy)|hierarch(?:y|ies)|replacement|prefetch(?:er|ing)|partitioning)s?|memory controllers?|last level caches?|dram controllers?",
     "digital.cdc": r"clock domain crossings?|reset domain crossings?|(?:asynchronous|dual clock) fifos?|metastability (?:hardening|synchronizers?)",
@@ -303,7 +316,7 @@ SUBTOPIC_PATTERNS = {
     "ai-codesign.dataflow": r"tensor (?:dataflows?|mapping)|systolic arrays?|dataflow (?:mapping|accelerators?|architectures?)|weight stationary|output stationary",
     "ai-codesign.tiling": r"tiling|tensor tiles?|memory aware blocking|on chip (?:memory|buffer) (?:allocation|tiling|management)|io aware",
     "ai-codesign.compiler": r"compilers?|operator (?:fusion|scheduling)|graph compilation|kernel scheduling|tensor program (?:optimization|scheduling)",
-    "ai-codesign.pim": r"(?:near|in) memory (?:processing|computing|computation|acceleration)|(?:compute|computing|processing) (?:in|near) memory|processing using memory",
+    "ai-codesign.pim": r"(?:near|in) memory (?:processing|computing|computation|acceleration)|(?:compute|computing|processing) (?:in|near) memory|near memory (?:tile )?processing units?|(?:npu|hbm) pim|pim (?:systems?|architectures?)|cim (?:macros?|accelerators?)|processing using memory",
     "ai-codesign.joint-search": r"hardware aware (?:neural )?architecture search|(?:neural|network|model) (?:and|accelerator) (?:accelerator |hardware )?(?:co ?search|co ?design space exploration)|joint (?:architecture|design space) search|accelerator (?:and|network) (?:network |model )?co ?search",
     "ai-codesign.llm-inference": r"kv cach(?:e|es|ing)|key value cach(?:e|es|ing)|(?:llm|large language model)s? (?:decoding|inference|serving)|(?:inference|decoding) (?:for|of) (?:llms|large language models)",
     "robotics.sensor": r"visual inertial|inertial (?:measurement units?|sensors?)|sensor fusion|tactile (?:sensors?|sensing|arrays?)|multimodal (?:sens(?:ors?|ing)|perception)",
@@ -315,6 +328,7 @@ SUBTOPIC_PATTERNS = {
     "robotics.actuator": r"actuator (?:interfaces?|drivers?|control)|(?:motor|servo) drive circuits?|ethercat|can fd (?:interface|controller)s?",
     "robotics.safety": r"fault toleran(?:t|ce)|fault detection (?:and isolation|circuits?)|functional safety|safety (?:monitor|interlock|controller)s?|redundant (?:robot )?controllers?",
 }
+SUBTOPIC_PATTERNS.update({k:pattern for k,(_,pattern) in AI_ARCH_TOPICS.items()})
 DTCO_TITLE = terms(SUBTOPIC_PATTERNS["eda.dtco"])
 TOPIC_RULES = {
     axis: [
@@ -423,6 +437,9 @@ def subtopics(work, classified):
         return []
     title = cleaned(work.get("title"))
     picked = set(CURATED_TOPICS.get(normalized_doi(work.get("doi")), ()))
+    by_key, by_doi = curated()
+    reviewed = by_doi.get(normalized_doi(work.get("doi"))) or by_key.get(work.get("key"), {})
+    picked.update(reviewed.get("topics", ()))
     if work.get("key") == "conf/nips/DaoFERR22":
         picked.add("ai-codesign.tiling")
     session = session_topic(work)

@@ -178,7 +178,7 @@ class FocusTests(unittest.TestCase):
                     }.values()
                 )
             ),
-            [8] * 5,
+            [8] * len(AREAS),
         )
         self.assertEqual(subtopics(dict(title="A processor for robot SLAM"), {}), [])
         self.assertNotIn(

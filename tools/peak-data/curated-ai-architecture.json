@@ -1,0 +1,106 @@
+[
+  {
+    "title": "Efficient Memory Management for Large Language Model Serving with PagedAttention",
+    "year": 2023,
+    "venue": "SOSP",
+    "doi": "10.1145/3600006.3613165",
+    "key": "conf/sosp/KwonLZ0ZY0ZS23",
+    "url": "https://doi.org/10.1145/3600006.3613165",
+    "evidenceUrl": "https://arxiv.org/abs/2309.06180",
+    "axes": [
+      "ai-arch-opt"
+    ],
+    "topics": [
+      "ai-arch-opt.inference-serving"
+    ],
+    "why": "PagedAttention 将每个请求的 KV 缓存切成固定大小的块，允许逻辑相邻的块存放在不同显存位置；vLLM 利用这个映射按需分配显存，并在请求间共享相同的缓存块。",
+    "evidenceType": "ACM SOSP 正式论文与作者公开稿"
+  },
+  {
+    "title": "FlashAttention-2: Faster Attention with Better Parallelism and Work Partitioning",
+    "year": 2024,
+    "venue": "ICLR",
+    "key": "conf/iclr/Dao24",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/98ed250b203d1ac6b24bbcf263e3d4a7-Abstract-Conference.html",
+    "evidenceUrl": "https://arxiv.org/abs/2307.08691",
+    "axes": [
+      "ai-arch-opt"
+    ],
+    "topics": [
+      "ai-arch-opt.attention-io",
+      "ai-arch-opt.kernels"
+    ],
+    "why": "FlashAttention-2 将单个注意力头的计算分给多个 GPU 线程块，再重排块内各线程束的工作，减少通过共享内存交换中间结果的次数并提高计算单元占用率。",
+    "evidenceType": "ICLR 正式论文与作者公开稿"
+  },
+  {
+    "title": "HAQ: Hardware-Aware Automated Quantization With Mixed Precision",
+    "year": 2019,
+    "venue": "CVPR",
+    "doi": "10.1109/cvpr.2019.00881",
+    "key": "conf/cvpr/WangLLLH19",
+    "url": "https://doi.org/10.1109/CVPR.2019.00881",
+    "evidenceUrl": "https://openaccess.thecvf.com/content_CVPR_2019/papers/Wang_HAQ_Hardware-Aware_Automated_Quantization_With_Mixed_Precision_CVPR_2019_paper.pdf",
+    "axes": [
+      "ai-arch-opt"
+    ],
+    "topics": [
+      "ai-arch-opt.low-precision",
+      "ai-arch-opt.hardware-aware-search"
+    ],
+    "why": "HAQ 用强化学习为神经网络的不同层选择量化位宽，选择依据包括目标加速器模拟器返回的时延和能耗。由此可以比较同一网络在不同硬件约束下学出的混合精度方案。",
+    "evidenceType": "CVPR 官方开放论文"
+  },
+  {
+    "title": "Efficient large-scale language model training on GPU clusters using megatron-LM",
+    "year": 2021,
+    "venue": "SC",
+    "doi": "10.1145/3458817.3476209",
+    "key": "conf/sc/NarayananSCLPKV21",
+    "url": "https://doi.org/10.1145/3458817.3476209",
+    "evidenceUrl": "https://arxiv.org/abs/2104.04473",
+    "axes": [
+      "ai-arch-opt"
+    ],
+    "topics": [
+      "ai-arch-opt.communication",
+      "ai-arch-opt.parallel-training"
+    ],
+    "why": "Megatron-LM 在 GPU 集群上组合张量、流水线与数据并行。论文分析划分方式对设备间通信的影响，并用交错流水线调度减少部分 GPU 等待其他阶段的时间。",
+    "evidenceType": "ACM SC 正式论文与作者公开稿"
+  },
+  {
+    "title": "SparTA: Deep-Learning Model Sparsity via Tensor-with-Sparsity-Attribute",
+    "year": 2022,
+    "venue": "OSDI",
+    "key": "conf/osdi/ZhengLZMY0WYZ22",
+    "url": "https://www.usenix.org/conference/osdi22/presentation/zheng-ningxin",
+    "evidenceUrl": "https://www.usenix.org/system/files/osdi22-zheng-ningxin.pdf",
+    "axes": [
+      "ai-arch-opt"
+    ],
+    "topics": [
+      "ai-arch-opt.sparse-mapping",
+      "ai-arch-opt.kernels"
+    ],
+    "why": "SparTA 把稀疏模式记录为张量属性，让属性沿计算图传播，再按模式和目标硬件选择或生成专用算子。这样才能把模型中的零值转化成可节省的计算和访存。",
+    "evidenceType": "USENIX OSDI 正式论文"
+  },
+  {
+    "title": "ZeRO: memory optimizations toward training trillion parameter models",
+    "year": 2020,
+    "venue": "SC",
+    "doi": "10.1109/sc41405.2020.00024",
+    "key": "conf/sc/RajbhandariRRH20",
+    "url": "https://doi.org/10.1109/SC41405.2020.00024",
+    "evidenceUrl": "https://arxiv.org/abs/1910.02054",
+    "axes": [
+      "ai-arch-opt"
+    ],
+    "topics": [
+      "ai-arch-opt.parallel-training"
+    ],
+    "why": "ZeRO 对数据并行训练中的优化器状态、梯度和参数分阶段切分，消除各设备重复保存的副本；论文逐阶段分析节省的显存以及通信开销。",
+    "evidenceType": "IEEE SC 正式论文与作者公开稿"
+  }
+]

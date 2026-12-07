@@ -1,0 +1,289 @@
+{
+  "asOf": "2026-12-08",
+  "groups": {
+    "tsinghua-sun-lab": {
+      "name": "清华大学孙楠混合信号集成电路课题组（Sun Research Group）",
+      "kind": "lab",
+      "groupUrl": "https://sunlab.ee.tsinghua.edu.cn/en/",
+      "activeYear": 2026,
+      "evidence": [
+        {
+          "key": "conf/isscc/HeGJZSJ24",
+          "title": "9.3 A 71dB SNDR 200MHz BW Interleaved Pipe-SAR ADC with a Shared Residue Integrating Amplifier Achieving 173dB FoMs.",
+          "year": 2024,
+          "url": "https://icas.tsinghua-sz.edu.cn/WebPublications/PaperDetail/1479?unit=1002",
+          "tags": [
+            "analog"
+          ]
+        },
+        {
+          "key": "conf/isscc/GuZJS25",
+          "title": "24.1 A 12b 3GS/s Pipelined ADC with Gated-LMS-Based Piecewise-Linear Nonlinearity Calibration.",
+          "year": 2025,
+          "url": "https://www.isscc.org/s/ISSCC2025AdvanceProgram.pdf#page=60",
+          "tags": [
+            "analog"
+          ]
+        }
+      ]
+    },
+    "ibm-zurich-high-speed-io": {
+      "name": "IBM 苏黎世研究院高速互连技术组（High-Speed I/O Links）",
+      "kind": "company",
+      "groupUrl": "https://research.ibm.com/projects/io-links",
+      "activeYear": 2026,
+      "evidence": [
+        {
+          "key": "conf/isscc/LeeFBMKJK25",
+          "title": "7.5 A 353mW 112Gb/s Discrete Multitone Wireline Receiver Datapath with Time-Based ADC in 5nm FinFET.",
+          "year": 2025,
+          "url": "https://research.ibm.com/publications/a-353mw-112gbs-discrete-multitone-wireline-receiver-datapath-with-time-based-adc-in-5nm-finfet",
+          "tags": [
+            "analog"
+          ]
+        },
+        {
+          "key": "journals/jssc/JangKLBMCKKCFK26",
+          "title": "A 76-Gb/s DSP-DAC-Based Discrete Multitone Wireline Transmitter in 5-nm FinFET.",
+          "year": 2026,
+          "url": "https://www.research-collection.ethz.ch/entities/publication/f0bfb126-7abe-478c-916a-ee4d69944048",
+          "tags": [
+            "analog"
+          ]
+        }
+      ]
+    },
+    "together-ai-research": {
+      "name": "Together AI Research",
+      "kind": "company",
+      "groupUrl": "https://www.together.ai/research",
+      "activeYear": 2026,
+      "evidence": [
+        {
+          "key": "conf/iclr/Dao24",
+          "title": "FlashAttention-2: Faster Attention with Better Parallelism and Work Partitioning.",
+          "year": 2024,
+          "url": "https://www.together.ai/blog/tri-dao-flash-attention",
+          "tags": [
+            "ai-arch-opt"
+          ]
+        },
+        {
+          "key": "conf/nips/ShahBZTRD24",
+          "title": "FlashAttention-3: Fast and Accurate Attention with Asynchrony and Low-precision.",
+          "year": 2024,
+          "url": "https://proceedings.neurips.cc/paper_files/paper/2024/file/7ede97c3e082c6df10a8d6103a2eebd2-Paper-Conference.pdf#page=1",
+          "tags": [
+            "ai-arch-opt"
+          ]
+        }
+      ]
+    },
+    "fudan-cih": {
+      "name": "复旦大学定制智能硬件实验室（CiH Lab）",
+      "kind": "lab",
+      "groupUrl": "https://cihlab.github.io/",
+      "activeYear": 2026,
+      "evidence": [
+        {
+          "key": "conf/isscc/JiaoZZLLJTCZWWW25",
+          "title": "37.4 SHINSAI: A 586mm2 Reusable Active TSV Interposer with Programmable Interconnect Fabric and 512Mb 3D Underdeck Memory.",
+          "year": 2025,
+          "url": "https://cihlab.github.io/cxchen.html",
+          "tags": [
+            "digital"
+          ]
+        },
+        {
+          "key": "journals/jssc/HeZZMCLZCLZL26",
+          "title": "A 22-nm 109.3-to-249.5-TFLOPS/W Outlier-Aware Floating-Point SRAM Compute-in-Memory Macro for Large Language Models.",
+          "year": 2026,
+          "url": "https://cihlab.github.io/cxchen.html",
+          "tags": [
+            "ai-codesign",
+            "digital"
+          ]
+        },
+        {
+          "key": "journals/jssc/MuHJLZCZZYLC25",
+          "title": "A 28-nm RRAM/SRAM Collaborative CIM Accelerator Supporting RRAM-Endurance-Latency Awareness for Edge Fine-Tuning.",
+          "year": 2025,
+          "url": "https://cihlab.github.io/",
+          "tags": [
+            "digital"
+          ]
+        }
+      ]
+    },
+    "um-amsv": {
+      "name": "澳门大学模拟与混合信号超大规模集成电路国家重点实验室",
+      "kind": "lab",
+      "groupUrl": "https://www.um.edu.mo/research/platforms/state-key-laboratories/",
+      "activeYear": 2026,
+      "evidence": [
+        {
+          "key": "conf/isscc/LiXMYMM24",
+          "title": "10.9 A 23.2-to-26GHz Sub-Sampling PLL Achieving 48.3fsrms Jitter, -253.5dB FoMJ, and 0.55μs Locking Time Based on a Function-Reused VCO-Buffer and a Type-I FLL with Rapid Phase Alignment.",
+          "year": 2024,
+          "url": "https://ime.um.edu.mo/wp-content/uploads/2025/03/NewsletterPDF_Final250211_Editable_smallWebSite.pdf#page=17",
+          "tags": [
+            "analog"
+          ]
+        },
+        {
+          "key": "conf/isscc/MaJLZLMM24",
+          "title": "28.3 A 12-28V to 0.6-1.8V Ratio-Regulatable Dickson SC Converter with Dual-Mode Phase Misalignment Operations Achieving 93.1% Efficiency and 6A Output.",
+          "year": 2024,
+          "url": "https://ime.um.edu.mo/wp-content/uploads/2025/03/NewsletterPDF_Final250211_Editable_smallWebSite.pdf#page=17",
+          "tags": [
+            "analog"
+          ]
+        }
+      ]
+    },
+    "nvidia-research": {
+      "name": "英伟达研究院（NVIDIA Research）",
+      "kind": "company",
+      "groupUrl": "https://research.nvidia.com/people",
+      "activeYear": 2026,
+      "evidence": [
+        {
+          "key": "conf/iclr/WuZXLDZLHX26",
+          "title": "Fast-dLLM: Training-free Acceleration of Diffusion LLM by Enabling KV Cache and Parallel Decoding.",
+          "year": 2026,
+          "url": "https://research.nvidia.com/labs/eai/publication/fast-dllm/",
+          "tags": [
+            "ai-arch-opt"
+          ]
+        },
+        {
+          "key": "conf/icml/ShiFYYYL0K0L25",
+          "title": "LaCache: Ladder-Shaped KV Caching for Efficient Long-Context Modeling of Large Language Models.",
+          "year": 2025,
+          "url": "https://openreview.net/pdf/5fd2ad66066c4b5b339efed6af6cca44929dec90.pdf#page=1",
+          "tags": [
+            "ai-arch-opt"
+          ]
+        }
+      ]
+    }
+  },
+  "members": {
+    "dblp:314/0198": {
+      "group": "tsinghua-sun-lab",
+      "url": "https://sunlab.ee.tsinghua.edu.cn/en/author/aodong-zhang/",
+      "verifiedOn": "2026-12-08"
+    },
+    "dblp:17/5023-1": {
+      "group": "tsinghua-sun-lab",
+      "url": "https://sunlab.ee.tsinghua.edu.cn/en/author/nan-sun/",
+      "verifiedOn": "2026-12-08"
+    },
+    "dblp:211/7203": {
+      "group": "nvidia-research",
+      "url": "https://research.nvidia.com/person/ligeng-zhu",
+      "verifiedOn": "2026-12-08"
+    },
+    "dblp:125/2452": {
+      "group": "fudan-cih",
+      "url": "https://cihlab.github.io/#people",
+      "verifiedOn": "2026-12-08"
+    },
+    "dblp:208/4162": {
+      "group": "fudan-cih",
+      "url": "https://cihlab.github.io/#people",
+      "verifiedOn": "2026-12-08"
+    },
+    "dblp:29/3580": {
+      "group": "nvidia-research",
+      "url": "https://research.nvidia.com/index.php/person/brucek-khailany",
+      "verifiedOn": "2026-12-08"
+    },
+    "dblp:76/10051": {
+      "group": "nvidia-research",
+      "url": "https://research.nvidia.com/person/rangharajan-venkatesan",
+      "verifiedOn": "2026-12-08"
+    },
+    "dblp:125/7922": {
+      "group": "nvidia-research",
+      "url": "https://research.nvidia.com/person/brian-zimmer",
+      "verifiedOn": "2026-12-08"
+    },
+    "dblp:d/WJDally": {
+      "group": "nvidia-research",
+      "url": "https://research.nvidia.com/person/william-dally",
+      "role": "chief-scientist",
+      "roleTitle": "Chief Scientist and SVP of Research",
+      "roleUrl": "https://blogs.nvidia.com/blog/author/bill-dally/",
+      "verifiedOn": "2026-12-08"
+    },
+    "dblp:244/8166": {
+      "group": "nvidia-research",
+      "url": "https://research.nvidia.com/person/yonggan-fu",
+      "verifiedOn": "2026-12-08"
+    },
+    "dblp:206/7018": {
+      "group": "together-ai-research",
+      "url": "https://www.together.ai/research",
+      "role": "chief-scientist",
+      "roleTitle": "Founder & Chief Scientist",
+      "roleUrl": "https://www.together.ai/about-us",
+      "verifiedOn": "2026-12-08"
+    },
+    "dblp:48/6214": {
+      "group": "nvidia-research",
+      "url": "https://research.nvidia.com/person/jan-kautz",
+      "verifiedOn": "2026-12-08"
+    },
+    "dblp:165/8169": {
+      "group": "nvidia-research",
+      "url": "https://research.nvidia.com/person/pavlo-molchanov/",
+      "verifiedOn": "2026-12-08"
+    },
+    "dblp:62/6404": {
+      "group": "um-amsv",
+      "url": "https://www.fst.um.edu.mo/people/terryssw/",
+      "verifiedOn": "2026-12-08"
+    },
+    "orcid:0009-0006-5951-1456": {
+      "group": "tsinghua-sun-lab",
+      "url": "https://sunlab.ee.tsinghua.edu.cn/en/author/xiyu-he/",
+      "verifiedOn": "2026-12-08"
+    },
+    "dblp:81/6224": {
+      "group": "um-amsv",
+      "url": "https://www.fst.um.edu.mo/people/pimak/",
+      "verifiedOn": "2026-12-08"
+    },
+    "dblp:05/5905": {
+      "group": "ibm-zurich-high-speed-io",
+      "url": "https://research.ibm.com/people/matthias-brandli",
+      "verifiedOn": "2026-12-08"
+    },
+    "dblp:79/4329": {
+      "group": "ibm-zurich-high-speed-io",
+      "url": "https://research.ibm.com/people/marcel-kossel",
+      "verifiedOn": "2026-12-08"
+    },
+    "dblp:42/10286": {
+      "group": "ibm-zurich-high-speed-io",
+      "url": "https://research.ibm.com/people/pier-andrea-francese",
+      "verifiedOn": "2026-12-08"
+    },
+    "dblp:158/7563": {
+      "group": "tsinghua-sun-lab",
+      "url": "https://sunlab.ee.tsinghua.edu.cn/en/author/yanquan-luo/",
+      "verifiedOn": "2026-12-08"
+    },
+    "dblp:87/4252": {
+      "group": "um-amsv",
+      "url": "https://ime.um.edu.mo/wp-content/uploads/2025/03/NewsletterPDF_Final250211_Editable_smallWebSite.pdf#page=2",
+      "verifiedOn": "2026-12-08"
+    },
+    "dblp:85/8599": {
+      "group": "fudan-cih",
+      "url": "https://cihlab.github.io/#people",
+      "verifiedOn": "2026-12-08"
+    }
+  }
+}

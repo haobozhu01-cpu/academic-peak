@@ -6,7 +6,7 @@ assert.equal(typeof model.rank,'function');
 assert.equal(typeof model.info?.version,'string');
 const probe=model.rank({papers:[],authors:new Map(),region:'world',lastYear:2026,limit:100});
 assert.ok(Array.isArray(probe.rows) && Number.isInteger(probe.eligible) && Number.isInteger(probe.totalWorks));
-if (model.info.id!=='publication-whr' || model.info.version!=='0.1') {
+if (model.info.id!=='publication-whr' || model.info.version!=='0.2') {
   console.log('Replacement model contract verified'); process.exit(0);
 }
 const authors=new Map(['a','b','c'].map((id,i)=>[id,{name:id,affiliation:'',country:i===1?'CN':'',url:'https://dblp.org/'}]));
@@ -23,4 +23,34 @@ assert.equal(run({credit:'fractional'}).rows[0].rating<world.rows[0].rating,true
 assert.ok(run({credit:'sqrt'}).rows[0].rating < world.rows[0].rating);
 assert.ok(run({credit:'sqrt'}).rows[0].rating > run({credit:'fractional'}).rows[0].rating);
 assert.equal(run({papers:[]}).eligible,0);
-console.log('Verified Elo module contract, year transition, tie ordering, geography and contribution modes.');
+const previous=(key)=>({...paper(key,['a','b']),year:2018});
+const cohort={rank:1,size:20,matched:19};
+const evidence={year:2018,url:'https://api.crossref.org/works/10.1234/example',citations:47,cohorts:{digital:cohort}};
+const historic={...previous('classic'),classic:evidence};
+const score=items=>run({papers:items}).rows[0];
+const recent=paper('recent',['a','b']);
+assert.equal(score([historic,recent]).classicBonus,20);
+assert.equal(score([historic,recent]).recentWorks,1);
+assert.equal(score([historic,{...historic,key:'second'}]).classicBonus,30);
+assert.equal(score([historic,{...historic,key:'second'}]).temporalRating,1900);
+assert.equal(score([historic,historic,recent,previous('ordinary')]).works,2);
+assert.equal(run({papers:[historic,recent],fieldScopes:['analog']}).eligible,0);
+assert.equal(run({papers:[historic,recent],fieldScopes:['digital']}).eligible,2);
+assert.equal(run({papers:[previous('ordinary'),recent]}).eligible,0);
+assert.equal(run({papers:[{...recent,key:'boundary',year:2022},recent]}).rows[0].recentWorks,2);
+assert.equal(run({papers:[{...recent,key:'outside',year:2021},recent]}).eligible,0);
+assert.equal(score([historic,recent]).classicPapers[0].evidenceUrl,evidence.url);
+const group={activeYear:2024,kind:'company',url:'https://example.com/person',groupUrl:'https://example.com/group',role:'chief-scientist',roleUrl:'https://example.com/role',
+  evidence:[{tags:['digital']},{tags:['digital']}]};
+const teamRank=(g,items=papers,fields=[])=>{
+  const team=new Map(authors);team.set('a',{...authors.get('a'),researchGroup:g});
+  return run({papers:items,authors:team,fieldScopes:fields}).rows.find(r=>r.authorId==='a');
+};
+assert.equal(teamRank(group).institutionBonus,25);
+assert.equal(teamRank({...group,kind:'lab'}).institutionBonus,5);
+assert.equal(teamRank({...group,role:'professor',kind:'lab'}).rating,teamRank({...group,role:'assistant professor',kind:'lab'}).rating);
+assert.equal(teamRank({...group,role:'researcher'}).institutionBonus,5);
+assert.equal(teamRank({...group,activeYear:2022}).institutionBonus,0);
+assert.equal(teamRank(group,papers,['analog']).institutionBonus,0);
+assert.equal(teamRank(group,[recent]),undefined);
+console.log('Verified recent-year boundary, career impact, corporate and academic roles, region, duplicates and per-field scoring.');

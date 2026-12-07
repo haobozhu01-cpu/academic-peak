@@ -136,7 +136,8 @@
       return '<button type="button" data-reading="' + escape(id) + '" aria-pressed="' + (id === readingAxis) + '">' + escape(name) + ' ' + quantity(count) + '</button>';
     }).join('');
     byId('reading-status').textContent = '共 ' + quantity(papers.length) + ' 篇精选，' +
-      quantity(papers.filter(item=>item.inCorpus === true).length) + ' 篇收录于本期书目。跨方向出现的论文在总数中只计一次。';
+      quantity(papers.filter(item=>item.inCorpus === true).length) + ' 篇收录于本期书目。跨方向出现的论文在总数中只计一次。' +
+      (readingAxis === 'all' ? '' : '当前方向有 '+quantity(matching.length)+' 篇精选。');
     byId('papers').innerHTML = visible.map(item => '<li><p class="pub-meta">' +
       escape([item.venue,item.year,item.inCorpus === true ? '本期已收录' : '补充阅读'].filter(Boolean).join(' · ')) +
       '</p><h3>' + sourceLink(item.url,item.title) + '</h3><p>' + escape(item.why) + '</p><span class="paper-source">' +
@@ -200,9 +201,10 @@
     byId('direction-source').innerHTML=fileLink(path,'查看统计来源 ↗');
     try {
       const report=await readJSON(path);
-      byId('direction-status').textContent='五个主赛道合计 '+quantity(report.distinctCount)+' 篇去重论文。'+(report.scope || '');
-      byId('direction-files').innerHTML=Object.entries(report.fields).map(([id,field])=>
-        '<li><span>'+escape(field.name)+'</span><strong>'+quantity(field.count)+' 篇</strong><div>'+fileLink(field.path,'下载书目',true)+' '+
+      const fields=Object.entries(report.fields);
+      byId('direction-status').textContent=quantity(fields.length)+' 个方向合计 '+quantity(report.distinctCount)+' 篇去重论文。'+(report.scope || '');
+      byId('direction-files').innerHTML=fields.map(([id,field])=>
+        '<li data-field="'+escape(id)+'"><span>'+escape(field.name)+'</span><strong>'+quantity(field.count)+' 篇</strong><div>'+fileLink(field.path,'下载书目',true)+' '+
         fileLink('index.html?field='+encodeURIComponent(id),'查看赛道榜 ↗')+'</div></li>').join('');
     } catch {byId('direction-status').textContent='暂时无法读取赛道统计。';}
   }

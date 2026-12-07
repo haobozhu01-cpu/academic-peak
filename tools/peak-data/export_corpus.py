@@ -2,6 +2,7 @@
 import argparse
 from collections import Counter, defaultdict
 import contextlib
+from datetime import date
 import gzip
 import hashlib
 import json
@@ -19,7 +20,7 @@ FIELDS = ('key', 'doi', 'year', 'title', 'venue', 'authors', 'type', 'url',
           'researchSource', 'abstractSource', 'abstractDoi', 'identitySource', 'originalResearch')
 AUTHOR_FIELDS = ('name', 'id', 'orcid')
 AXES = {'analog':'模拟电路设计', 'digital':'数字集成电路设计', 'eda':'EDA',
-        'ai-codesign':'AI 算法与体系结构与芯片的协同优化设计', 'robotics':'芯片与机器人'}
+        'ai-codesign':'AI 算法与体系结构与芯片的协同优化设计', 'ai-arch-opt':'AI 算法与体系结构优化', 'robotics':'芯片与机器人'}
 
 
 def read(path):
@@ -170,6 +171,7 @@ def build(source, stage, previous):
                         people[uid]['scholarUrl'] = aff['scholarUrl']
             input_papers.append({**{k:work[k] for k in ('key','year','title','url','venue')},
                                  'level':venues[work['venue']]['level'],'tags':board_tags,
+                                 **({'doi':work['doi']} if work.get('doi') else {}),
                                  'authorIds':ids,'authorCount':len(work['authors']),
                                  'labels':sorted(set(honors[work['key']]))})
         for axis, reason in tags.items():
@@ -222,6 +224,84 @@ def build(source, stage, previous):
                 'venuesInCatalog':len(venues)}
     write(stage/'manifest.json', manifest)
     return manifest
+
+
+def attach_research_groups(data, rating, manifest):
+    """Publish dated membership evidence independently of paper eligibility."""
+    directory = {'groups':{},'members':{}}
+    for path in sorted(HERE.glob('research-groups*.json')):
+        additions = read(path)
+        for category in directory:
+            if directory[category].keys() & additions[category].keys():
+                raise ValueError(f'Duplicate {category} in {path}')
+            directory[category].update(additions[category])
+    today = date.fromisoformat(manifest['asOf'])
+    papers = {p['key']:p for p in rating['papers']}
+    groups = {}
+    for gid, group in directory['groups'].items():
+        evidence = {}
+        if group['kind'] not in ('lab','company') or not group['url'].startswith('https://'):
+            raise ValueError(f'Invalid research organization {gid}')
+        for record in group['publications']:
+            p = papers.get(record['key'])
+            if not p or p['year'] < today.year-2 or p['level'] not in ('A','补充'):
+                continue
+            if not record['sourceUrl'].startswith('https://'):
+                raise ValueError(f'Missing group publication source for {gid}')
+            evidence[p['key']] = {'key':p['key'],'title':p['title'],'year':p['year'],'url':record['sourceUrl'],
+                                  'tags':[t for t in p['tags'] if '.' not in t]}
+        if len(evidence)>=2:
+            groups[gid] = {'name':group['name'],'kind':group['kind'],'groupUrl':group['url'],
+                           'activeYear':today.year,'evidence':list(evidence.values())}
+    members = {}
+    for author in rating['people']:
+        author.pop('researchGroup', None)
+        member = directory['members'].get(author['id'])
+        if not member or member['group'] not in groups:
+            continue
+        checked = date.fromisoformat(member['verifiedOn'])
+        if not 0 <= (today-checked).days <= 365:
+            continue
+        if not member['url'].startswith('https://'):
+            raise ValueError('Missing membership source for '+author['id'])
+        group = dict(groups[member['group']],url=member['url'],verifiedOn=member['verifiedOn'])
+        if group['kind']=='company' and member.get('role')=='chief-scientist':
+            if not member.get('roleTitle') or not member.get('roleUrl','').startswith('https://'):
+                raise ValueError('Missing official corporate role source for '+author['id'])
+            group.update(role=member['role'],roleTitle=member['roleTitle'],roleUrl=member['roleUrl'])
+        author['researchGroup'] = group
+        members[author['id']] = member
+    target = data/'research-groups.json'
+    write(target,{'asOf':manifest['asOf'],'groups':groups,'members':members})
+    manifest['researchGroups'] = {'path':'data/'+target.name,'count':len(groups),'members':len(members),
+                                  'sha256':hashlib.sha256(target.read_bytes()).hexdigest()}
+
+
+def bundle_classics(data, report, manifest):
+    """Attach the same evidence to the portable model input used by every caller."""
+    info = manifest['ratingInput']
+    target = data/Path(info['path']).name
+    with gzip.open(target, 'rt', encoding='utf8') as stream:
+        rating = json.load(stream)
+    if report['asOf'] != rating['asOf'] or report['lastYear'] != manifest['lastYear']:
+        raise ValueError('Classic evidence and scoring input must refer to the same release')
+    attach_research_groups(data, rating, manifest)
+    records = report['papers']
+    remaining = set(records)
+    for paper in rating['papers']:
+        key = paper['key']
+        paper.pop('classic', None)
+        if key in records:
+            paper['classic'] = records[key]
+            remaining.discard(key)
+    if remaining:
+        raise ValueError('Classic evidence includes works outside the rating input')
+    with tempfile.TemporaryDirectory(dir=data.parent) as tmp:
+        output = Path(tmp)/target.name
+        with packed(output) as stream:
+            stream.write(compact(rating).encode('utf8'))
+        info.update(bytes=output.stat().st_size, sha256=hashlib.sha256(output.read_bytes()).hexdigest())
+        output.replace(target)
 
 
 def export(source, target):

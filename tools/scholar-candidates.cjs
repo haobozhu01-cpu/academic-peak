@@ -12,6 +12,9 @@ const ranking = PeakRatingModel.rank({papers:data.papers,authors,region:'world',
 const names = JSON.parse(fs.readFileSync(path.join(dataDir,path.basename(manifest.authorNames.path)),'utf8')).names;
 const candidates = ranking.rows.map(row=>({
   rank:row.rank,rating:row.rating,works:row.works,id:row.authorId,
+  temporalRating:row.temporalRating,classicBonus:row.classicBonus,classicCount:row.classicCount,
+  recentWorks:row.recentWorks,historicalHighCitedCount:row.historicalHighCitedCount,institutionBonus:row.institutionBonus,
+  ...(row.researchGroup ? {researchGroup:row.researchGroup} : {}),
   name:row.name.replace(/\s+0\d{3}$/u,''),nameZh:names[row.authorId]?.nameZh || '',
   affiliation:row.affiliation,affiliationUrl:authors.get(row.authorId).affiliationUrl,
   titles:data.papers.filter(paper=>paper.authorIds.includes(row.authorId)).map(paper=>paper.title)

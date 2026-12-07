@@ -37,7 +37,16 @@ jobs:
         with:
           python-version: '3.12'
       - name: Verify the replaceable scoring module
-        run: node tools/verify-model.cjs
+        run: |
+          node tools/verify-model.cjs
+          python -m unittest discover -s tools/peak-data -p 'test_*.py'
+      - name: Restore historical citation observations
+        if: github.event_name == 'schedule' || inputs.refresh
+        uses: actions/cache@v4
+        with:
+          path: data/peak-source/citation-cache/crossref.sqlite
+          key: peak-crossref-citations-v1-${{ github.run_id }}
+          restore-keys: peak-crossref-citations-v1-
       - name: Refresh bibliographic evidence
         if: github.event_name == 'schedule' || inputs.refresh
         run: |
@@ -53,6 +62,11 @@ jobs:
           fi
           python -u tools/peak-data/recognition.py --works data/peak-source/works.jsonl.gz
           python -u tools/peak-data/export_corpus.py
+      - name: Update evidence of sustained influence
+        if: github.event_name == 'schedule' || inputs.refresh
+        run: |
+          python -u tools/peak-data/historical_citations.py --input data/rating-input.json.gz --output data/peak-source/historical-citations.json
+          python -u tools/peak-data/historical_impact.py --data data --source data/peak-source
       - name: Refresh public Google Scholar profiles for the Top 100
         if: github.event_name == 'schedule' || inputs.refresh || inputs.scholar_only
         run: python -u tools/peak-data/scholar_profiles.py data

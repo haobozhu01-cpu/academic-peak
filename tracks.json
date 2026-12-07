@@ -152,6 +152,45 @@
     ]
   },
   {
+    "id": "ai-arch-opt",
+    "name": "AI 算法与体系结构优化",
+    "kind": "joint",
+    "topics": [
+      {
+        "id": "ai-arch-opt.attention-io",
+        "name": "注意力与访存优化"
+      },
+      {
+        "id": "ai-arch-opt.kernels",
+        "name": "算子内核与融合"
+      },
+      {
+        "id": "ai-arch-opt.inference-serving",
+        "name": "推理服务与调度"
+      },
+      {
+        "id": "ai-arch-opt.low-precision",
+        "name": "低精度计算与量化实现"
+      },
+      {
+        "id": "ai-arch-opt.sparse-mapping",
+        "name": "稀疏计算与硬件映射"
+      },
+      {
+        "id": "ai-arch-opt.communication",
+        "name": "集合通信与互连优化"
+      },
+      {
+        "id": "ai-arch-opt.parallel-training",
+        "name": "并行训练与资源分配"
+      },
+      {
+        "id": "ai-arch-opt.hardware-aware-search",
+        "name": "硬件感知搜索与编译优化"
+      }
+    ]
+  },
+  {
     "id": "robotics",
     "name": "芯片与机器人",
     "topics": [

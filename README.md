@@ -10,15 +10,23 @@
 
 ## 当前研究方向
 
-五个主赛道分别是模拟电路设计、数字集成电路设计、EDA、AI 算法与体系结构与芯片的协同优化设计、芯片与机器人。各方向有八个细分领域。DTCO 有单独的交叉榜及逐篇证据分析，也可选择两个细分领域对共同论文计算交叉榜。书目可跨方向，一份出版物在同一榜内只计入一次。候选匹配依赖题名、专门刊会和已核查记录，检索范围和漏收会影响结果。[五赛道及判据文件](data/focus.json) · [DTCO 逐篇证据和统计](data/dtco.json)
+六个方向分别是模拟电路设计、数字集成电路设计、EDA、AI 算法与体系结构与芯片的协同优化设计、AI 算法与体系结构优化、芯片与机器人。各方向有八个细分领域。DTCO 有单独的交叉榜及逐篇证据分析，也可选择两个细分领域对共同论文计算交叉榜。书目可跨方向，一份出版物在同一榜内只计入一次。候选匹配依赖题名、专门刊会和已核查记录，检索范围和漏收会影响结果。[赛道及判据文件](data/focus.json) · [DTCO 逐篇证据和统计](data/dtco.json)
+
+[AI 算法与体系结构优化联合榜](https://haobozhu01-cpu.github.io/academic-peak/?field=ai-arch-opt) 关注算法如何适配实际架构和资源，例如 FlashAttention 的片上分块和 PagedAttention 的 KV 缓存分页。其八个子题覆盖注意力访存、算子内核、推理服务、低精度计算、稀疏映射、集合通信、并行训练和硬件感知搜索。[原芯片协同设计榜](https://haobozhu01-cpu.github.io/academic-peak/?field=ai-codesign) 保持独立。
 
 ## 可替换的 Elo 模块
 
-[rating-model.js](rating-model.js) 是独立评分入口，包含输入输出约定、参数与公式注释。默认 v0.1 用十年窗口内的年度发表证据拟合相互关联的等级分。初始均值 1900、标准差 200，次年保留偏离基准值的 90%，年度扰动标准差为 80。CCF B、CCF A、补充旗舰论文的试算对手分依次为 2000、2300、2500。这些数值是项目的建模假设。每位可消歧作者得到一次正证据，赛道内至少有两篇论文才进入榜单。缺少投稿失败或真实直接对阵记录，这一指标描述所收录的发表记录。
+[rating-model.js](rating-model.js) 是独立评分入口，包含输入输出约定、参数与公式注释。默认 v0.2 用最近三个日历年的已发表论文计算年度 Elo。本期是 2024–2026，2026 年截至数据更新日。模型以 1900 为初始均值，年度保留系数为 0.9，初始和年度扰动的标准差分别为 200、80。CCF B、CCF A、补充旗舰的试算对手分依次为 2000、2300、2500。
+
+**窗口之前的高引论文**按 Crossref 的累计被引计数筛选。先按发表年和主赛道分组（DTCO 单列），每组至少 20 篇且至少 90% 的论文取得计数。对已匹配论文按被引数排序，名额取匹配数的 5% 向下取整、至少一名；截线并列全收，还须至少 20 引。引用来自出版方交给 Crossref 并成功匹配的参考文献。总榜中同篇只计一次，方向榜按本方向的比较组判断。[引文计数说明](https://www.crossref.org/documentation/cited-by/) · [当期覆盖与各组截线](data/classic-evidence.json)
+
+**排名总分**为近期年度 Elo 加上历史高引分与经核实的科研任职分。设历史高引论文的署名权重和为 `n`，历史分为 `40 × (1 − 2^(−n))`；默认一篇加 20 分、两篇共加 30 分。近三年和窗口前高引两个集合互斥，合计至少两篇才具有上榜资格。数据库覆盖 2017 年起的作品。计分参数可在评分模块内替换。
+
+**科研任职**使用公开证据登记。入选团队须有至少两篇在最近三年收录的 CCF A 或补充旗舰论文，且能逐篇查到团队归属。加入相关赛道的研究成员加 5 分；经企业正式确认的在任首席科学家加 25 分，两项取最高值。高校实验室成员统一按 5 分处理，教授、副教授、主任等职称均不影响分数。任职证据标注核实日期，超过一年需复核；窗口滚动后会重新检查团队成果。尚未登记的任职没有附加分。初期组织覆盖有限。[本期团队与任职来源](data/research-groups.json)
 
 替换时保留 `globalThis.PeakRatingModel`，提供 `info`（含 id、version、title、description、notes）、`version` 及纯函数 `rank({papers, authors, region, lastYear, limit})`。输入的论文列表已经过赛道筛选，含作者顺序、全部署名数、来源与已核实展示及奖项。输出 `{eligible,totalWorks,rows}`，行结构在模块首部有完整标注。算法名称和说明随模块更新。网页和 [Worker](rank-worker.js) 负责读取与展示。[模型接口检查](tools/verify-model.cjs) 可用 `node tools/verify-model.cjs` 运行。
 
-国内榜依据已收录的现任主机构，涵盖内地、香港、澳门、台湾。公开机构缺失可能造成漏收。平分时先比较未取整等级分，再比较论文数和稳定作者 ID。希望比较合著口径时，可为 v0.1 的 `rank` 额外传入 `credit: 'sqrt'` 或 `credit: 'fractional'`，分别给每位合作者分配 1/√n 或 1/n 的权重，其中 n 是原始署名总数。线上使用 `full`。运行 `node tools/compare-credit.cjs` 可查看使用同一批论文、只改变合著口径时，前百名单有多少人重合。
+国内榜依据已收录的现任主机构，涵盖内地、香港、澳门、台湾。公开机构缺失可能造成漏收。平分时先比较未取整等级分，再比较论文数和稳定作者 ID。希望比较合著口径时，可为 v0.2 的 `rank` 额外传入 `credit: 'sqrt'` 或 `credit: 'fractional'`，分别给每位合作者分配 1/√n 或 1/n 的权重，其中 n 是原始署名总数。线上使用 `full`。运行 `node tools/compare-credit.cjs` 可查看使用同一批论文、只改变合著口径时，前百名单有多少人重合。
 
 ## 数据范围
 
@@ -72,6 +80,8 @@ python tools/peak-data/affiliations.py data/peak-source
 python tools/peak-data/chinese_names.py data/peak-source
 python tools/peak-data/recognition.py --works data/peak-source/works.jsonl.gz
 python tools/peak-data/export_corpus.py
+python tools/peak-data/historical_citations.py --input data/rating-input.json.gz --output data/peak-source/historical-citations.json
+python tools/peak-data/historical_impact.py --data data --source data/peak-source
 python tools/peak-data/scholar_profiles.py data
 python tools/peak-data/verify_export.py data
 ```

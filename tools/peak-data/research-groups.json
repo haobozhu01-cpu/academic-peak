@@ -1,0 +1,55 @@
+{
+  "groups": {
+    "fudan-cih": {
+      "name": "复旦大学定制智能硬件实验室（CiH Lab）",
+      "kind": "lab",
+      "url": "https://cihlab.github.io/",
+      "publications": [
+        {"key": "conf/isscc/JiaoZZLLJTCZWWW25", "sourceUrl": "https://cihlab.github.io/cxchen.html"},
+        {"key": "journals/jssc/HeZZMCLZCLZL26", "sourceUrl": "https://cihlab.github.io/cxchen.html"},
+        {"key": "journals/jssc/MuHJLZCZZYLC25", "sourceUrl": "https://cihlab.github.io/"}
+      ]
+    },
+    "um-amsv": {
+      "name": "澳门大学模拟与混合信号超大规模集成电路国家重点实验室",
+      "kind": "lab",
+      "url": "https://www.um.edu.mo/research/platforms/state-key-laboratories/",
+      "publications": [
+        {"key": "conf/isscc/LiXMYMM24", "sourceUrl": "https://ime.um.edu.mo/wp-content/uploads/2025/03/NewsletterPDF_Final250211_Editable_smallWebSite.pdf#page=17"},
+        {"key": "conf/isscc/MaJLZLMM24", "sourceUrl": "https://ime.um.edu.mo/wp-content/uploads/2025/03/NewsletterPDF_Final250211_Editable_smallWebSite.pdf#page=17"}
+      ]
+    },
+    "nvidia-research": {
+      "name": "英伟达研究院（NVIDIA Research）",
+      "kind": "company",
+      "url": "https://research.nvidia.com/people",
+      "publications": [
+        {"key": "conf/iclr/WuZXLDZLHX26", "sourceUrl": "https://research.nvidia.com/labs/eai/publication/fast-dllm/"},
+        {"key": "conf/icml/ShiFYYYL0K0L25", "sourceUrl": "https://openreview.net/pdf/5fd2ad66066c4b5b339efed6af6cca44929dec90.pdf#page=1"}
+      ]
+    }
+  },
+  "members": {
+    "dblp:125/2452": {"group": "fudan-cih", "url": "https://cihlab.github.io/#people", "verifiedOn": "2026-12-08"},
+    "dblp:208/4162": {"group": "fudan-cih", "url": "https://cihlab.github.io/#people", "verifiedOn": "2026-12-08"},
+    "dblp:85/8599": {"group": "fudan-cih", "url": "https://cihlab.github.io/#people", "verifiedOn": "2026-12-08"},
+    "dblp:62/6404": {"group": "um-amsv", "url": "https://www.fst.um.edu.mo/people/terryssw/", "verifiedOn": "2026-12-08"},
+    "dblp:81/6224": {"group": "um-amsv", "url": "https://www.fst.um.edu.mo/people/pimak/", "verifiedOn": "2026-12-08"},
+    "dblp:87/4252": {"group": "um-amsv", "url": "https://ime.um.edu.mo/wp-content/uploads/2025/03/NewsletterPDF_Final250211_Editable_smallWebSite.pdf#page=2", "verifiedOn": "2026-12-08"},
+    "dblp:d/WJDally": {
+      "group": "nvidia-research",
+      "url": "https://research.nvidia.com/person/william-dally",
+      "role": "chief-scientist",
+      "roleTitle": "Chief Scientist and SVP of Research",
+      "roleUrl": "https://blogs.nvidia.com/blog/author/bill-dally/",
+      "verifiedOn": "2026-12-08"
+    },
+    "dblp:211/7203": {"group": "nvidia-research", "url": "https://research.nvidia.com/person/ligeng-zhu", "verifiedOn": "2026-12-08"},
+    "dblp:244/8166": {"group": "nvidia-research", "url": "https://research.nvidia.com/person/yonggan-fu", "verifiedOn": "2026-12-08"},
+    "dblp:48/6214": {"group": "nvidia-research", "url": "https://research.nvidia.com/person/jan-kautz", "verifiedOn": "2026-12-08"},
+    "dblp:165/8169": {"group": "nvidia-research", "url": "https://research.nvidia.com/person/pavlo-molchanov/", "verifiedOn": "2026-12-08"},
+    "dblp:29/3580": {"group": "nvidia-research", "url": "https://research.nvidia.com/index.php/person/brucek-khailany", "verifiedOn": "2026-12-08"},
+    "dblp:76/10051": {"group": "nvidia-research", "url": "https://research.nvidia.com/person/rangharajan-venkatesan", "verifiedOn": "2026-12-08"},
+    "dblp:125/7922": {"group": "nvidia-research", "url": "https://research.nvidia.com/person/brian-zimmer", "verifiedOn": "2026-12-08"}
+  }
+}

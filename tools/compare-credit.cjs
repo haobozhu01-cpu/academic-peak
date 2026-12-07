@@ -12,7 +12,7 @@ const groupIds = ['overall',...Object.keys(manifest.curatedAxes),'dtco'];
 console.log('As of',manifest.asOf,'· worldwide · model',PeakRatingModel.version);
 const lines = groupIds.map(field=>{
   const papers = field==='overall' ? input.papers : input.papers.filter(paper=>paper.tags.includes(field));
-  const context = {papers,authors,region:'world',lastYear:manifest.lastYear,limit:100};
+  const context = {papers,authors,fieldScopes:field==='overall'?[]:[field],region:'world',lastYear:manifest.lastYear,limit:100};
   const results = ['full','sqrt','fractional'].map(credit=>PeakRatingModel.rank({...context,credit}));
   const [full, sqrt, fractional] = results;
   function shared(a,b) {

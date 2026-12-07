@@ -1,0 +1,23 @@
+{
+  "groups": {
+    "together-ai-research": {
+      "name": "Together AI Research",
+      "kind": "company",
+      "url": "https://www.together.ai/research",
+      "publications": [
+        {"key": "conf/iclr/Dao24", "sourceUrl": "https://www.together.ai/blog/tri-dao-flash-attention"},
+        {"key": "conf/nips/ShahBZTRD24", "sourceUrl": "https://proceedings.neurips.cc/paper_files/paper/2024/file/7ede97c3e082c6df10a8d6103a2eebd2-Paper-Conference.pdf#page=1"}
+      ]
+    }
+  },
+  "members": {
+    "dblp:206/7018": {
+      "group": "together-ai-research",
+      "url": "https://www.together.ai/research",
+      "role": "chief-scientist",
+      "roleTitle": "Founder & Chief Scientist",
+      "roleUrl": "https://www.together.ai/about-us",
+      "verifiedOn": "2026-12-08"
+    }
+  }
+}

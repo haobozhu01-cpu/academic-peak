@@ -54,7 +54,8 @@ self.onmessage=async({data:req})=>{
       return w.tags.includes(field) && (!topic || w.tags.includes(topic));
     });
     postMessage({id,kind:'progress',message:'正在逐年计算学者 Elo…'});
-    const result=PeakRatingModel.rank({papers,authors:data.authors,region,lastYear:data.lastYear,limit:100});
+    const fieldScopes=field==='overall' ? [] : field==='pair' ? [first.split('.')[0],second.split('.')[0]] : [field];
+    const result=PeakRatingModel.rank({papers,authors:data.authors,region,lastYear:data.lastYear,limit:100,fieldScopes});
     // A verified native name is presentation-only and cannot change points or ranks.
     for (const row of result.rows) {
       const native=data.names[row.authorId];

@@ -1,6 +1,6 @@
 {
   "asOf": "2026-12-08",
-  "count": 88,
+  "count": 96,
   "names": {
     "dblp:01/6021": {
       "nameZh": "蔡明哲",
@@ -42,6 +42,11 @@
       "url": "https://www.wikidata.org/wiki/Q64996029",
       "source": "Wikidata 中文姓名标签，按同一人的 P27 记录辅助核对（zh）"
     },
+    "dblp:122/4939-2": {
+      "nameZh": "张博源",
+      "url": "https://www.wikidata.org/wiki/Q130907716",
+      "source": "Wikidata 中文原名 P1559（zh）"
+    },
     "dblp:13/2622": {
       "nameZh": "江介宏",
       "url": "https://www.wikidata.org/wiki/Q89172181",
@@ -52,6 +57,11 @@
       "url": "https://www.wikidata.org/wiki/Q41046678",
       "source": "Wikidata 中文原名 P1559（zh-tw）"
     },
+    "dblp:15/5579": {
+      "nameZh": "沈海英",
+      "url": "https://www.wikidata.org/wiki/Q100286218",
+      "source": "Wikidata 中文原名 P1559（zh-hans）"
+    },
     "dblp:181/2667-8": {
       "nameZh": "唐剑",
       "url": "https://www.wikidata.org/wiki/Q102309792",
@@ -61,6 +71,11 @@
       "nameZh": "须成忠",
       "url": "https://www.wikidata.org/wiki/Q29342558",
       "source": "Wikidata 中文原名 P1559（zh-hans）"
+    },
+    "dblp:198/9339": {
+      "nameZh": "李祖超",
+      "url": "https://www.wikidata.org/wiki/Q130863882",
+      "source": "Wikidata 中文原名 P1559（zh）"
     },
     "dblp:23/6324": {
       "nameZh": "孙凝晖",
@@ -111,6 +126,16 @@
       "nameZh": "陈虹",
       "url": "https://www.wikidata.org/wiki/Q60909678",
       "source": "Wikidata 中文姓名标签，按同一人的 P27 记录辅助核对（zh）"
+    },
+    "dblp:57/5024": {
+      "nameZh": "李丹",
+      "url": "https://www.wikidata.org/wiki/Q57422866",
+      "source": "Wikidata 中文姓名标签与同一 DBLP 作者的原文署名一致（zh）"
+    },
+    "dblp:72/7413": {
+      "nameZh": "翟季冬",
+      "url": "https://www.wikidata.org/wiki/Q130811417",
+      "source": "Wikidata 中文原名 P1559（zh-cn）"
     },
     "dblp:74/1000": {
       "nameZh": "吳誠文",
@@ -167,6 +192,11 @@
       "url": "https://www.wikidata.org/wiki/Q130813343",
       "source": "Wikidata 中文原名 P1559（zh）"
     },
+    "dblp:h/JiaweiHan": {
+      "nameZh": "韩家炜",
+      "url": "https://www.wikidata.org/wiki/Q6191950",
+      "source": "Wikidata 中文姓名标签与同一 DBLP 作者的原文署名一致（zh）"
+    },
     "dblp:k/HTKung": {
       "nameZh": "孔祥重",
       "url": "https://www.wikidata.org/wiki/Q5628592",
@@ -181,6 +211,11 @@
       "nameZh": "李向阳",
       "url": "https://www.wikidata.org/wiki/Q102079629",
       "source": "Wikidata 中文姓名标签与同一 DBLP 作者的原文署名一致（zh）"
+    },
+    "dblp:s/DXSong": {
+      "nameZh": "宋曉冬",
+      "url": "https://www.wikidata.org/wiki/Q92701",
+      "source": "Wikidata 中文姓名标签，按同一人的 P27 记录辅助核对（zh）"
     },
     "dblp:t/ShangHuaTeng": {
       "nameZh": "滕尚华",
@@ -206,6 +241,11 @@
       "nameZh": "宋海越",
       "url": "https://www.wikidata.org/wiki/Q130991843",
       "source": "Wikidata 中文原名 P1559（zh）"
+    },
+    "dblp:125/2452": {
+      "nameZh": "陈迟晓",
+      "url": "https://cihlab.github.io/cxchen.html",
+      "source": "复旦大学智能芯片实验室 · Chixiao Chen 陈迟晓个人主页"
     },
     "dblp:00/5908": {
       "nameZh": "陳科宏",

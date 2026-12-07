@@ -20,13 +20,17 @@
   const rankPageSize=20;
   let axes = [], active = 'overall', region = 'world';
   const param = new URLSearchParams(location.search);
+  let rankQuery=param.get('q') || '';
   const option = (name,value) => new Option(name,value);
   const format = n => Number.isSafeInteger(n) ? new Intl.NumberFormat('zh-CN').format(n) : '—';
   function fieldItems() { return [...boardTypes,...axes,...crossTypes]; }
+  function navLabel(item) {
+    return item.kind==='joint' && !item.name.endsWith('联合榜') ? item.name+'联合榜' : item.name;
+  }
   function setButtons(container,items) {
     $(container).replaceChildren(...items.map(item=>{
       const button=document.createElement('button');
-      button.type='button';button.dataset.field=item.id;button.textContent=item.name;
+      button.type='button';button.dataset.field=item.id;button.textContent=navLabel(item);
       return button;
     }));
   }
@@ -37,6 +41,7 @@
     for (const select of [$('first'),$('second')]) {
       select.replaceChildren(option('选择细分方向',''));
       for (const axis of axes) {
+        if (!axis.topics.length) continue;
         const group=document.createElement('optgroup');group.label=axis.name;
         group.append(...axis.topics.map(t=>option(t.name,t.id)));select.append(group);
       }
@@ -46,7 +51,7 @@
     active=fieldItems().some(item=>item.id===id) ? id : 'overall';
     const axis=axes.find(item=>item.id===active);
     for (const button of document.querySelectorAll('button[data-field]')) button.setAttribute('aria-pressed',String(button.dataset.field===active));
-    $('topic-label').hidden=!axis;
+    $('topic-label').hidden=!axis?.topics.length;
     if (axis) {
       $('topic').replaceChildren(option('本方向综合榜',''),...axis.topics.map(t=>option(t.name,t.id)));
       if (axis.topics.some(t=>t.id===initialTopic)) $('topic').value=initialTopic;
@@ -60,7 +65,11 @@
     for (const item of second.options) item.disabled=Boolean(first.value && item.value===first.value);
     if (first.value && second.value===first.value) second.value='';
     let name='综合榜', note='';
-    if (axis) { const title = fine?.name || axis.name; name = title + (/^[A-Za-z]+$/.test(title) ? ' 榜' : '榜'); }
+    if (axis) {
+      const title=fine?.name || navLabel(axis);
+      name=title.endsWith('榜') ? title : title + (/^[A-Za-z]+$/.test(title) ? ' 榜' : '榜');
+      note=axis.description || '';
+    }
     const isDtco=active==='dtco';
     $('dtco-data').hidden=!isDtco; $('dtco-analysis').hidden=!isDtco;
 
@@ -84,7 +93,9 @@
   }
   async function initFields() {
     try {
-      axes=await fetchJSON('./tracks.json'); configureFields();
+      const tracks=await fetchJSON('./tracks.json');
+      axes=tracks.map(axis=>({...axis,topics:Array.isArray(axis.topics)?axis.topics:[]}));
+      configureFields();
       region=Object.hasOwn(regions,param.get('region'))?param.get('region'):'world';
       if (param.get('field')==='pair') {
         for (const name of ['first','second']) {
@@ -122,14 +133,18 @@
   function updateRankScope() {
     const scope=selectedScope(),key=JSON.stringify(scope);
     if (key===lastScope) return;
+    const initial=!lastScope;
+    if (!initial) rankQuery='';
     lastScope=key;stopCalculation();rankRows=[];$('rank-rows').replaceChildren();$('rank-output').hidden=true;
     const incomplete=active==='pair'&&(!scope.first||!scope.second||scope.first===scope.second);
     $('compute-rank').disabled=Boolean(incomplete);$('compute-rank').textContent='计算排名';
     const url=new URL(location.href);
     for (const [key,value] of Object.entries(scope)) {
-      if (!value || (key==='region' && value==='world') || (key==='field' && value==='overall')) url.searchParams.delete(key);
+      const isDefault=(key==='region' && value==='world') || (key==='field' && value==='overall');
+      if (!value || (isDefault && !(initial && url.searchParams.get(key)===value))) url.searchParams.delete(key);
       else url.searchParams.set(key,value);
     }
+    if (!rankQuery) url.searchParams.delete('q');
     history.replaceState(null,'',url);
     $('calc-status').textContent=incomplete?'请先选择两个不同的细分方向。':'正在准备'+regions[region]+'赛区试算…';
     if (!incomplete) rankTimer=setTimeout(startCalculation,220);
@@ -159,12 +174,15 @@
       scholarSearch.searchParams.set('mauthors',byline);
       return {...author,byline,nameZh,nameSource:source,affiliation,scholarSearch:scholarSearch.href};
     });
-    const stats=['符合条件 '+format(result.eligible)+' 位学者','赛道文献 '+format(result.totalWorks)+' 篇'];
+    const scored=Number.isSafeInteger(result.recentWorks) && Number.isSafeInteger(result.historicalHighCitedCount)
+      ? '本榜计分 '+format(result.totalWorks)+' 篇（近期 '+format(result.recentWorks)+' 篇、历史高引 '+format(result.historicalHighCitedCount)+' 篇）'
+      : '赛道文献 '+format(result.totalWorks)+' 篇';
+    const stats=['符合条件 '+format(result.eligible)+' 位学者',scored];
     if (result.asOf) stats.unshift('数据截至 '+result.asOf);
     if (rankRows.length) stats.push('显示前 '+format(rankRows.length)+' 位');
     $('calc-status').textContent=stats.join(' · ')+(rankRows.length?'。':'。当前没有可列入的学者。');
     $('rank-output').hidden=!rankRows.length;
-    $('rank-search').value='';rankPage=0;renderRankPage();
+    $('rank-search').value=rankQuery;rankPage=0;renderRankPage();
   }
   function renderRankPage() {
     const start=rankPage*rankPageSize;
@@ -172,7 +190,7 @@
     const matches=rankRows.map((author,index)=>({author,index})).filter(({author})=>
       !query || [author.nameZh,author.byline,author.name,author.affiliation,author.authorId].some(value=>String(value || '').normalize('NFKC').toLowerCase().includes(query)));
     const shown=matches.slice(start,start+rankPageSize);
-    $('rank-search-status').textContent=query?'匹配 '+format(matches.length)+' 位':'';
+    $('rank-search-status').textContent=query?'前 '+format(rankRows.length)+' 位中匹配 '+format(matches.length)+' 位':'';
     $('rank-pages').hidden=matches.length<=rankPageSize;
     $('rank-prev').disabled=rankPage===0;
     $('rank-next').disabled=start+shown.length>=matches.length;
@@ -216,7 +234,53 @@
   for (const [id,step] of [['rank-prev',-1],['rank-next',1]]) {
     $(id).addEventListener('click',()=>{rankPage+=step;renderRankPage();$('rank-output').scrollIntoView({block:'start'});});
   }
-  $('rank-search').addEventListener('input',()=>{rankPage=0;renderRankPage();});
+  $('rank-search').addEventListener('input',()=>{
+    rankQuery=$('rank-search').value;
+    const url=new URL(location.href);
+    if (rankQuery.trim()) url.searchParams.set('q',rankQuery.trim());
+    else url.searchParams.delete('q');
+    history.replaceState(null,'',url);
+    rankPage=0;renderRankPage();
+  });
+  function scoreBreakdown(author) {
+    if (!Number.isFinite(author.temporalRating) || !Number.isFinite(author.classicBonus)) return '';
+    const decimal=new Intl.NumberFormat('zh-CN',{minimumFractionDigits:1,maximumFractionDigits:1});
+    const classics=Array.isArray(author.classicPapers) ? author.classicPapers.slice(0,3) : [];
+    const metrics=[['时间 Elo',decimal.format(author.temporalRating)],['经典论文加分','+'+decimal.format(author.classicBonus)]];
+    if (Number.isFinite(author.institutionBonus)) metrics.push(['研究单位加分','+'+decimal.format(author.institutionBonus)]);
+    if (Number.isSafeInteger(author.recentWorks)) metrics.push(['近期计分论文',format(author.recentWorks)+' 篇']);
+    if (Number.isSafeInteger(author.historicalHighCitedCount)) metrics.push(['历史高被引论文',format(author.historicalHighCitedCount)+' 篇']);
+    const metricList='<dl class="score-parts">'+metrics.map(([label,value])=>
+      '<div><dt>'+escaped(label)+'</dt><dd>'+escaped(value)+'</dd></div>').join('')+'</dl>';
+    const count=Number.isSafeInteger(author.classicCount) ? author.classicCount : classics.length;
+    const status=count ? '已核实 '+format(count)+' 篇经典论文。' : '暂无已核实的经典论文加分。';
+    const evidence=classics.map(paper=>{
+      const years=Object.entries(paper.citationYears || {}).filter(([year,cites])=>/^\d{4}$/.test(year) && Number.isSafeInteger(cites) && cites>=0)
+        .sort(([a],[b])=>Number(a)-Number(b));
+      const history=years.map(([year,cites])=>year+' 年 '+format(cites)+' 次').join(' · ');
+      const published=Number.isSafeInteger(paper.publishedYear) ? '（'+paper.publishedYear+'）' : '';
+      const citationStats=[];
+      if (Number.isSafeInteger(paper.citations)) citationStats.push('引用 '+format(paper.citations)+' 次');
+      if (Number.isSafeInteger(paper.peerRank) && Number.isSafeInteger(paper.peerSize))
+        citationStats.push('比较组第 '+format(paper.peerRank)+' / '+format(paper.peerSize));
+      if (paper.method) citationStats.push(String(paper.method));
+      return '<li>'+sourceLink(paper.url,paper.title)+published+
+        (publicSource(paper.evidenceUrl)?' · '+sourceLink(paper.evidenceUrl,'引用证据 ↗'):'')+
+        (citationStats.length?'<p>'+escaped(citationStats.join(' · '))+'</p>':'')+
+        (history?'<p>年度引用　'+history+'</p>':'')+'</li>';
+    }).join('');
+    return '<section class="score-breakdown" aria-label="评分分解"><strong>评分分解</strong>'+metricList+'<p>'+status+'</p>'+
+      (evidence?'<ul class="classic-evidence">'+evidence+'</ul>':'')+'</section>';
+  }
+  function groupDetails(group) {
+    if (!group?.name) return '';
+    const chief=group.kind==='company' && group.role==='chief-scientist' && group.roleTitle && publicSource(group.roleUrl);
+    const works=Array.isArray(group.evidence)?group.evidence:[];
+    return '<section class="group-evidence" aria-label="研究单位依据"><strong>'+escaped(group.name)+'</strong><p>'+
+      [sourceLink(group.url,'成员名录 ↗'),sourceLink(group.groupUrl,'研究单位 ↗')].join(' · ')+'</p>'+
+      (chief?'<p>现任企业首席科学家　'+escaped(group.roleTitle)+' · '+sourceLink(group.roleUrl,'职位来源 ↗')+'</p>':'')+
+      (works.length?'<p>团队近期代表论文</p><ul>'+works.map(w=>'<li>'+sourceLink(w.url,w.title)+'</li>').join('')+'</ul>':'')+'</section>';
+  }
   $('rank-rows').addEventListener('click',event=>{
     const button=event.target.closest('[data-person]');if(!button)return;
     const i=Number(button.dataset.person), author=rankRows[i],row=$('person-'+i);if(!author||!row)return;
@@ -232,7 +296,7 @@
       (author.nameZh?'<p>'+sourceLink(author.nameSource,'中文姓名来源 ↗')+'</p>':'')+
       (institutionLinks.length?'<p>'+institutionLinks.join(' · ')+'</p>':'')+scholarNote+
       '<p>'+sourceLink(author.url,'作者来源 ↗')+(author.authorId?' · '+escaped(author.authorId):'')+'</p>'+
-      '<strong>代表论文</strong>'+(papers.length?'<ul>'+papers.map(p=>'<li>'+sourceLink(p.url,p.title)+'</li>').join('')+'</ul>':'<p>本次结果未附代表论文。</p>');
+      scoreBreakdown(author)+groupDetails(author.researchGroup)+'<strong>代表论文</strong>'+(papers.length?'<ul>'+papers.map(p=>'<li>'+sourceLink(p.url,p.title)+'</li>').join('')+'</ul>':'<p>本次结果未附代表论文。</p>');
   });
   function renderDtcoPapers() {
     if (!dtcoReport) return;
