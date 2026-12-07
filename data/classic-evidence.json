@@ -2,18 +2,18 @@
   "asOf": "2026-12-08",
   "citationAsOf": "2026-12-08",
   "coverage": {
-    "eligible": 7751,
-    "eligibleGroups": 29,
+    "eligible": 7756,
+    "eligibleGroups": 28,
     "groups": 49,
-    "lookedUp": 7677,
-    "matched": 7669,
-    "noDoi": 74,
-    "qualified": 372,
-    "recent": 5161,
+    "lookedUp": 7678,
+    "matched": 7670,
+    "noDoi": 78,
+    "qualified": 370,
+    "recent": 5167,
     "resolvedDoi": 28,
     "unmatchedAfterLookup": 8,
     "unqueriedDoi": 0,
-    "withDoi": 7677
+    "withDoi": 7678
   },
   "field": "is-referenced-by-count",
   "groups": [
@@ -223,7 +223,7 @@
       "percentileCutoff": null,
       "qualified": 0,
       "rankLimit": null,
-      "size": 25,
+      "size": 26,
       "year": 2019
     },
     {
@@ -294,13 +294,13 @@
     },
     {
       "axis": "ai-arch-opt",
-      "cutoff": 186,
-      "eligible": true,
-      "matched": 48,
-      "percentileCutoff": 186,
-      "qualified": 2,
-      "rankLimit": 2,
-      "size": 53,
+      "cutoff": null,
+      "eligible": false,
+      "matched": 50,
+      "percentileCutoff": null,
+      "qualified": 0,
+      "rankLimit": null,
+      "size": 57,
       "year": 2020
     },
     {
@@ -377,7 +377,7 @@
       "percentileCutoff": null,
       "qualified": 0,
       "rankLimit": null,
-      "size": 43,
+      "size": 44,
       "year": 2021
     },
     {
@@ -2304,36 +2304,6 @@
       "fetchedAt": "2026-12-08",
       "url": "https://api.crossref.org/works/10.1145/3352460.3358269",
       "year": 2019
-    },
-    "conf/sc/AliP0S20": {
-      "citations": 186,
-      "cohorts": {
-        "ai-arch-opt": {
-          "cutoff": 186,
-          "matched": 48,
-          "rank": 2,
-          "size": 53
-        }
-      },
-      "doi": "10.1109/sc41405.2020.00073",
-      "fetchedAt": "2026-12-08",
-      "url": "https://api.crossref.org/works/10.1109/sc41405.2020.00073",
-      "year": 2020
-    },
-    "conf/sc/RajbhandariRRH20": {
-      "citations": 833,
-      "cohorts": {
-        "ai-arch-opt": {
-          "cutoff": 186,
-          "matched": 48,
-          "rank": 1,
-          "size": 53
-        }
-      },
-      "doi": "10.1109/sc41405.2020.00024",
-      "fetchedAt": "2026-12-08",
-      "url": "https://api.crossref.org/works/10.1109/sc41405.2020.00024",
-      "year": 2020
     },
     "conf/sosp/KwonLZ0ZY0ZS23": {
       "citations": 2358,

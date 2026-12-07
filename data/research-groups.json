@@ -53,6 +53,32 @@
         }
       ]
     },
+    "mit-han-lab": {
+      "name": "麻省理工学院 HAN 实验室",
+      "kind": "lab",
+      "groupUrl": "https://hanlab.mit.edu/",
+      "activeYear": 2026,
+      "evidence": [
+        {
+          "key": "conf/hpca/ZhuGWJZTFHCP24",
+          "title": "Lightening-Transformer: A Dynamically-Operated Optically-Interconnected Photonic Transformer Accelerator.",
+          "year": 2024,
+          "url": "https://scopex-asu.github.io/files/publications/ONN_HPCA2024_Gu.pdf#page=1",
+          "tags": [
+            "ai-codesign"
+          ]
+        },
+        {
+          "key": "conf/iclr/WuZXLDZLHX26",
+          "title": "Fast-dLLM: Training-free Acceleration of Diffusion LLM by Enabling KV Cache and Parallel Decoding.",
+          "year": 2026,
+          "url": "https://hanlab.mit.edu/projects/fast-dllm",
+          "tags": [
+            "ai-arch-opt"
+          ]
+        }
+      ]
+    },
     "together-ai-research": {
       "name": "Together AI Research",
       "kind": "company",
@@ -182,6 +208,11 @@
     "dblp:211/7203": {
       "group": "nvidia-research",
       "url": "https://research.nvidia.com/person/ligeng-zhu",
+      "verifiedOn": "2026-12-08"
+    },
+    "dblp:80/806-3": {
+      "group": "mit-han-lab",
+      "url": "https://hanlab.mit.edu/team",
       "verifiedOn": "2026-12-08"
     },
     "dblp:125/2452": {

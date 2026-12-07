@@ -1,0 +1,102 @@
+[
+  {
+    "title": "QUEST: Query-Aware Sparsity for Efficient Long-Context LLM Inference",
+    "year": 2024,
+    "venue": "ICML",
+    "key": "conf/icml/TangZZXKH24",
+    "url": "https://proceedings.mlr.press/v235/tang24l.html",
+    "evidenceUrl": "https://raw.githubusercontent.com/mlresearch/v235/main/assets/tang24l/tang24l.pdf",
+    "axes": [
+      "ai-arch-opt"
+    ],
+    "topics": [
+      "ai-arch-opt.attention-io",
+      "ai-arch-opt.sparse-mapping"
+    ],
+    "why": "QUEST 为每一页 KV 缓存保存键向量各维的最小值和最大值。推理时用当前查询估计各页的重要程度，只为注意力计算读取排名靠前的页面，从而减少显存读取。",
+    "evidenceType": "ICML 正式论文与 PMLR 出版记录"
+  },
+  {
+    "title": "DuoAttention: Efficient Long-Context LLM Inference with Retrieval and Streaming Heads",
+    "year": 2025,
+    "venue": "ICLR",
+    "key": "conf/iclr/XiaoTZGYTF025",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/5c1ddd2e59df46fd2aa85c833b1b36ed-Abstract-Conference.html",
+    "evidenceUrl": "https://proceedings.iclr.cc/paper_files/paper/2025/file/5c1ddd2e59df46fd2aa85c833b1b36ed-Paper-Conference.pdf",
+    "axes": [
+      "ai-arch-opt"
+    ],
+    "topics": [
+      "ai-arch-opt.attention-io"
+    ],
+    "why": "DuoAttention 用合成样本识别必须检索远处信息的注意力头，只为这些头保留完整 KV 缓存。其他头保留固定长度的缓存，减少长上下文推理的显存占用。",
+    "evidenceType": "ICLR 正式论文"
+  },
+  {
+    "title": "Efficient Streaming Language Models with Attention Sinks",
+    "year": 2024,
+    "venue": "ICLR",
+    "key": "conf/iclr/XiaoTCHL24",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/5e5fd18f863cbe6d8ae392a93fd271c9-Abstract-Conference.html",
+    "evidenceUrl": "https://proceedings.iclr.cc/paper_files/paper/2024/file/5e5fd18f863cbe6d8ae392a93fd271c9-Paper-Conference.pdf",
+    "axes": [
+      "ai-arch-opt"
+    ],
+    "topics": [
+      "ai-arch-opt.attention-io",
+      "ai-arch-opt.inference-serving"
+    ],
+    "why": "StreamingLLM 发现初始词元会持续吸引注意力，因此在滑动窗口之外保留少量初始词元的键和值。这样能以固定大小的 KV 缓存处理持续输入的文本，避免重复计算窗口。",
+    "evidenceType": "ICLR 正式论文"
+  },
+  {
+    "title": "DistriFusion: Distributed Parallel Inference for High-Resolution Diffusion Models",
+    "year": 2024,
+    "venue": "CVPR",
+    "key": "conf/cvpr/LiCCZCBJL024",
+    "doi": "10.1109/cvpr52733.2024.00686",
+    "url": "https://doi.org/10.1109/CVPR52733.2024.00686",
+    "evidenceUrl": "https://openaccess.thecvf.com/content/CVPR2024/papers/Li_DistriFusion_Distributed_Parallel_Inference_for_High-Resolution_Diffusion_Models_CVPR_2024_paper.pdf",
+    "axes": [
+      "ai-arch-opt"
+    ],
+    "topics": [
+      "ai-arch-opt.communication"
+    ],
+    "why": "DistriFusion 让多块 GPU 分别处理扩散模型输入的不同图像块，复用上一去噪步的特征为本步提供上下文，使设备间的异步通信可以与计算重叠。",
+    "evidenceType": "CVPR 官方开放论文"
+  },
+  {
+    "title": "SVDQuant: Absorbing Outliers by Low-Rank Component for 4-Bit Diffusion Models",
+    "year": 2025,
+    "venue": "ICLR",
+    "key": "conf/iclr/Li0ZCLGXMZ025",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/f34f0630c33be15b8c89426bb8056798-Abstract-Conference.html",
+    "evidenceUrl": "https://proceedings.iclr.cc/paper_files/paper/2025/file/f34f0630c33be15b8c89426bb8056798-Paper-Conference.pdf",
+    "axes": [
+      "ai-arch-opt"
+    ],
+    "topics": [
+      "ai-arch-opt.low-precision",
+      "ai-arch-opt.kernels"
+    ],
+    "why": "SVDQuant 用高精度低秩分支吸收离群值，使扩散模型的其余计算能以 4 位执行。配套的 Nunchaku 推理引擎将两条分支的 GPU 内核融合，减少中间数据的显存读写。",
+    "evidenceType": "ICLR 正式论文"
+  },
+  {
+    "title": "COAT: Compressing Optimizer states and Activations for Memory-Efficient FP8 Training",
+    "year": 2025,
+    "venue": "ICLR",
+    "key": "conf/iclr/XiCZ0KCH25",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/6ac807c9b296964409b277369e55621a-Abstract-Conference.html",
+    "evidenceUrl": "https://proceedings.iclr.cc/paper_files/paper/2025/file/6ac807c9b296964409b277369e55621a-Paper-Conference.pdf",
+    "axes": [
+      "ai-arch-opt"
+    ],
+    "topics": [
+      "ai-arch-opt.low-precision"
+    ],
+    "why": "COAT 用动态范围扩展来量化优化器状态，并按张量和分组两种粒度压缩训练激活。将这两类显存占用较大的数据存为 FP8，降低了大模型训练的内存需求。",
+    "evidenceType": "ICLR 正式论文"
+  }
+]

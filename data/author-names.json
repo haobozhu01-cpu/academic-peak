@@ -1,6 +1,6 @@
 {
   "asOf": "2026-12-08",
-  "count": 96,
+  "count": 97,
   "names": {
     "dblp:01/6021": {
       "nameZh": "蔡明哲",
@@ -331,6 +331,11 @@
       "nameZh": "谭志超",
       "url": "https://mypage.zju.edu.cn/zctan",
       "source": "浙江大学教师主页"
+    },
+    "dblp:80/806-3": {
+      "nameZh": "韩松",
+      "url": "https://www.tsinghua.edu.cn/info/1175/101459.htm",
+      "source": "清华大学校友报道《六位清华校友获得2023斯隆研究奖》"
     },
     "dblp:272/6153": {
       "nameZh": "崔佳佳",

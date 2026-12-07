@@ -1,0 +1,26 @@
+{
+  "groups": {
+    "mit-han-lab": {
+      "name": "麻省理工学院 HAN 实验室",
+      "kind": "lab",
+      "url": "https://hanlab.mit.edu/",
+      "publications": [
+        {
+          "key": "conf/hpca/ZhuGWJZTFHCP24",
+          "sourceUrl": "https://scopex-asu.github.io/files/publications/ONN_HPCA2024_Gu.pdf#page=1"
+        },
+        {
+          "key": "conf/iclr/WuZXLDZLHX26",
+          "sourceUrl": "https://hanlab.mit.edu/projects/fast-dllm"
+        }
+      ]
+    }
+  },
+  "members": {
+    "dblp:80/806-3": {
+      "group": "mit-han-lab",
+      "url": "https://hanlab.mit.edu/team",
+      "verifiedOn": "2026-12-08"
+    }
+  }
+}

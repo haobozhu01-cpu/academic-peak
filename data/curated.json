@@ -116,6 +116,118 @@
     "inCorpus": true
   },
   {
+    "title": "QUEST: Query-Aware Sparsity for Efficient Long-Context LLM Inference",
+    "year": 2024,
+    "venue": "ICML",
+    "key": "conf/icml/TangZZXKH24",
+    "url": "https://proceedings.mlr.press/v235/tang24l.html",
+    "evidenceUrl": "https://raw.githubusercontent.com/mlresearch/v235/main/assets/tang24l/tang24l.pdf",
+    "axes": [
+      "ai-arch-opt"
+    ],
+    "topics": [
+      "ai-arch-opt.attention-io",
+      "ai-arch-opt.sparse-mapping"
+    ],
+    "why": "QUEST 为每一页 KV 缓存保存键向量各维的最小值和最大值。推理时用当前查询估计各页的重要程度，只为注意力计算读取排名靠前的页面，从而减少显存读取。",
+    "evidenceType": "ICML 正式论文与 PMLR 出版记录",
+    "corpusKey": "conf/icml/TangZZXKH24",
+    "inCorpus": true
+  },
+  {
+    "title": "DuoAttention: Efficient Long-Context LLM Inference with Retrieval and Streaming Heads",
+    "year": 2025,
+    "venue": "ICLR",
+    "key": "conf/iclr/XiaoTZGYTF025",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/5c1ddd2e59df46fd2aa85c833b1b36ed-Abstract-Conference.html",
+    "evidenceUrl": "https://proceedings.iclr.cc/paper_files/paper/2025/file/5c1ddd2e59df46fd2aa85c833b1b36ed-Paper-Conference.pdf",
+    "axes": [
+      "ai-arch-opt"
+    ],
+    "topics": [
+      "ai-arch-opt.attention-io"
+    ],
+    "why": "DuoAttention 用合成样本识别必须检索远处信息的注意力头，只为这些头保留完整 KV 缓存。其他头保留固定长度的缓存，减少长上下文推理的显存占用。",
+    "evidenceType": "ICLR 正式论文",
+    "corpusKey": "conf/iclr/XiaoTZGYTF025",
+    "inCorpus": true
+  },
+  {
+    "title": "Efficient Streaming Language Models with Attention Sinks",
+    "year": 2024,
+    "venue": "ICLR",
+    "key": "conf/iclr/XiaoTCHL24",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/5e5fd18f863cbe6d8ae392a93fd271c9-Abstract-Conference.html",
+    "evidenceUrl": "https://proceedings.iclr.cc/paper_files/paper/2024/file/5e5fd18f863cbe6d8ae392a93fd271c9-Paper-Conference.pdf",
+    "axes": [
+      "ai-arch-opt"
+    ],
+    "topics": [
+      "ai-arch-opt.attention-io",
+      "ai-arch-opt.inference-serving"
+    ],
+    "why": "StreamingLLM 发现初始词元会持续吸引注意力，因此在滑动窗口之外保留少量初始词元的键和值。这样能以固定大小的 KV 缓存处理持续输入的文本，避免重复计算窗口。",
+    "evidenceType": "ICLR 正式论文",
+    "corpusKey": "conf/iclr/XiaoTCHL24",
+    "inCorpus": true
+  },
+  {
+    "title": "DistriFusion: Distributed Parallel Inference for High-Resolution Diffusion Models",
+    "year": 2024,
+    "venue": "CVPR",
+    "key": "conf/cvpr/LiCCZCBJL024",
+    "doi": "10.1109/cvpr52733.2024.00686",
+    "url": "https://doi.org/10.1109/CVPR52733.2024.00686",
+    "evidenceUrl": "https://openaccess.thecvf.com/content/CVPR2024/papers/Li_DistriFusion_Distributed_Parallel_Inference_for_High-Resolution_Diffusion_Models_CVPR_2024_paper.pdf",
+    "axes": [
+      "ai-arch-opt"
+    ],
+    "topics": [
+      "ai-arch-opt.communication"
+    ],
+    "why": "DistriFusion 让多块 GPU 分别处理扩散模型输入的不同图像块，复用上一去噪步的特征为本步提供上下文，使设备间的异步通信可以与计算重叠。",
+    "evidenceType": "CVPR 官方开放论文",
+    "corpusKey": "conf/cvpr/LiCCZCBJL024",
+    "inCorpus": true
+  },
+  {
+    "title": "SVDQuant: Absorbing Outliers by Low-Rank Component for 4-Bit Diffusion Models",
+    "year": 2025,
+    "venue": "ICLR",
+    "key": "conf/iclr/Li0ZCLGXMZ025",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/f34f0630c33be15b8c89426bb8056798-Abstract-Conference.html",
+    "evidenceUrl": "https://proceedings.iclr.cc/paper_files/paper/2025/file/f34f0630c33be15b8c89426bb8056798-Paper-Conference.pdf",
+    "axes": [
+      "ai-arch-opt"
+    ],
+    "topics": [
+      "ai-arch-opt.low-precision",
+      "ai-arch-opt.kernels"
+    ],
+    "why": "SVDQuant 用高精度低秩分支吸收离群值，使扩散模型的其余计算能以 4 位执行。配套的 Nunchaku 推理引擎将两条分支的 GPU 内核融合，减少中间数据的显存读写。",
+    "evidenceType": "ICLR 正式论文",
+    "corpusKey": "conf/iclr/Li0ZCLGXMZ025",
+    "inCorpus": true
+  },
+  {
+    "title": "COAT: Compressing Optimizer states and Activations for Memory-Efficient FP8 Training",
+    "year": 2025,
+    "venue": "ICLR",
+    "key": "conf/iclr/XiCZ0KCH25",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/6ac807c9b296964409b277369e55621a-Abstract-Conference.html",
+    "evidenceUrl": "https://proceedings.iclr.cc/paper_files/paper/2025/file/6ac807c9b296964409b277369e55621a-Paper-Conference.pdf",
+    "axes": [
+      "ai-arch-opt"
+    ],
+    "topics": [
+      "ai-arch-opt.low-precision"
+    ],
+    "why": "COAT 用动态范围扩展来量化优化器状态，并按张量和分组两种粒度压缩训练激活。将这两类显存占用较大的数据存为 FP8，降低了大模型训练的内存需求。",
+    "evidenceType": "ICLR 正式论文",
+    "corpusKey": "conf/iclr/XiCZ0KCH25",
+    "inCorpus": true
+  },
+  {
     "title": "Towards DTCO in High Temperature GaN-on-Si Technology: Arithmetic Logic Unit at 300 °C and CAD Framework Up to 500 °C",
     "year": 2023,
     "venue": "VLSI Symposium",
@@ -172,6 +284,117 @@
     "why": "在高性能与低功耗 CPU 设计上比较多种供电网络，同时分析电压降和热点温度，展示背面供电选择如何影响芯片级指标。",
     "evidenceType": "作者版原文与电热联合评估",
     "corpusKey": "doi:10.1109/iedm50854.2024.10873426",
+    "inCorpus": true
+  },
+  {
+    "key": "conf/iclr/CaiZH19",
+    "title": "ProxylessNAS: Direct Neural Architecture Search on Target Task and Hardware",
+    "year": 2019,
+    "venue": "ICLR",
+    "url": "https://dblp.org/rec/conf/iclr/CaiZH19",
+    "evidenceUrl": "https://hanlab.mit.edu/projects/proxylessnas",
+    "axes": [
+      "ai-arch-opt"
+    ],
+    "topics": [
+      "ai-arch-opt.hardware-aware-search"
+    ],
+    "why": "ProxylessNAS 直接在目标任务上搜索网络结构，并把指定硬件的时延目标纳入搜索，为不同平台选择不同的网络。",
+    "evidenceType": "作者项目与 ICLR 正式记录",
+    "corpusKey": "conf/iclr/CaiZH19",
+    "inCorpus": true
+  },
+  {
+    "key": "conf/iclr/CaiGWZH20",
+    "title": "Once-for-All: Train One Network and Specialize it for Efficient Deployment",
+    "year": 2020,
+    "venue": "ICLR",
+    "url": "https://dblp.org/rec/conf/iclr/CaiGWZH20",
+    "evidenceUrl": "https://hanlab.mit.edu/projects/ofa",
+    "axes": [
+      "ai-arch-opt"
+    ],
+    "topics": [
+      "ai-arch-opt.hardware-aware-search"
+    ],
+    "why": "Once-for-All 先训练一个共享权重的网络，再按目标设备的时延等约束，从深度、宽度、卷积核和输入分辨率不同的子网络中选择部署方案。",
+    "evidenceType": "作者项目与 ICLR 正式记录",
+    "corpusKey": "conf/iclr/CaiGWZH20",
+    "inCorpus": true
+  },
+  {
+    "key": "conf/nips/LinCLCG020",
+    "title": "MCUNet: Tiny Deep Learning on IoT Devices",
+    "year": 2020,
+    "venue": "NeurIPS",
+    "url": "https://dblp.org/rec/conf/nips/LinCLCG020",
+    "evidenceUrl": "https://proceedings.neurips.cc/paper/2020/hash/86c51678350f656dcc7f490a43946ee5-Abstract.html",
+    "axes": [
+      "ai-arch-opt"
+    ],
+    "topics": [
+      "ai-arch-opt.hardware-aware-search"
+    ],
+    "why": "MCUNet 联合设计 TinyNAS 和 TinyEngine，把微控制器可用的 SRAM 和闪存纳入网络搜索，再按网络结构安排推理时的内存使用。",
+    "evidenceType": "NeurIPS 正式论文",
+    "corpusKey": "conf/nips/LinCLCG020",
+    "inCorpus": true
+  },
+  {
+    "key": "conf/nips/LinCCGH21",
+    "title": "Memory-efficient Patch-based Inference for Tiny Deep Learning",
+    "year": 2021,
+    "venue": "NeurIPS",
+    "url": "https://dblp.org/rec/conf/nips/LinCCGH21",
+    "evidenceUrl": "https://proceedings.neurips.cc/paper/2021/hash/1371bccec2447b5aa6d96d2a540fb401-Abstract.html",
+    "axes": [
+      "ai-arch-opt"
+    ],
+    "topics": [
+      "ai-arch-opt.hardware-aware-search"
+    ],
+    "why": "MCUNetV2 对早期网络层分块执行以降低峰值内存，并联合搜索网络结构和执行方案，兼顾微控制器的内存上限与重叠计算开销。",
+    "evidenceType": "NeurIPS 正式论文",
+    "corpusKey": "conf/nips/LinCCGH21",
+    "inCorpus": true
+  },
+  {
+    "key": "conf/acl/WangWLCZGH20",
+    "title": "HAT: Hardware-Aware Transformers for Efficient Natural Language Processing",
+    "year": 2020,
+    "venue": "ACL",
+    "doi": "10.18653/v1/2020.acl-main.686",
+    "url": "https://dblp.org/rec/conf/acl/WangWLCZGH20",
+    "evidenceUrl": "https://aclanthology.org/2020.acl-main.686/",
+    "axes": [
+      "ai-arch-opt"
+    ],
+    "topics": [
+      "ai-arch-opt.hardware-aware-search"
+    ],
+    "why": "HAT 用共享权重的 Transformer 搜索候选网络，再按目标 CPU、GPU 或物联网设备的时延约束选择子网络。",
+    "evidenceType": "ACL 正式论文",
+    "corpusKey": "conf/acl/WangWLCZGH20",
+    "inCorpus": true
+  },
+  {
+    "key": "conf/cvpr/WangWCLL0LH20",
+    "title": "APQ: Joint Search for Network Architecture, Pruning and Quantization Policy",
+    "year": 2020,
+    "venue": "CVPR",
+    "doi": "10.1109/cvpr42600.2020.00215",
+    "url": "https://dblp.org/rec/conf/cvpr/WangWCLL0LH20",
+    "evidenceUrl": "https://openaccess.thecvf.com/content_CVPR_2020/papers/Wang_APQ_Joint_Search_for_Network_Architecture_Pruning_and_Quantization_Policy_CVPR_2020_paper.pdf",
+    "axes": [
+      "ai-arch-opt"
+    ],
+    "topics": [
+      "ai-arch-opt.hardware-aware-search",
+      "ai-arch-opt.low-precision"
+    ],
+    "why": "APQ 把网络结构、通道剪枝和各层位宽放入同一次搜索，并用目标硬件上的延迟和能耗约束筛选配置。",
+    "evidenceType": "CVPR 正式论文",
+    "corpusKey": "conf/cvpr/WangWCLL0LH20",
     "inCorpus": true
   },
   {

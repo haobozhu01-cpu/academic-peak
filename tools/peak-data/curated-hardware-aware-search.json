@@ -1,0 +1,101 @@
+[
+  {
+    "key": "conf/iclr/CaiZH19",
+    "title": "ProxylessNAS: Direct Neural Architecture Search on Target Task and Hardware",
+    "year": 2019,
+    "venue": "ICLR",
+    "url": "https://dblp.org/rec/conf/iclr/CaiZH19",
+    "evidenceUrl": "https://hanlab.mit.edu/projects/proxylessnas",
+    "axes": [
+      "ai-arch-opt"
+    ],
+    "topics": [
+      "ai-arch-opt.hardware-aware-search"
+    ],
+    "why": "ProxylessNAS 直接在目标任务上搜索网络结构，并把指定硬件的时延目标纳入搜索，为不同平台选择不同的网络。",
+    "evidenceType": "作者项目与 ICLR 正式记录"
+  },
+  {
+    "key": "conf/iclr/CaiGWZH20",
+    "title": "Once-for-All: Train One Network and Specialize it for Efficient Deployment",
+    "year": 2020,
+    "venue": "ICLR",
+    "url": "https://dblp.org/rec/conf/iclr/CaiGWZH20",
+    "evidenceUrl": "https://hanlab.mit.edu/projects/ofa",
+    "axes": [
+      "ai-arch-opt"
+    ],
+    "topics": [
+      "ai-arch-opt.hardware-aware-search"
+    ],
+    "why": "Once-for-All 先训练一个共享权重的网络，再按目标设备的时延等约束，从深度、宽度、卷积核和输入分辨率不同的子网络中选择部署方案。",
+    "evidenceType": "作者项目与 ICLR 正式记录"
+  },
+  {
+    "key": "conf/nips/LinCLCG020",
+    "title": "MCUNet: Tiny Deep Learning on IoT Devices",
+    "year": 2020,
+    "venue": "NeurIPS",
+    "url": "https://dblp.org/rec/conf/nips/LinCLCG020",
+    "evidenceUrl": "https://proceedings.neurips.cc/paper/2020/hash/86c51678350f656dcc7f490a43946ee5-Abstract.html",
+    "axes": [
+      "ai-arch-opt"
+    ],
+    "topics": [
+      "ai-arch-opt.hardware-aware-search"
+    ],
+    "why": "MCUNet 联合设计 TinyNAS 和 TinyEngine，把微控制器可用的 SRAM 和闪存纳入网络搜索，再按网络结构安排推理时的内存使用。",
+    "evidenceType": "NeurIPS 正式论文"
+  },
+  {
+    "key": "conf/nips/LinCCGH21",
+    "title": "Memory-efficient Patch-based Inference for Tiny Deep Learning",
+    "year": 2021,
+    "venue": "NeurIPS",
+    "url": "https://dblp.org/rec/conf/nips/LinCCGH21",
+    "evidenceUrl": "https://proceedings.neurips.cc/paper/2021/hash/1371bccec2447b5aa6d96d2a540fb401-Abstract.html",
+    "axes": [
+      "ai-arch-opt"
+    ],
+    "topics": [
+      "ai-arch-opt.hardware-aware-search"
+    ],
+    "why": "MCUNetV2 对早期网络层分块执行以降低峰值内存，并联合搜索网络结构和执行方案，兼顾微控制器的内存上限与重叠计算开销。",
+    "evidenceType": "NeurIPS 正式论文"
+  },
+  {
+    "key": "conf/acl/WangWLCZGH20",
+    "title": "HAT: Hardware-Aware Transformers for Efficient Natural Language Processing",
+    "year": 2020,
+    "venue": "ACL",
+    "doi": "10.18653/v1/2020.acl-main.686",
+    "url": "https://dblp.org/rec/conf/acl/WangWLCZGH20",
+    "evidenceUrl": "https://aclanthology.org/2020.acl-main.686/",
+    "axes": [
+      "ai-arch-opt"
+    ],
+    "topics": [
+      "ai-arch-opt.hardware-aware-search"
+    ],
+    "why": "HAT 用共享权重的 Transformer 搜索候选网络，再按目标 CPU、GPU 或物联网设备的时延约束选择子网络。",
+    "evidenceType": "ACL 正式论文"
+  },
+  {
+    "key": "conf/cvpr/WangWCLL0LH20",
+    "title": "APQ: Joint Search for Network Architecture, Pruning and Quantization Policy",
+    "year": 2020,
+    "venue": "CVPR",
+    "doi": "10.1109/cvpr42600.2020.00215",
+    "url": "https://dblp.org/rec/conf/cvpr/WangWCLL0LH20",
+    "evidenceUrl": "https://openaccess.thecvf.com/content_CVPR_2020/papers/Wang_APQ_Joint_Search_for_Network_Architecture_Pruning_and_Quantization_Policy_CVPR_2020_paper.pdf",
+    "axes": [
+      "ai-arch-opt"
+    ],
+    "topics": [
+      "ai-arch-opt.hardware-aware-search",
+      "ai-arch-opt.low-precision"
+    ],
+    "why": "APQ 把网络结构、通道剪枝和各层位宽放入同一次搜索，并用目标硬件上的延迟和能耗约束筛选配置。",
+    "evidenceType": "CVPR 正式论文"
+  }
+]
