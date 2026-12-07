@@ -1,0 +1,41 @@
+[
+  {
+    "title": "Navion: A 2-mW Fully Integrated Real-Time Visual-Inertial Odometry Accelerator for Autonomous Navigation of Nano Drones",
+    "year": 2019,
+    "venue": "JSSC",
+    "doi": "10.1109/jssc.2018.2886342",
+    "key": "journals/jssc/SuleimanZCKS19",
+    "url": "https://doi.org/10.1109/JSSC.2018.2886342",
+    "evidenceUrl": "https://dspace.mit.edu/entities/publication/a6594c08-e247-41f3-a812-ac725e6629f7",
+    "axes": ["robotics", "digital"],
+    "topics": ["视觉惯性里程计", "导航 ASIC"],
+    "why": "Navion 用双目图像和惯性测量估计运动轨迹。作者在 65 nm CMOS 芯片上回放 EuRoC 无人机数据，处理 752 × 480 双目图像时达到每秒 20 帧，芯片平均功耗为 2 mW。",
+    "evidenceType": "MIT 收录的作者论文与 65 nm 芯片实测"
+  },
+  {
+    "title": "RoboShape: Using Topology Patterns to Scalably and Flexibly Deploy Accelerators Across Robots",
+    "year": 2023,
+    "venue": "ISCA",
+    "doi": "10.1145/3579371.3589104",
+    "key": "conf/isca/NeumanGBPR23",
+    "url": "https://doi.org/10.1145/3579371.3589104",
+    "evidenceUrl": "https://github.com/robot-acceleration/roboshape",
+    "axes": ["robotics", "digital"],
+    "topics": ["机器人动力学", "FPGA 加速器生成"],
+    "why": "RoboShape 根据机器人连杆与关节构成的树生成 FPGA 加速器，利用不同分支间的并行性和动力学矩阵的稀疏性。作者以正向动力学的解析梯度为算例，评估运动规划与控制中的这一计算环节。",
+    "evidenceType": "ISCA 正式论文与作者公开的 FPGA 硬件生成器"
+  },
+  {
+    "title": "An Energy-Efficient Processor for Real-Time Semantic LiDAR SLAM in Mobile Robots",
+    "year": 2025,
+    "venue": "JSSC",
+    "doi": "10.1109/jssc.2024.3450314",
+    "key": "journals/jssc/JungKSJLSHL25",
+    "url": "https://doi.org/10.1109/JSSC.2024.3450314",
+    "evidenceUrl": "https://hc2024.hotchips.org/#posters",
+    "axes": ["robotics", "ai-codesign", "digital"],
+    "topics": ["语义激光雷达 SLAM", "点云神经网络", "片上系统"],
+    "why": "LSPU 用点云神经网络分割激光雷达数据，同时完成定位和建图。芯片为近邻搜索、神经网络和位姿优化分别安排硬件单元，论文报告这套处理流程耗时 20.7 毫秒。",
+    "evidenceType": "IEEE 正式期刊论文及同一团队在 Hot Chips 的芯片展示"
+  }
+]

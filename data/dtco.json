@@ -1,0 +1,1089 @@
+{
+  "asOf": "2026-12-08",
+  "total": 73,
+  "specialtyCount": 39,
+  "byVenue": {
+    "conf/dac": 7,
+    "conf/date": 4,
+    "conf/iccad": 6,
+    "conf/iccd": 2,
+    "conf/iscas": 4,
+    "conf/isscc": 1,
+    "journals/chinaf": 1,
+    "journals/jssc": 1,
+    "journals/tcad": 6,
+    "journals/tecs": 1,
+    "journals/tvlsi": 1,
+    "special/iedm-dtco": 21,
+    "special/vlsi-dtco": 18
+  },
+  "byYear": {
+    "2017": 4,
+    "2018": 2,
+    "2019": 2,
+    "2020": 5,
+    "2021": 3,
+    "2022": 3,
+    "2023": 12,
+    "2024": 10,
+    "2025": 16,
+    "2026": 16
+  },
+  "byTopic": {
+    "其他协同设计": 24,
+    "存储单元与阵列": 23,
+    "供电、布线与互连": 11,
+    "标准单元与逻辑实现": 11,
+    "功耗、热与可靠性": 9,
+    "设计自动化与建模": 8,
+    "三维集成与封装": 6
+  },
+  "basisCounts": {
+    "title": 55,
+    "abstract": 18
+  },
+  "scope": "全库题名明确出现设计与工艺协同优化表述，或在 IEDM、VLSI Symposium 专项经原始摘要核实。主题按题名归类，可多选。",
+  "papers": [
+    {
+      "key": "conf/dac/LiLLZZSQWWYWLL26",
+      "doi": "10.1145/3770743.3804319",
+      "title": "A Physics-Prior Intelligent Compact Modeling Framework for BEOL-Compatible DTCO: EKAN-Based Distillation from Neural to Symbolic Models.",
+      "year": 2026,
+      "venue": "conf/dac",
+      "venueName": "DAC",
+      "url": "https://doi.org/10.1145/3770743.3804319",
+      "evidenceUrl": "https://dblp.org/rec/conf/dac/LiLLZZSQWWYWLL26",
+      "basis": "title",
+      "topics": [
+        "供电、布线与互连",
+        "设计自动化与建模"
+      ]
+    },
+    {
+      "key": "conf/dac/LiuZLZPC26",
+      "doi": "10.1145/3770743.3804305",
+      "title": "Design Technology Co-optimization for Network on Chip in High Performance CPUs at 3nm node using Monolithic 3D and Backside Interconnect Technologies.",
+      "year": 2026,
+      "venue": "conf/dac",
+      "venueName": "DAC",
+      "url": "https://doi.org/10.1145/3770743.3804305",
+      "evidenceUrl": "https://dblp.org/rec/conf/dac/LiuZLZPC26",
+      "basis": "title",
+      "topics": [
+        "供电、布线与互连",
+        "三维集成与封装"
+      ]
+    },
+    {
+      "key": "conf/dac/SuZZMDWYLCJC26",
+      "doi": "10.1145/3770743.3803922",
+      "title": "LLMVA: LLMs Empowered Verilog-A Iterative for MRAM Design Technology Co-Optimization.",
+      "year": 2026,
+      "venue": "conf/dac",
+      "venueName": "DAC",
+      "url": "https://doi.org/10.1145/3770743.3803922",
+      "evidenceUrl": "https://dblp.org/rec/conf/dac/SuZZMDWYLCJC26",
+      "basis": "title",
+      "topics": [
+        "存储单元与阵列"
+      ]
+    },
+    {
+      "key": "conf/dac/XuZXTWZL26",
+      "doi": "10.1145/3770743.3804102",
+      "title": "NoiseXplore: A Device-Aware Hierarchical Noise Modeling and DTCO Framework for Analog In-Pixel Computing Architectures.",
+      "year": 2026,
+      "venue": "conf/dac",
+      "venueName": "DAC",
+      "url": "https://doi.org/10.1145/3770743.3804102",
+      "evidenceUrl": "https://dblp.org/rec/conf/dac/XuZXTWZL26",
+      "basis": "title",
+      "topics": [
+        "设计自动化与建模"
+      ]
+    },
+    {
+      "key": "conf/date/ZhouYLWXWCZPC26",
+      "doi": "10.23919/date69613.2026.11539364",
+      "title": "Architecture, Design and Technology Co-optimization for 3D ICs with Advanced BSPDN Considering Power & Thermal Integrity Impact.",
+      "year": 2026,
+      "venue": "conf/date",
+      "venueName": "DATE",
+      "url": "https://doi.org/10.23919/date69613.2026.11539364",
+      "evidenceUrl": "https://dblp.org/rec/conf/date/ZhouYLWXWCZPC26",
+      "basis": "title",
+      "topics": [
+        "供电、布线与互连",
+        "三维集成与封装",
+        "功耗、热与可靠性"
+      ]
+    },
+    {
+      "key": "conf/iscas/YaoCLCL26",
+      "doi": "10.1109/iscas66217.2026.11562810",
+      "title": "Design Technology Co-Optimization for Digital Compute-in-memory with Area-efficient CFET 10T3P SRAM.",
+      "year": 2026,
+      "venue": "conf/iscas",
+      "venueName": "ISCAS",
+      "url": "https://doi.org/10.1109/iscas66217.2026.11562810",
+      "evidenceUrl": "https://dblp.org/rec/conf/iscas/YaoCLCL26",
+      "basis": "title",
+      "topics": [
+        "存储单元与阵列"
+      ]
+    },
+    {
+      "key": "journals/jssc/StrevigWSHCJSBPKBWSRSJV26",
+      "doi": "10.1109/jssc.2025.3604370",
+      "title": "IBM Telum II Microprocessor: 5.5 GHz With On-Die AI and Data Processing, and Design-Technology Co-Optimizations for Power, Area, and Reliability.",
+      "year": 2026,
+      "venue": "journals/jssc",
+      "venueName": "JSSC",
+      "url": "https://doi.org/10.1109/jssc.2025.3604370",
+      "evidenceUrl": "https://dblp.org/rec/journals/jssc/StrevigWSHCJSBPKBWSRSJV26",
+      "basis": "title",
+      "topics": [
+        "功耗、热与可靠性"
+      ]
+    },
+    {
+      "key": "journals/tcad/KimK26",
+      "doi": "10.1109/tcad.2026.3654920",
+      "title": "CFET-FP: Complementary FET Standard Cell Synthesis With Optimal Transistor Folding and Placement for Design and Technology Co-Optimization.",
+      "year": 2026,
+      "venue": "journals/tcad",
+      "venueName": "TCAD",
+      "url": "https://doi.org/10.1109/tcad.2026.3654920",
+      "evidenceUrl": "https://dblp.org/rec/journals/tcad/KimK26",
+      "basis": "title",
+      "topics": [
+        "标准单元与逻辑实现"
+      ]
+    },
+    {
+      "key": "journals/tcad/LimHHKLJSS26",
+      "doi": "10.1109/tcad.2026.3681528",
+      "title": "Design-Technology Co-Optimization: Analysis of Source/Drain Fence for Performance Improvement and Cell Size Scaling in Gate-All-Around Field-Effect Transistor-Based Circuits.",
+      "year": 2026,
+      "venue": "journals/tcad",
+      "venueName": "TCAD",
+      "url": "https://doi.org/10.1109/tcad.2026.3681528",
+      "evidenceUrl": "https://dblp.org/rec/journals/tcad/LimHHKLJSS26",
+      "basis": "title",
+      "topics": [
+        "其他协同设计"
+      ]
+    },
+    {
+      "key": "journals/tcad/ZouDCWSWWWZA26",
+      "doi": "10.1109/tcad.2025.3604349",
+      "title": "NFGen: Normalizing Flow-Based Joint Generative Model for Variability-Aware Design Technology Co-Optimization.",
+      "year": 2026,
+      "venue": "journals/tcad",
+      "venueName": "TCAD",
+      "url": "https://doi.org/10.1109/tcad.2025.3604349",
+      "evidenceUrl": "https://dblp.org/rec/journals/tcad/ZouDCWSWWWZA26",
+      "basis": "title",
+      "topics": [
+        "设计自动化与建模"
+      ]
+    },
+    {
+      "key": "doi:10.1109/vlsitechnologyandcir65830.2026.11577473",
+      "doi": "10.1109/vlsitechnologyandcir65830.2026.11577473",
+      "title": "5T+1 CFET SRAM with Dual-Bitline-Per-Cell-Height Enabling Differential Readout and 12.5% Area Reduction",
+      "year": 2026,
+      "venue": "special/vlsi-dtco",
+      "venueName": "VLSI Symposium · DTCO",
+      "url": "https://doi.org/10.1109/vlsitechnologyandcir65830.2026.11577473",
+      "evidenceUrl": "https://archive.vlsisymposium.org/26web/wp-content/uploads/2026/05/VLSI26_Program_Finalv2.pdf#page=63",
+      "basis": "abstract",
+      "topics": [
+        "存储单元与阵列"
+      ]
+    },
+    {
+      "key": "doi:10.1109/vlsitechnologyandcir65830.2026.11577236",
+      "doi": "10.1109/vlsitechnologyandcir65830.2026.11577236",
+      "title": "A 4Mb 3Bits/Cell RRAM Macro in 12nm FinFET Technology with the Smallest 0.019μm 2 Bit-Cell, 100K-Cycle Endurance and 10 Years Retention up to 125°C",
+      "year": 2026,
+      "venue": "special/vlsi-dtco",
+      "venueName": "VLSI Symposium · DTCO",
+      "url": "https://doi.org/10.1109/vlsitechnologyandcir65830.2026.11577236",
+      "evidenceUrl": "https://archive.vlsisymposium.org/26web/wp-content/uploads/2026/05/VLSI26_Program_Finalv2.pdf#page=89",
+      "basis": "abstract",
+      "topics": [
+        "存储单元与阵列"
+      ]
+    },
+    {
+      "key": "doi:10.1109/vlsitechnologyandcir65830.2026.11577475",
+      "doi": "10.1109/vlsitechnologyandcir65830.2026.11577475",
+      "title": "A16 Angstrom-Class CMOS Technology Featuring Enhanced Nanosheet Transistors with Super Power Rail (Backside Direct Contact Power Delivery) for AI and HPC Applications",
+      "year": 2026,
+      "venue": "special/vlsi-dtco",
+      "venueName": "VLSI Symposium · DTCO",
+      "url": "https://doi.org/10.1109/vlsitechnologyandcir65830.2026.11577475",
+      "evidenceUrl": "https://archive.vlsisymposium.org/26web/wp-content/uploads/2026/05/VLSI26_Program_Finalv2.pdf#page=20",
+      "basis": "abstract",
+      "topics": [
+        "供电、布线与互连"
+      ]
+    },
+    {
+      "key": "doi:10.1109/vlsitechnologyandcir65830.2026.11577383",
+      "doi": "10.1109/vlsitechnologyandcir65830.2026.11577383",
+      "title": "Depletion-Mode Iii-V/Si SISCAP Mach-Zehnder Modulator Breaking the Efficiency-Bandwidth Trade-off for Co-Packaged Optics",
+      "year": 2026,
+      "venue": "special/vlsi-dtco",
+      "venueName": "VLSI Symposium · DTCO",
+      "url": "https://doi.org/10.1109/vlsitechnologyandcir65830.2026.11577383",
+      "evidenceUrl": "https://archive.vlsisymposium.org/26web/wp-content/uploads/2026/05/VLSI26_Program_Finalv2.pdf#page=40",
+      "basis": "abstract",
+      "topics": [
+        "其他协同设计"
+      ]
+    },
+    {
+      "key": "doi:10.1109/vlsitechnologyandcir65830.2026.11577484",
+      "doi": "10.1109/vlsitechnologyandcir65830.2026.11577484",
+      "title": "ESD and Circuit Perfromance DTCO in 2nm CMOS Nanosheet Technology",
+      "year": 2026,
+      "venue": "special/vlsi-dtco",
+      "venueName": "VLSI Symposium · DTCO",
+      "url": "https://doi.org/10.1109/vlsitechnologyandcir65830.2026.11577484",
+      "evidenceUrl": "https://archive.vlsisymposium.org/26web/wp-content/uploads/2026/05/VLSI26_Program_Finalv2.pdf#page=64",
+      "basis": "title",
+      "topics": [
+        "其他协同设计"
+      ]
+    },
+    {
+      "key": "doi:10.1109/vlsitechnologyandcir65830.2026.11577251",
+      "doi": "10.1109/vlsitechnologyandcir65830.2026.11577251",
+      "title": "High-Performance 2nm GAA Standard Cell Architecture Exploiting Backside Power Delivery via Dynamic Area Borrowing",
+      "year": 2026,
+      "venue": "special/vlsi-dtco",
+      "venueName": "VLSI Symposium · DTCO",
+      "url": "https://doi.org/10.1109/vlsitechnologyandcir65830.2026.11577251",
+      "evidenceUrl": "https://archive.vlsisymposium.org/26web/wp-content/uploads/2026/05/VLSI26_Program_Finalv2.pdf#page=27",
+      "basis": "abstract",
+      "topics": [
+        "标准单元与逻辑实现",
+        "供电、布线与互连"
+      ]
+    },
+    {
+      "key": "conf/dac/AhnK25",
+      "doi": "10.1109/dac63849.2025.11132817",
+      "title": "Design and Technology Co-optimization Utilizing Flip-FET (FFET) Standard Cells.",
+      "year": 2025,
+      "venue": "conf/dac",
+      "venueName": "DAC",
+      "url": "https://doi.org/10.1109/dac63849.2025.11132817",
+      "evidenceUrl": "https://dblp.org/rec/conf/dac/AhnK25",
+      "basis": "title",
+      "topics": [
+        "其他协同设计"
+      ]
+    },
+    {
+      "key": "conf/iccad/PengWZGZWY25",
+      "doi": "10.1109/iccad66269.2025.11240688",
+      "title": "DiSPlace: Diffusion-Sharing-Driven Transistor-Level Placement Beyond Standard-Cell Boundaries for DTCO.",
+      "year": 2025,
+      "venue": "conf/iccad",
+      "venueName": "ICCAD",
+      "url": "https://doi.org/10.1109/iccad66269.2025.11240688",
+      "evidenceUrl": "https://dblp.org/rec/conf/iccad/PengWZGZWY25",
+      "basis": "title",
+      "topics": [
+        "标准单元与逻辑实现"
+      ]
+    },
+    {
+      "key": "conf/iccd/ShinCK25",
+      "doi": "10.1109/iccd65941.2025.00066",
+      "title": "Timing-Driven Multi-Bit Flip-Flop Allocation Utilizing Design-Technology Co-Optimization Techniques.",
+      "year": 2025,
+      "venue": "conf/iccd",
+      "venueName": "ICCD",
+      "url": "https://doi.org/10.1109/iccd65941.2025.00066",
+      "evidenceUrl": "https://dblp.org/rec/conf/iccd/ShinCK25",
+      "basis": "title",
+      "topics": [
+        "其他协同设计"
+      ]
+    },
+    {
+      "key": "doi:10.1109/iedm50572.2025.11353539",
+      "doi": "10.1109/iedm50572.2025.11353539",
+      "title": "3.5T CFET Block-Level DTCO for Superior PPA in A7 Node by Split Power, hDR Cells, Optimized Pins and BEOL",
+      "year": 2025,
+      "venue": "special/iedm-dtco",
+      "venueName": "IEDM · DTCO",
+      "url": "https://doi.org/10.1109/iedm50572.2025.11353539",
+      "evidenceUrl": "https://ieee-iedm.org/wp-content/uploads/2026/11/IEDM-2025-Final-Program-v5.pdf#page=21",
+      "basis": "title",
+      "topics": [
+        "供电、布线与互连"
+      ]
+    },
+    {
+      "key": "doi:10.1109/iedm50572.2025.11353792",
+      "doi": "10.1109/iedm50572.2025.11353792",
+      "title": "DTCO of Multi-Tier CFETs: Ultimate Logic and SRAM Scaling of A5 Technology and Beyond",
+      "year": 2025,
+      "venue": "special/iedm-dtco",
+      "venueName": "IEDM · DTCO",
+      "url": "https://doi.org/10.1109/iedm50572.2025.11353792",
+      "evidenceUrl": "https://ieee-iedm.org/wp-content/uploads/2026/11/IEDM-2025-Final-Program-v5.pdf#page=34",
+      "basis": "title",
+      "topics": [
+        "存储单元与阵列",
+        "标准单元与逻辑实现"
+      ]
+    },
+    {
+      "key": "doi:10.1109/iedm50572.2025.11353727",
+      "doi": "10.1109/iedm50572.2025.11353727",
+      "title": "Hybrid Integration of IAZO/Si-based 2T0C DRAM with RRAM on CMOS Platform Enabling Bit-reconfigurable Mask for Multitask In-memory Computing",
+      "year": 2025,
+      "venue": "special/iedm-dtco",
+      "venueName": "IEDM · DTCO",
+      "url": "https://doi.org/10.1109/iedm50572.2025.11353727",
+      "evidenceUrl": "https://ieee-iedm.org/wp-content/uploads/2026/11/IEDM-2025-Final-Program-v5.pdf#page=100",
+      "basis": "abstract",
+      "topics": [
+        "存储单元与阵列"
+      ]
+    },
+    {
+      "key": "doi:10.1109/iedm50572.2025.11353855",
+      "doi": "10.1109/iedm50572.2025.11353855",
+      "title": "Monolithic BEOL-Compatible Multi-Layer High-Density MIM Capacitor for Power Integrity Optimization and Vertical Power Delivery in HPC 3D ICs",
+      "year": 2025,
+      "venue": "special/iedm-dtco",
+      "venueName": "IEDM · DTCO",
+      "url": "https://doi.org/10.1109/iedm50572.2025.11353855",
+      "evidenceUrl": "https://ieee-iedm.org/wp-content/uploads/2026/11/IEDM-2025-Final-Program-v5.pdf#page=93",
+      "basis": "abstract",
+      "topics": [
+        "供电、布线与互连",
+        "三维集成与封装",
+        "功耗、热与可靠性"
+      ]
+    },
+    {
+      "key": "conf/iscas/WangAOGCSSGRMKS25",
+      "doi": "10.1109/iscas56072.2025.11043541",
+      "title": "3D IGZO Charge-Coupled Memory DTCO & STCO Analysis for Compute-near-Memory Applications.",
+      "year": 2025,
+      "venue": "conf/iscas",
+      "venueName": "ISCAS",
+      "url": "https://doi.org/10.1109/iscas56072.2025.11043541",
+      "evidenceUrl": "https://dblp.org/rec/conf/iscas/WangAOGCSSGRMKS25",
+      "basis": "title",
+      "topics": [
+        "存储单元与阵列",
+        "三维集成与封装"
+      ]
+    },
+    {
+      "key": "conf/iscas/LuWH25",
+      "doi": "10.1109/iscas56072.2025.11043266",
+      "title": "Design Technology Co-Optimization for CFET SRAM Cells Considering Double-Sided Signal/Power Routing.",
+      "year": 2025,
+      "venue": "conf/iscas",
+      "venueName": "ISCAS",
+      "url": "https://doi.org/10.1109/iscas56072.2025.11043266",
+      "evidenceUrl": "https://dblp.org/rec/conf/iscas/LuWH25",
+      "basis": "title",
+      "topics": [
+        "存储单元与阵列",
+        "供电、布线与互连"
+      ]
+    },
+    {
+      "key": "conf/isscc/0001SBSHCP0SJRL25",
+      "doi": "10.1109/isscc49661.2025.10904663",
+      "title": "37.1 IBM Telum II Processor Design-Technology Co-Optimizations for Power, Performance, Area, and Reliability.",
+      "year": 2025,
+      "venue": "conf/isscc",
+      "venueName": "ISSCC",
+      "url": "https://doi.org/10.1109/isscc49661.2025.10904663",
+      "evidenceUrl": "https://dblp.org/rec/conf/isscc/0001SBSHCP0SJRL25",
+      "basis": "title",
+      "topics": [
+        "功耗、热与可靠性"
+      ]
+    },
+    {
+      "key": "journals/tcad/KimK25",
+      "doi": "10.1109/tcad.2024.3457834",
+      "title": "Design and Utilization of Multiskewed Multibit Flip-Flop Cells for Timing Optimization: Design and Technology Co-Optimization Approach.",
+      "year": 2025,
+      "venue": "journals/tcad",
+      "venueName": "TCAD",
+      "url": "https://doi.org/10.1109/tcad.2024.3457834",
+      "evidenceUrl": "https://dblp.org/rec/journals/tcad/KimK25",
+      "basis": "title",
+      "topics": [
+        "其他协同设计"
+      ]
+    },
+    {
+      "key": "doi:10.23919/vlsitechnologyandcir65189.2025.11075018",
+      "doi": "10.23919/vlsitechnologyandcir65189.2025.11075018",
+      "title": "First Demonstration of Symmetric Dual-Sided Vertical FET (DSVFET) for Energy Efficient Computing (EEC): From Processes and Devices to Circuits",
+      "year": 2025,
+      "venue": "special/vlsi-dtco",
+      "venueName": "VLSI Symposium · DTCO",
+      "url": "https://doi.org/10.23919/vlsitechnologyandcir65189.2025.11075018",
+      "evidenceUrl": "https://archive.vlsisymposium.org/25web/wp-content/uploads/VLSI2025_Advanceprogram0611.pdf#page=64",
+      "basis": "abstract",
+      "topics": [
+        "其他协同设计"
+      ]
+    },
+    {
+      "key": "doi:10.23919/vlsitechnologyandcir65189.2025.11075013",
+      "doi": "10.23919/vlsitechnologyandcir65189.2025.11075013",
+      "title": "High Density, High Speed STT-MRAM N7 Macros: Material and DTCO Exploration",
+      "year": 2025,
+      "venue": "special/vlsi-dtco",
+      "venueName": "VLSI Symposium · DTCO",
+      "url": "https://doi.org/10.23919/vlsitechnologyandcir65189.2025.11075013",
+      "evidenceUrl": "https://archive.vlsisymposium.org/25web/wp-content/uploads/VLSI2025_Advanceprogram0611.pdf#page=21",
+      "basis": "title",
+      "topics": [
+        "存储单元与阵列"
+      ]
+    },
+    {
+      "key": "doi:10.23919/vlsitechnologyandcir65189.2025.11074822",
+      "doi": "10.23919/vlsitechnologyandcir65189.2025.11074822",
+      "title": "PPA Scaling of Flip FET Technology Down to A2 Node Enabled by Architecture Innovations: Self-Aligned Gate, 2T Design with Embedded Power Rail and Ultra-Stacked 4-Tier Transistors",
+      "year": 2025,
+      "venue": "special/vlsi-dtco",
+      "venueName": "VLSI Symposium · DTCO",
+      "url": "https://doi.org/10.23919/vlsitechnologyandcir65189.2025.11074822",
+      "evidenceUrl": "https://archive.vlsisymposium.org/25web/wp-content/uploads/VLSI2025_Advanceprogram0611.pdf#page=64",
+      "basis": "abstract",
+      "topics": [
+        "其他协同设计"
+      ]
+    },
+    {
+      "key": "doi:10.23919/vlsitechnologyandcir65189.2025.11075051",
+      "doi": "10.23919/vlsitechnologyandcir65189.2025.11075051",
+      "title": "Realistic and Scalable TCAD for Yield-Aware Full-Chip DTCO",
+      "year": 2025,
+      "venue": "special/vlsi-dtco",
+      "venueName": "VLSI Symposium · DTCO",
+      "url": "https://doi.org/10.23919/vlsitechnologyandcir65189.2025.11075051",
+      "evidenceUrl": "https://archive.vlsisymposium.org/25web/wp-content/uploads/VLSI2025_Advanceprogram0611.pdf#page=22",
+      "basis": "title",
+      "topics": [
+        "其他协同设计"
+      ]
+    },
+    {
+      "key": "doi:10.23919/vlsitechnologyandcir65189.2025.11075033",
+      "doi": "10.23919/vlsitechnologyandcir65189.2025.11075033",
+      "title": "SRAM Scaling Opportunities Below 0.01 μm2 Using Double-Row CFET Architecture with Wordline-Folded Bitcell Design for Performance Optimization",
+      "year": 2025,
+      "venue": "special/vlsi-dtco",
+      "venueName": "VLSI Symposium · DTCO",
+      "url": "https://doi.org/10.23919/vlsitechnologyandcir65189.2025.11075033",
+      "evidenceUrl": "https://archive.vlsisymposium.org/25web/wp-content/uploads/VLSI2025_Advanceprogram0611.pdf#page=63",
+      "basis": "abstract",
+      "topics": [
+        "存储单元与阵列"
+      ]
+    },
+    {
+      "key": "conf/dac/ParkPVC24",
+      "doi": "10.1145/3649329.3655925",
+      "title": "Accelerating DTCO with a Sample-Efficient Active Learning Framework for TCAD Device Modeling.",
+      "year": 2024,
+      "venue": "conf/dac",
+      "venueName": "DAC",
+      "url": "https://doi.org/10.1145/3649329.3655925",
+      "evidenceUrl": "https://dblp.org/rec/conf/dac/ParkPVC24",
+      "basis": "title",
+      "topics": [
+        "设计自动化与建模"
+      ]
+    },
+    {
+      "key": "conf/dac/JeongK24",
+      "doi": "10.1145/3649329.3658264",
+      "title": "Binding Multi-bit Flip-flop Cells through Design and Technology Co-optimization.",
+      "year": 2024,
+      "venue": "conf/dac",
+      "venueName": "DAC",
+      "url": "https://doi.org/10.1145/3649329.3658264",
+      "evidenceUrl": "https://dblp.org/rec/conf/dac/JeongK24",
+      "basis": "title",
+      "topics": [
+        "其他协同设计"
+      ]
+    },
+    {
+      "key": "conf/date/ChoSCCK24",
+      "doi": "10.23919/date58400.2024.10546524",
+      "title": "Standard Cell Layout Generator Amenable to Design Technology Co-Optimization in Advanced Process Nodes.",
+      "year": 2024,
+      "venue": "conf/date",
+      "venueName": "DATE",
+      "url": "https://doi.org/10.23919/date58400.2024.10546524",
+      "evidenceUrl": "https://dblp.org/rec/conf/date/ChoSCCK24",
+      "basis": "title",
+      "topics": [
+        "标准单元与逻辑实现"
+      ]
+    },
+    {
+      "key": "conf/iccad/QianC24",
+      "doi": "10.1145/3676536.3676647",
+      "title": "A Neural-Ordinary-Differential-Equations Based Generic Approach for Process Modeling in DTCO: A Case Study in Chemical-Mechanical Planarization and Copper Plating.",
+      "year": 2024,
+      "venue": "conf/iccad",
+      "venueName": "ICCAD",
+      "url": "https://doi.org/10.1145/3676536.3676647",
+      "evidenceUrl": "https://dblp.org/rec/conf/iccad/QianC24",
+      "basis": "title",
+      "topics": [
+        "设计自动化与建模"
+      ]
+    },
+    {
+      "key": "doi:10.1109/iedm50854.2024.10873311",
+      "doi": "10.1109/iedm50854.2024.10873311",
+      "title": "A 28nm 4Mb Embedded RRAM IP with Record-High Endurance of 10 7 Cycles and 10 Years@125°C Retention through Reliability-Enhanced Design-Technology Co-Optimization",
+      "year": 2024,
+      "venue": "special/iedm-dtco",
+      "venueName": "IEDM · DTCO",
+      "url": "https://doi.org/10.1109/iedm50854.2024.10873311",
+      "evidenceUrl": "https://ieee-iedm.org/wp-content/uploads/2026/05/IEDM2024Archive.pdf#page=46",
+      "basis": "title",
+      "topics": [
+        "存储单元与阵列",
+        "功耗、热与可靠性"
+      ]
+    },
+    {
+      "key": "doi:10.1109/iedm50854.2024.10873441",
+      "doi": "10.1109/iedm50854.2024.10873441",
+      "title": "Enhancement-Mode Multichannel MoS 2 Transistor with Spacer Engineering and Design-Technology Co-Optimization Based on the 8″ Platform",
+      "year": 2024,
+      "venue": "special/iedm-dtco",
+      "venueName": "IEDM · DTCO",
+      "url": "https://doi.org/10.1109/iedm50854.2024.10873441",
+      "evidenceUrl": "https://ieee-iedm.org/wp-content/uploads/2026/05/IEDM2024Archive.pdf#page=91",
+      "basis": "title",
+      "topics": [
+        "其他协同设计"
+      ]
+    },
+    {
+      "key": "doi:10.1109/iedm50854.2024.10873426",
+      "doi": "10.1109/iedm50854.2024.10873426",
+      "title": "Power and Thermal Integrity Analysis of High Performance and Low Power CPUs at Sub-2nm Node Designed with Various Advanced Backside PDNs",
+      "year": 2024,
+      "venue": "special/iedm-dtco",
+      "venueName": "IEDM · DTCO",
+      "url": "https://doi.org/10.1109/iedm50854.2024.10873426",
+      "evidenceUrl": "https://s-pack.org/wp-content/uploads/2025/01/31-1_Wed_Wang_0667.pdf#page=1",
+      "basis": "abstract",
+      "topics": [
+        "供电、布线与互连",
+        "功耗、热与可靠性"
+      ]
+    },
+    {
+      "key": "journals/tcad/KimK24",
+      "doi": "10.1109/tcad.2023.3338532",
+      "title": "Enhancing Design Qualities Utilizing Multibit Flip-Flops: A Design and Technology Co-Optimization Driven Approach.",
+      "year": 2024,
+      "venue": "journals/tcad",
+      "venueName": "TCAD",
+      "url": "https://doi.org/10.1109/tcad.2023.3338532",
+      "evidenceUrl": "https://dblp.org/rec/journals/tcad/KimK24",
+      "basis": "title",
+      "topics": [
+        "其他协同设计"
+      ]
+    },
+    {
+      "key": "journals/tcad/MishtyS24",
+      "doi": "10.1109/tcad.2023.3333754",
+      "title": "System and Design Technology Co-Optimization of SOT-MRAM for High-Performance AI Accelerator Memory System.",
+      "year": 2024,
+      "venue": "journals/tcad",
+      "venueName": "TCAD",
+      "url": "https://doi.org/10.1109/tcad.2023.3333754",
+      "evidenceUrl": "https://dblp.org/rec/journals/tcad/MishtyS24",
+      "basis": "title",
+      "topics": [
+        "存储单元与阵列"
+      ]
+    },
+    {
+      "key": "doi:10.1109/vlsitechnologyandcir46783.2024.10631456",
+      "doi": "10.1109/vlsitechnologyandcir46783.2024.10631456",
+      "title": "A New Industry Standard Compact Model Integrating TCAD Into SPICE",
+      "year": 2024,
+      "venue": "special/vlsi-dtco",
+      "venueName": "VLSI Symposium · DTCO",
+      "url": "https://doi.org/10.1109/vlsitechnologyandcir46783.2024.10631456",
+      "evidenceUrl": "https://archive.vlsisymposium.org/24web/wp-content/uploads/2022/05/AdvanceProgram-6-14-combined.pdf#page=47",
+      "basis": "abstract",
+      "topics": [
+        "设计自动化与建模"
+      ]
+    },
+    {
+      "key": "conf/date/MayahiniaLMTCT23",
+      "doi": "10.23919/date56975.2023.10137008",
+      "title": "Electromigration-aware design technology co-optimization for SRAM in advanced technology nodes.",
+      "year": 2023,
+      "venue": "conf/date",
+      "venueName": "DATE",
+      "url": "https://doi.org/10.23919/date56975.2023.10137008",
+      "evidenceUrl": "https://dblp.org/rec/conf/date/MayahiniaLMTCT23",
+      "basis": "title",
+      "topics": [
+        "存储单元与阵列",
+        "功耗、热与可靠性"
+      ]
+    },
+    {
+      "key": "conf/iccad/KimK23",
+      "doi": "10.1109/iccad57390.2023.10323866",
+      "title": "Design and Technology Co-Optimization for Useful Skew Scheduling on Multi-Bit Flip-Flops.",
+      "year": 2023,
+      "venue": "conf/iccad",
+      "venueName": "ICCAD",
+      "url": "https://doi.org/10.1109/iccad57390.2023.10323866",
+      "evidenceUrl": "https://dblp.org/rec/conf/iccad/KimK23",
+      "basis": "title",
+      "topics": [
+        "其他协同设计"
+      ]
+    },
+    {
+      "key": "doi:10.1109/iedm45741.2023.10413885",
+      "doi": "10.1109/iedm45741.2023.10413885",
+      "title": "A Logic-Process Compatible RRAM with 15.43 Mb/mm 2 Density and 10years@150°C retention using STI-less Dynamic-Gate and Self-Passivation Sidewall",
+      "year": 2023,
+      "venue": "special/iedm-dtco",
+      "venueName": "IEDM · DTCO",
+      "url": "https://doi.org/10.1109/iedm45741.2023.10413885",
+      "evidenceUrl": "https://ieee-iedm.org/wp-content/uploads/2026/05/2023-IEDM-Archive.pdf#page=48",
+      "basis": "abstract",
+      "topics": [
+        "存储单元与阵列",
+        "标准单元与逻辑实现"
+      ]
+    },
+    {
+      "key": "doi:10.1109/iedm45741.2023.10413727",
+      "doi": "10.1109/iedm45741.2023.10413727",
+      "title": "Barrier Booster for Remote Extension Doping and its DTCO for 1D & 2D FETs",
+      "year": 2023,
+      "venue": "special/iedm-dtco",
+      "venueName": "IEDM · DTCO",
+      "url": "https://doi.org/10.1109/iedm45741.2023.10413727",
+      "evidenceUrl": "https://ieee-iedm.org/wp-content/uploads/2026/05/2023-IEDM-Archive.pdf#page=17",
+      "basis": "title",
+      "topics": [
+        "其他协同设计"
+      ]
+    },
+    {
+      "key": "doi:10.1109/iedm45741.2023.10413887",
+      "doi": "10.1109/iedm45741.2023.10413887",
+      "title": "First Demonstration of Hafnia-based Selector-Free FeRAM with High Disturb Immunity through Design Technology Co-Optimization",
+      "year": 2023,
+      "venue": "special/iedm-dtco",
+      "venueName": "IEDM · DTCO",
+      "url": "https://doi.org/10.1109/iedm45741.2023.10413887",
+      "evidenceUrl": "https://ieee-iedm.org/wp-content/uploads/2026/05/2023-IEDM-Archive.pdf#page=31",
+      "basis": "title",
+      "topics": [
+        "存储单元与阵列"
+      ]
+    },
+    {
+      "key": "conf/iscas/0004PBCKFR23",
+      "doi": "10.1109/iscas46773.2023.10181335",
+      "title": "Design Technology co-optimization of 1D-1VCMA to improve read performance for SCM applications.",
+      "year": 2023,
+      "venue": "conf/iscas",
+      "venueName": "ISCAS",
+      "url": "https://doi.org/10.1109/iscas46773.2023.10181335",
+      "evidenceUrl": "https://dblp.org/rec/conf/iscas/0004PBCKFR23",
+      "basis": "title",
+      "topics": [
+        "其他协同设计"
+      ]
+    },
+    {
+      "key": "journals/chinaf/LiuGTWQ23",
+      "doi": "10.1007/s11432-023-3785-8",
+      "title": "Architecture-circuit-technology co-optimization for resistive random access memory-based computation-in-memory chips.",
+      "year": 2023,
+      "venue": "journals/chinaf",
+      "venueName": "SCIS",
+      "url": "https://doi.org/10.1007/s11432-023-3785-8",
+      "evidenceUrl": "https://dblp.org/rec/journals/chinaf/LiuGTWQ23",
+      "basis": "title",
+      "topics": [
+        "存储单元与阵列"
+      ]
+    },
+    {
+      "key": "doi:10.23919/vlsitechnologyandcir57934.2023.10185417",
+      "doi": "10.23919/vlsitechnologyandcir57934.2023.10185417",
+      "title": "Breakthrough Design Technology Co-optimization using BSPDN and Standard Cell Variants for Maximizing Block-level PPA",
+      "year": 2023,
+      "venue": "special/vlsi-dtco",
+      "venueName": "VLSI Symposium · DTCO",
+      "url": "https://doi.org/10.23919/vlsitechnologyandcir57934.2023.10185417",
+      "evidenceUrl": "https://archive.vlsisymposium.org/23web/files/program/VLSI2023_Advanceprogram0612.pdf#page=14",
+      "basis": "title",
+      "topics": [
+        "标准单元与逻辑实现",
+        "供电、布线与互连"
+      ]
+    },
+    {
+      "key": "doi:10.23919/vlsitechnologyandcir57934.2023.10185365",
+      "doi": "10.23919/vlsitechnologyandcir57934.2023.10185365",
+      "title": "Highly Reliable/Manufacturable 4nm FinFET Platform Technology (SF4X) for HPC Application with Dual-CPP/HP-HD Standard Cells",
+      "year": 2023,
+      "venue": "special/vlsi-dtco",
+      "venueName": "VLSI Symposium · DTCO",
+      "url": "https://doi.org/10.23919/vlsitechnologyandcir57934.2023.10185365",
+      "evidenceUrl": "https://archive.vlsisymposium.org/23web/files/program/VLSI2023_Advanceprogram0612.pdf#page=48",
+      "basis": "abstract",
+      "topics": [
+        "其他协同设计"
+      ]
+    },
+    {
+      "key": "doi:10.23919/vlsitechnologyandcir57934.2023.10185325",
+      "doi": "10.23919/vlsitechnologyandcir57934.2023.10185325",
+      "title": "How Fault-Tolerant Quantum Computing Benefits from Cryo-CMOS Technology",
+      "year": 2023,
+      "venue": "special/vlsi-dtco",
+      "venueName": "VLSI Symposium · DTCO",
+      "url": "https://doi.org/10.23919/vlsitechnologyandcir57934.2023.10185325",
+      "evidenceUrl": "https://archive.vlsisymposium.org/23web/files/program/VLSI2023_Advanceprogram0612.pdf#page=39",
+      "basis": "abstract",
+      "topics": [
+        "其他协同设计"
+      ]
+    },
+    {
+      "key": "doi:10.23919/vlsitechnologyandcir57934.2023.10185364",
+      "doi": "10.23919/vlsitechnologyandcir57934.2023.10185364",
+      "title": "Towards DTCO in High Temperature GaN-on-Si Technology: Arithmetic Logic Unit at 300 °C and CAD Framework up to 500 °C",
+      "year": 2023,
+      "venue": "special/vlsi-dtco",
+      "venueName": "VLSI Symposium · DTCO",
+      "url": "https://doi.org/10.23919/vlsitechnologyandcir57934.2023.10185364",
+      "evidenceUrl": "https://archive.vlsisymposium.org/23web/files/program/VLSI2023_Advanceprogram0612.pdf#page=15",
+      "basis": "title",
+      "topics": [
+        "标准单元与逻辑实现",
+        "设计自动化与建模",
+        "功耗、热与可靠性"
+      ]
+    },
+    {
+      "key": "doi:10.23919/vlsitechnologyandcir57934.2023.10185389",
+      "doi": "10.23919/vlsitechnologyandcir57934.2023.10185389",
+      "title": "Upcoming Challenges of ESD Reliability in DTCO with BS-PDN Routing via BPRs",
+      "year": 2023,
+      "venue": "special/vlsi-dtco",
+      "venueName": "VLSI Symposium · DTCO",
+      "url": "https://doi.org/10.23919/vlsitechnologyandcir57934.2023.10185389",
+      "evidenceUrl": "https://archive.vlsisymposium.org/23web/files/program/VLSI2023_Advanceprogram0612.pdf#page=14",
+      "basis": "title",
+      "topics": [
+        "供电、布线与互连",
+        "功耗、热与可靠性"
+      ]
+    },
+    {
+      "key": "conf/iccad/KimK22",
+      "doi": "10.1145/3508352.3549351",
+      "title": "Design and Technology Co-Optimization Utilizing Multi-Bit Flip-Flop Cells.",
+      "year": 2022,
+      "venue": "conf/iccad",
+      "venueName": "ICCAD",
+      "url": "https://doi.org/10.1145/3508352.3549351",
+      "evidenceUrl": "https://dblp.org/rec/conf/iccad/KimK22",
+      "basis": "title",
+      "topics": [
+        "其他协同设计"
+      ]
+    },
+    {
+      "key": "doi:10.1109/iedm45625.2022.10019545",
+      "doi": "10.1109/iedm45625.2022.10019545",
+      "title": "High Performance 5G mobile SoC Design-Technology Co-Optimization for PPA and Manufacturability with 5nm EUV FinFET technology",
+      "year": 2022,
+      "venue": "special/iedm-dtco",
+      "venueName": "IEDM · DTCO",
+      "url": "https://doi.org/10.1109/iedm45625.2022.10019545",
+      "evidenceUrl": "https://ieee-iedm.org/wp-content/uploads/2026/05/2022-IEDM-Archive.pdf#page=56",
+      "basis": "title",
+      "topics": [
+        "其他协同设计"
+      ]
+    },
+    {
+      "key": "journals/tecs/SongBDK22",
+      "doi": "10.1145/3524068",
+      "title": "Design-Technology Co-Optimization for NVM-Based Neuromorphic Processing Elements.",
+      "year": 2022,
+      "venue": "journals/tecs",
+      "venueName": "TECS",
+      "url": "https://doi.org/10.1145/3524068",
+      "evidenceUrl": "https://dblp.org/rec/journals/tecs/SongBDK22",
+      "basis": "title",
+      "topics": [
+        "其他协同设计"
+      ]
+    },
+    {
+      "key": "doi:10.1109/iedm19574.2021.9720625",
+      "doi": "10.1109/iedm19574.2021.9720625",
+      "title": "Design-Technology Co-Optimizations (DTCO) for General-Purpose Computing In-Memory Based on 55nm NOR Flash Technology",
+      "year": 2021,
+      "venue": "special/iedm-dtco",
+      "venueName": "IEDM · DTCO",
+      "url": "https://doi.org/10.1109/iedm19574.2021.9720625",
+      "evidenceUrl": "https://ieee-iedm.org/wp-content/uploads/2026/05/2021-IEDM-Archive.pdf#page=37",
+      "basis": "title",
+      "topics": [
+        "存储单元与阵列"
+      ]
+    },
+    {
+      "key": "doi:10.1109/iedm19574.2021.9720672",
+      "doi": "10.1109/iedm19574.2021.9720672",
+      "title": "Extended Scale Length Theory Targeting Low-Dimensional FETs for Carbon Nanotube FET Digital Logic Design-Technology Co-optimization",
+      "year": 2021,
+      "venue": "special/iedm-dtco",
+      "venueName": "IEDM · DTCO",
+      "url": "https://doi.org/10.1109/iedm19574.2021.9720672",
+      "evidenceUrl": "https://ieee-iedm.org/wp-content/uploads/2026/05/2021-IEDM-Archive.pdf#page=58",
+      "basis": "title",
+      "topics": [
+        "标准单元与逻辑实现"
+      ]
+    },
+    {
+      "key": "doi:10.1109/iedm19574.2021.9720656",
+      "doi": "10.1109/iedm19574.2021.9720656",
+      "title": "High Performance 4nm FinFET Platform (4LPE) with Novel Advanced Transistor Level DTCO for Dual-CPP/HP-HD Standard Cells",
+      "year": 2021,
+      "venue": "special/iedm-dtco",
+      "venueName": "IEDM · DTCO",
+      "url": "https://doi.org/10.1109/iedm19574.2021.9720656",
+      "evidenceUrl": "https://ieee-iedm.org/wp-content/uploads/2026/05/2021-IEDM-Archive.pdf#page=39",
+      "basis": "title",
+      "topics": [
+        "其他协同设计"
+      ]
+    },
+    {
+      "key": "conf/date/ThuriesBCLVBL20",
+      "doi": "10.23919/date48585.2020.9116293",
+      "title": "M3D-ADTCO: Monolithic 3D Architecture, Design and Technology Co-Optimization for High Energy Efficient 3D IC.",
+      "year": 2020,
+      "venue": "conf/date",
+      "venueName": "DATE",
+      "url": "https://doi.org/10.23919/date48585.2020.9116293",
+      "evidenceUrl": "https://dblp.org/rec/conf/date/ThuriesBCLVBL20",
+      "basis": "title",
+      "topics": [
+        "三维集成与封装"
+      ]
+    },
+    {
+      "key": "conf/iccad/KlemmeCHA20",
+      "doi": "10.1145/3400302.3415713",
+      "title": "Cell Library Characterization using Machine Learning for Design Technology Co-Optimization.",
+      "year": 2020,
+      "venue": "conf/iccad",
+      "venueName": "ICCAD",
+      "url": "https://doi.org/10.1145/3400302.3415713",
+      "evidenceUrl": "https://dblp.org/rec/conf/iccad/KlemmeCHA20",
+      "basis": "title",
+      "topics": [
+        "标准单元与逻辑实现"
+      ]
+    },
+    {
+      "key": "doi:10.1109/iedm13553.2020.9372042",
+      "doi": "10.1109/iedm13553.2020.9372042",
+      "title": "Buried Bitline for sub-5nm SRAM Design",
+      "year": 2020,
+      "venue": "special/iedm-dtco",
+      "venueName": "IEDM · DTCO",
+      "url": "https://doi.org/10.1109/iedm13553.2020.9372042",
+      "evidenceUrl": "https://ieee-iedm.org/wp-content/uploads/2026/05/2020-IEDM-Archive.pdf#page=61",
+      "basis": "abstract",
+      "topics": [
+        "存储单元与阵列"
+      ]
+    },
+    {
+      "key": "doi:10.1109/iedm13553.2020.9371935",
+      "doi": "10.1109/iedm13553.2020.9371935",
+      "title": "JEDEC-Qualified Highly Reliable 22nm FD-SOI Embedded MRAM For Low-Power Industrial-Grade, and Extended Performance Towards Automotive-Grade-1 Applications",
+      "year": 2020,
+      "venue": "special/iedm-dtco",
+      "venueName": "IEDM · DTCO",
+      "url": "https://doi.org/10.1109/iedm13553.2020.9371935",
+      "evidenceUrl": "https://ieee-iedm.org/wp-content/uploads/2026/05/2020-IEDM-Archive.pdf#page=49",
+      "basis": "abstract",
+      "topics": [
+        "存储单元与阵列"
+      ]
+    },
+    {
+      "key": "doi:10.1109/iedm13553.2020.9372105",
+      "doi": "10.1109/iedm13553.2020.9372105",
+      "title": "mmWave and sub-THz Technology Development in Intel 22nm FinFET (22FFL) Process",
+      "year": 2020,
+      "venue": "special/iedm-dtco",
+      "venueName": "IEDM · DTCO",
+      "url": "https://doi.org/10.1109/iedm13553.2020.9372105",
+      "evidenceUrl": "https://ieee-iedm.org/wp-content/uploads/2026/05/2020-IEDM-Archive.pdf#page=58",
+      "basis": "abstract",
+      "topics": [
+        "其他协同设计"
+      ]
+    },
+    {
+      "key": "doi:10.1109/iedm19573.2019.8993612",
+      "doi": "10.1109/iedm19573.2019.8993612",
+      "title": "Design-Technology Co-Optimization of Anti-Fuse Memory on Intel 22nm FinFET Technology",
+      "year": 2019,
+      "venue": "special/iedm-dtco",
+      "venueName": "IEDM · DTCO",
+      "url": "https://doi.org/10.1109/iedm19573.2019.8993612",
+      "evidenceUrl": "https://ieee-iedm.org/wp-content/uploads/2026/05/2019-IEDM-Archive.pdf#page=82",
+      "basis": "title",
+      "topics": [
+        "存储单元与阵列"
+      ]
+    },
+    {
+      "key": "journals/tvlsi/JoADSKC19",
+      "doi": "10.1109/tvlsi.2019.2910579",
+      "title": "Design Rule Evaluation Framework Using Automatic Cell Layout Generator for Design Technology Co-Optimization.",
+      "year": 2019,
+      "venue": "journals/tvlsi",
+      "venueName": "TVLSI",
+      "url": "https://doi.org/10.1109/tvlsi.2019.2910579",
+      "evidenceUrl": "https://dblp.org/rec/journals/tvlsi/JoADSKC19",
+      "basis": "title",
+      "topics": [
+        "设计自动化与建模"
+      ]
+    },
+    {
+      "key": "doi:10.1109/iedm.2018.8614662",
+      "doi": "10.1109/iedm.2018.8614662",
+      "title": "Design-Technology Co-Optimization of Standard Cell Libraries on Intel 10nm Process",
+      "year": 2018,
+      "venue": "special/iedm-dtco",
+      "venueName": "IEDM · DTCO",
+      "url": "https://doi.org/10.1109/iedm.2018.8614662",
+      "evidenceUrl": "https://ieee-iedm.org/wp-content/uploads/2026/05/2018-IEDM-Archive.pdf#page=69",
+      "basis": "title",
+      "topics": [
+        "标准单元与逻辑实现"
+      ]
+    },
+    {
+      "key": "doi:10.1109/iedm.2018.8614560",
+      "doi": "10.1109/iedm.2018.8614560",
+      "title": "STT-MRAM Design Technology Co-optimization for Hardware Neural Networks",
+      "year": 2018,
+      "venue": "special/iedm-dtco",
+      "venueName": "IEDM · DTCO",
+      "url": "https://doi.org/10.1109/iedm.2018.8614560",
+      "evidenceUrl": "https://ieee-iedm.org/wp-content/uploads/2026/05/2018-IEDM-Archive.pdf#page=47",
+      "basis": "title",
+      "topics": [
+        "存储单元与阵列"
+      ]
+    },
+    {
+      "key": "conf/iccad/MattiiMDSBR17",
+      "doi": "10.1109/iccad.2017.8203764",
+      "title": "IR-drop aware Design & technology co-optimization for N5 node with different device and cell height options.",
+      "year": 2017,
+      "venue": "conf/iccad",
+      "venueName": "ICCAD",
+      "url": "https://doi.org/10.1109/iccad.2017.8203764",
+      "evidenceUrl": "https://dblp.org/rec/conf/iccad/MattiiMDSBR17",
+      "basis": "title",
+      "topics": [
+        "其他协同设计"
+      ]
+    },
+    {
+      "key": "conf/iccd/OuXCYP17",
+      "doi": "10.1109/iccd.2017.70",
+      "title": "DTCO for DSA-MP Hybrid Lithography with Double-BCP Materials in Sub-7nm Node.",
+      "year": 2017,
+      "venue": "conf/iccd",
+      "venueName": "ICCD",
+      "url": "https://doi.org/10.1109/iccd.2017.70",
+      "evidenceUrl": "https://dblp.org/rec/conf/iccd/OuXCYP17",
+      "basis": "title",
+      "topics": [
+        "其他协同设计"
+      ]
+    },
+    {
+      "key": "doi:10.1109/iedm.2017.8268428",
+      "doi": "10.1109/iedm.2017.8268428",
+      "title": "Design technology co-optimization of 3D-monolithic standard cells and SRAM exploiting dynamic back-bias for ultra-low-voltage operation",
+      "year": 2017,
+      "venue": "special/iedm-dtco",
+      "venueName": "IEDM · DTCO",
+      "url": "https://doi.org/10.1109/iedm.2017.8268428",
+      "evidenceUrl": "https://ieee-iedm.org/wp-content/uploads/2026/05/2017-IEDM-Archive.pdf#page=54",
+      "basis": "title",
+      "topics": [
+        "存储单元与阵列",
+        "三维集成与封装"
+      ]
+    },
+    {
+      "key": "doi:10.23919/vlsit.2017.7998166",
+      "doi": "10.23919/vlsit.2017.7998166",
+      "title": "Design-technology co-optimization for OxRRAM-based synaptic processing unit",
+      "year": 2017,
+      "venue": "special/vlsi-dtco",
+      "venueName": "VLSI Symposium · DTCO",
+      "url": "https://doi.org/10.23919/vlsit.2017.7998166",
+      "evidenceUrl": "https://archive.vlsisymposium.org/17web/files/VLSI2017_Tech_program.pdf?170531#page=17",
+      "basis": "title",
+      "topics": [
+        "存储单元与阵列"
+      ]
+    }
+  ]
+}

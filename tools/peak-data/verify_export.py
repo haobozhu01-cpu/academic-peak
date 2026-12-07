@@ -51,6 +51,26 @@ def verify(data):
     check(len(counts) == manifest['venuesWithRecords'], 'Venue count mismatch')
     for venue in report['venues']:
         check(counts[venue['id']] == venue['count'], f"Venue coverage mismatch {venue['id']}")
+    groups = load(root/manifest['focusPath'])['fields']
+    check(set(groups) == {'analog','digital','eda','ai-codesign','robotics'}, 'Field set')
+    for tag, info in groups.items():
+        path = root/info['path']
+        check(hashlib.sha256(path.read_bytes()).hexdigest()==info['sha256'], path)
+        with gzip.open(path,'rt',encoding='utf8') as rows:
+            work_keys = [json.loads(line)['key'] for line in rows]
+        check(len(set(work_keys)) == len(work_keys) == info['count'] == manifest['fieldCounts'][tag] and set(work_keys) <= keys, path)
+    info=manifest['ratingInput']
+    source=root/info['path']
+    check(info['bytes']==source.stat().st_size and hashlib.sha256(source.read_bytes()).hexdigest()==info['sha256'], source)
+    with gzip.open(source,'rt') as stream:
+        rating_data=json.load(stream)
+    people={a['id'] for a in rating_data['people']}
+    works=rating_data['papers']
+    check(len(works)==len({p['key'] for p in works})==info['count'], 'Rating input count')
+    check(all(p['key'] in keys and p['tags'] and p['level'] in ('A','B','补充') and set(p['authorIds'])<=people for p in works), 'Rating input records')
+    dtco = load(root/manifest['dtcoPath'])
+    check(len(dtco['papers']) == dtco['total'] == manifest['dtcoCount'] == sum(dtco['byYear'].values()), 'DTCO counts')
+    check(all(r['key'] in keys and r['basis'] in ('title','abstract') and urlsplit(r['evidenceUrl']).scheme in ('http','https') for r in dtco['papers']), 'DTCO evidence')
     evidence = load(root/manifest['recognitionPath'])
     check(Counter(r['label'] for r in evidence) == manifest['recognitionCounts'], 'Recognition count mismatch')
     curated = load(root/manifest['curatedPath'])

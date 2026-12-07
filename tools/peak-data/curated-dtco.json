@@ -1,29 +1,55 @@
 [
   {
-    "title":"Towards DTCO in High Temperature GaN-on-Si Technology: Arithmetic Logic Unit at 300 °C and CAD Framework Up to 500 °C",
-    "year":2023,"venue":"VLSI Symposium","doi":"10.23919/vlsitechnologyandcir57934.2023.10185364",
-    "url":"https://doi.org/10.23919/VLSITechnologyandCir57934.2023.10185364",
-    "evidenceUrl":"https://ieeexplore.ieee.org/abstract/document/10185364",
-    "axes":["axis-1"],"topics":["DTCO"],
-    "why":"把高温 GaN 器件特性引入数字设计流程。研究分别给出了 300 °C 下算术逻辑单元的结果和覆盖至 500 °C 的 CAD 框架。",
-    "evidenceType":"高温电路与设计工具验证"
+    "title": "Towards DTCO in High Temperature GaN-on-Si Technology: Arithmetic Logic Unit at 300 °C and CAD Framework Up to 500 °C",
+    "year": 2023,
+    "venue": "VLSI Symposium",
+    "doi": "10.23919/vlsitechnologyandcir57934.2023.10185364",
+    "url": "https://doi.org/10.23919/VLSITechnologyandCir57934.2023.10185364",
+    "evidenceUrl": "https://ieeexplore.ieee.org/abstract/document/10185364",
+    "axes": [
+      "digital",
+      "eda"
+    ],
+    "topics": [
+      "DTCO"
+    ],
+    "why": "把高温 GaN 器件特性引入数字设计流程。研究分别给出了 300 °C 下算术逻辑单元的结果和覆盖至 500 °C 的 CAD 框架。",
+    "evidenceType": "高温电路与设计工具验证"
   },
   {
-    "title":"SRAM Scaling Opportunities Below 0.01 μm² Using Double-Row CFET Architecture with Wordline-Folded Bitcell Design for Performance Optimization",
-    "year":2025,"venue":"VLSI Symposium","doi":"10.23919/vlsitechnologyandcir65189.2025.11075033",
-    "url":"https://doi.org/10.23919/VLSITechnologyandCir65189.2025.11075033",
-    "evidenceUrl":"https://archive.vlsisymposium.org/25web/wp-content/uploads/VLSI2025_Advanceprogram0611.pdf#page=63",
-    "axes":["axis-1","axis-2"],"topics":["DTCO","SRAM"],
-    "why":"在双排 CFET SRAM 中联合设计相邻位单元与字线。会议摘要给出了折叠与未折叠字线方案的对照，前者的写裕量提高了 162 mV。",
-    "evidenceType":"会议正式技术日程与设计对照"
+    "title": "SRAM Scaling Opportunities Below 0.01 μm² Using Double-Row CFET Architecture with Wordline-Folded Bitcell Design for Performance Optimization",
+    "year": 2025,
+    "venue": "VLSI Symposium",
+    "doi": "10.23919/vlsitechnologyandcir65189.2025.11075033",
+    "url": "https://doi.org/10.23919/VLSITechnologyandCir65189.2025.11075033",
+    "evidenceUrl": "https://archive.vlsisymposium.org/25web/wp-content/uploads/VLSI2025_Advanceprogram0611.pdf#page=63",
+    "axes": [
+      "digital",
+      "eda"
+    ],
+    "topics": [
+      "DTCO",
+      "SRAM"
+    ],
+    "why": "在双排 CFET SRAM 中联合设计相邻位单元与字线。会议摘要给出了折叠与未折叠字线方案的对照，前者的写裕量提高了 162 mV。",
+    "evidenceType": "会议正式技术日程与设计对照"
   },
   {
-    "title":"Power and Thermal Integrity Analysis of High Performance and Low Power CPUs at Sub-2nm Node Designed with Various Advanced Backside PDNs",
-    "year":2024,"venue":"IEDM","doi":"10.1109/iedm50854.2024.10873426",
-    "url":"https://doi.org/10.1109/IEDM50854.2024.10873426",
-    "evidenceUrl":"https://s-pack.org/wp-content/uploads/2025/01/31-1_Wed_Wang_0667.pdf",
-    "axes":["axis-1","axis-2"],"topics":["DTCO","供电网络"],
-    "why":"在高性能与低功耗 CPU 设计上比较多种供电网络，同时分析电压降和热点温度，展示背面供电选择如何影响芯片级指标。",
-    "evidenceType":"作者版原文与电热联合评估"
+    "title": "Power and Thermal Integrity Analysis of High Performance and Low Power CPUs at Sub-2nm Node Designed with Various Advanced Backside PDNs",
+    "year": 2024,
+    "venue": "IEDM",
+    "doi": "10.1109/iedm50854.2024.10873426",
+    "url": "https://doi.org/10.1109/IEDM50854.2024.10873426",
+    "evidenceUrl": "https://s-pack.org/wp-content/uploads/2025/01/31-1_Wed_Wang_0667.pdf",
+    "axes": [
+      "digital",
+      "eda"
+    ],
+    "topics": [
+      "DTCO",
+      "供电网络"
+    ],
+    "why": "在高性能与低功耗 CPU 设计上比较多种供电网络，同时分析电压降和热点温度，展示背面供电选择如何影响芯片级指标。",
+    "evidenceType": "作者版原文与电热联合评估"
   }
 ]

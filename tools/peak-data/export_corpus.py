@@ -1,6 +1,6 @@
 """Export verified bibliography and evidence as a static, machine-readable data release."""
 import argparse
-from collections import Counter
+from collections import Counter, defaultdict
 import contextlib
 import gzip
 import hashlib
@@ -9,16 +9,17 @@ from pathlib import Path
 import sqlite3
 import tempfile
 
+from focus import classify, subtopics
 from paths import ROOT
+from dtco_analysis import append_if_eligible, report as dtco_report
 
 HERE = Path(__file__).resolve().parent
 FIELDS = ('key', 'doi', 'year', 'title', 'venue', 'authors', 'type', 'url',
           'listedVenues', 'section', 'sectionUrl', 'publishedDate', 'evidence',
           'researchSource', 'abstractSource', 'abstractDoi', 'identitySource', 'originalResearch')
 AUTHOR_FIELDS = ('name', 'id', 'orcid')
-AXES = {'axis-1': '数字 RTL 与实现', 'axis-2': '计算机体系结构', 'axis-4': '模拟与高速互连',
-        'axis-5': 'AI 算法与系统', 'axis-6': '线性代数与矩阵',
-        'axis-7': '概率统计与优化', 'axis-8': '分析与信号'}
+AXES = {'analog':'模拟电路设计', 'digital':'数字集成电路设计', 'eda':'EDA',
+        'ai-codesign':'AI 算法与体系结构与芯片的协同优化设计', 'robotics':'芯片与机器人'}
 
 
 def read(path):
@@ -44,7 +45,9 @@ def build(source, stage, previous):
     coverage = read(source/'coverage.json')
     sources = read(source/'catalog.json')
     first, last = coverage['years']
-    venues = {r['id'] for r in sources['venues']}
+    venues = {r['id']:r for r in sources['venues']}
+    dtco_rows = []
+    focused = {axis:[] for axis in AXES}
     affiliations = read(source/'affiliations.json')
     used_affiliations = set()
     total, author_counts = 0, Counter()
@@ -57,6 +60,7 @@ def build(source, stage, previous):
     with gzip.open(source/'works.jsonl.gz', 'rt', encoding='utf8') as raw:
         for line in raw:
             record = json.loads(line)
+            append_if_eligible(dtco_rows, record, venues)
             row = {k:record[k] for k in FIELDS if k in record}
             if (not first <= row['year'] <= last or row['venue'] not in venues
                     or not row['key'] or not row['title'] or not row['url']):
@@ -96,12 +100,73 @@ def build(source, stage, previous):
         return {**item, **({'corpusKey':found[0][0]} if found else {}), 'inCorpus':bool(found)}
 
     curated = [matched(r) for f in sorted(HERE.glob('curated-*.json')) for r in read(f)]
-    if len({r.get('corpusKey') or r.get('doi') or r.get('key') for r in curated}) != len(curated):
-        raise ValueError('Duplicate curated entry')
+    verified = {}
+    for work in curated:
+        if work['inCorpus']:
+            verified[work['corpusKey']] = {axis:'逐篇核查：'+work['evidenceUrl'] for axis in work['axes']}
+    focus_dir = stage/'fields'
+    focus_dir.mkdir()
+    field_stats = {}
+    people, input_papers = {}, []
+    ratings_file = stage/'rating-input.json.gz'
     recognition = read(source/'recognition.json')
     evidence = [matched(r) for r in recognition['records']]
+    honors = defaultdict(list)
+    for event in evidence:
+        if event['inCorpus']:
+            honors[event['corpusKey']].append(event['label'])
+    dtco_keys = {r['key'] for r in dtco_rows}
+    for (line,) in db.execute('SELECT row FROM works ORDER BY k'):
+        work = json.loads(line)
+        tags = {**classify(work), **verified.get(work['key'], {})}
+        is_dtco = work['key'] in dtco_keys
+        if tags or is_dtco:
+            board_tags = sorted(set(tags) | set(subtopics(work, tags)) | ({'dtco'} if is_dtco else set()))
+            ids = []
+            for author in work['authors']:
+                uid = author.get('id')
+                if not uid or uid in ids:
+                    continue
+                ids.append(uid)
+                if uid not in people:
+                    prefix, _, ident = uid.partition(':')
+                    base_url = {'dblp':'https://dblp.org/pid/','orcid':'https://orcid.org/',
+                                'openalex':'https://openalex.org/'}.get(prefix, '')
+                    aff = affiliations.get(uid, {})
+                    people[uid] = {'id':uid,'name':author['name'],'url':base_url+ident,
+                                   'country':aff.get('country',''),'affiliation':aff.get('aff',''),
+                                   'affiliationUrl':aff.get('url','')}
+            input_papers.append({**{k:work[k] for k in ('key','year','title','url','venue')},
+                                 'level':venues[work['venue']]['level'],'tags':board_tags,
+                                 'authorIds':ids,'authorCount':len(work['authors']),
+                                 'labels':sorted(set(honors[work['key']]))})
+        for axis, reason in tags.items():
+            focused[axis].append({'key':work['key'],'year':work['year'],'title':work['title'],
+                                  'venue':work['venue'],'url':work['url'],'reason':reason})
+    with packed(ratings_file) as out:
+        ranking_input = {'schemaVersion':1,'asOf':coverage['through'],'people':list(people.values()),'papers':input_papers}
+        out.write(compact(ranking_input).encode('utf8'))
+    input_info = {'schemaVersion':1, 'path':'data/'+ratings_file.name, 'count':len(input_papers),
+                  'people':len(people), 'bytes':ratings_file.stat().st_size,
+                  'sha256':hashlib.sha256(ratings_file.read_bytes()).hexdigest()}
+    for axis, items in focused.items():
+        path = focus_dir/f'{axis}.jsonl.gz'
+        with packed(path) as out:
+            for item in items:
+                out.write((compact(item)+'\n').encode('utf8'))
+        field_stats[axis] = {'name':AXES[axis],'count':len(items),
+                             'byYear':dict(sorted(Counter(w['year'] for w in items).items())),
+                             'path':'data/fields/'+path.name,'sha256':hashlib.sha256(path.read_bytes()).hexdigest()}
+    write(stage/'focus.json', {'asOf':coverage['through'],'fields':field_stats,
+        'distinctCount':len({r['key'] for group in focused.values() for r in group}),
+        'scope':'候选书目按题名、专门刊会及逐篇核查入选，每条附判据。允许一篇跨赛道；题名缺少关键信息时可能漏收。'})
+    if len({r.get('corpusKey') or r.get('doi') or r.get('key') for r in curated}) != len(curated):
+        raise ValueError('Duplicate curated entry')
     db.close()
     (stage/'sort.sqlite').unlink()
+    if any(axis not in AXES for row in curated for axis in row['axes']):
+        raise ValueError('Unknown curated research field')
+    write(stage/'dtco.json', dtco_report(dtco_rows, coverage['through']))
     write(stage/'curated.json', curated)
     write(stage/'recognition.json', evidence)
     write(stage/'recognition-coverage.json', {k:v for k,v in recognition.items() if k!='records'})
@@ -113,6 +178,8 @@ def build(source, stage, previous):
     manifest = {'schemaVersion':1,'asOf':coverage['through'],'total':total,
                 'firstYear':first,'lastYear':last,'files':files,
                 'sourcesPath':'data/sources.json','coveragePath':'data/coverage.json',
+                'ratingInput':input_info,'focusPath':'data/focus.json','fieldCounts':{k:v['count'] for k,v in field_stats.items()},
+                'dtcoPath':'data/dtco.json','dtcoCount':len(dtco_rows),
                 'curatedPath':'data/curated.json','curatedCount':len(curated),'curatedAxes':AXES,
                 'recognitionPath':'data/recognition.json','recognitionCoveragePath':'data/recognition-coverage.json',
                 'recognitionCounts':dict(sorted(Counter(r['label'] for r in evidence).items())),
@@ -133,6 +200,7 @@ def export(source, target):
         # CI publishes only after this command and all integrity checks succeed.
         target.mkdir(exist_ok=True)
         (target/'papers').mkdir(exist_ok=True)
+        (target/'fields').mkdir(exist_ok=True)
         for f in sorted(stage.rglob('*')):
             if f.is_file() and f.name != 'manifest.json':
                 f.replace(target/f.relative_to(stage))

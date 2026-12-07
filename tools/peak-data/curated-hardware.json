@@ -8,8 +8,7 @@
     "url": "https://doi.org/10.1145/3316781.3317803",
     "evidenceUrl": "https://dac.com/56th-dac-2019-best-paper-presentation-recipients",
     "axes": [
-      "axis-1",
-      "axis-7"
+      "eda"
     ],
     "why": "把芯片全局布局写成可在 GPU 上求解的优化问题。可结合线长与单元密度两项目标，观察数值优化怎样影响布局质量和运行时间。",
     "evidenceType": "DAC 2019 最佳论文"
@@ -23,8 +22,7 @@
     "url": "https://doi.org/10.1109/ISSCC42613.2021.9365929",
     "evidenceUrl": "https://ieeexplore.ieee.org/abstract/document/9365929",
     "axes": [
-      "axis-4",
-      "axis-8"
+      "analog"
     ],
     "why": "在单通道 112 Gb/s 的 PAM-4 链路上，把超过 40 dB 的信道损耗与 ADC 采样、数字均衡联系起来，适合对照收发器实测结果学习高速链路预算。",
     "evidenceType": "IEEE 正式会议论文与实测指标"
@@ -38,8 +36,8 @@
     "url": "https://doi.org/10.1145/3079856.3080246",
     "evidenceUrl": "https://research.google/pubs/in-datacenter-performance-analysis-of-a-tensor-processing-unit/",
     "axes": [
-      "axis-2",
-      "axis-5"
+      "ai-codesign",
+      "digital"
     ],
     "why": "用真实数据中心的推理负载评估第一代 TPU。论文把矩阵乘法阵列、片上存储和第 99 百分位响应时间放在同一次系统比较中。",
     "evidenceType": "Google 研究团队原文与系统测量"
@@ -53,8 +51,7 @@
     "url": "https://doi.org/10.1109/ISCA.2018.00014",
     "evidenceUrl": "https://slice.eecs.berkeley.edu/projects/firesim/",
     "axes": [
-      "axis-1",
-      "axis-2"
+      "digital"
     ],
     "why": "把处理器 RTL 放上云端 FPGA，并与网络仿真联接，展示怎样在同一个实验里保留周期级行为并比较上千节点的系统设计。",
     "evidenceType": "伯克利项目记录与 IEEE Micro Top Picks"
@@ -67,10 +64,23 @@
     "url": "https://www.usenix.org/system/files/osdi18-chen.pdf",
     "evidenceUrl": "https://www.usenix.org/conference/osdi18/presentation/chen",
     "axes": [
-      "axis-2",
-      "axis-5"
+      "ai-codesign"
     ],
     "why": "将图级算子融合与底层运算调度放到同一条编译流程里。可顺着文中的示例，比较同一神经网络如何映射到不同硬件，并考察内存访问与延迟隐藏。",
     "evidenceType": "USENIX OSDI 正式论文与报告"
+  },
+  {
+    "title": "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness",
+    "year": 2022,
+    "venue": "NeurIPS",
+    "key": "conf/nips/DaoFERR22",
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2022/hash/67d57c32e20fd0a7a302cb81d36e40d5-Abstract.html",
+    "evidenceUrl": "https://proceedings.neurips.cc/paper_files/paper/2022/file/67d57c32e20fd0a7a302cb81d36e40d5-Paper-Conference.pdf",
+    "axes": [
+      "ai-codesign"
+    ],
+    "why": "把注意力矩阵乘法分块，在 GPU 片上 SRAM 内完成归一化，减少与高带宽显存之间的数据搬运。论文分析了访存复杂度，并在序列长度 1024 的 GPT-2 训练设置中报告约 3 倍加速。",
+    "evidenceType": "复杂度分析与训练实测",
+    "doi": "10.52202/068431-1189"
   }
 ]

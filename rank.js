@@ -1,6 +1,6 @@
 (() => {
   'use strict';
-  const oldBookSections = new Set(['#files','#reading','#papers','#recognition','#year-reader']);
+  const oldBookSections = new Set(['#files','#directions','#reading','#papers','#recognition','#year-reader']);
   function openOldBookSection() {
     if (!oldBookSections.has(location.hash)) return false;
     const destination = new URL('./bibliography.html',location.href);
@@ -12,91 +12,28 @@
   if (openOldBookSection()) return;
   window.addEventListener('hashchange',openOldBookSection);
   const $ = id => document.getElementById(id);
-  function drawSummit() {
-    const canvas = $('summit');
-    if (!canvas) return;
-    const context = canvas.getContext('2d');
-    if (!context) return;
-    const width = canvas.clientWidth, height = canvas.clientHeight;
-    if (!width || !height) return;
-    const scale = Math.min(window.devicePixelRatio || 1, 2);
-    canvas.width = Math.round(width * scale);
-    canvas.height = Math.round(height * scale);
-    context.scale(scale, scale);
-    context.lineCap = 'round';
-    context.lineJoin = 'round';
-    const surface = (u, v) => {
-      const slope = (x, y, a, b, h) => {
-        const dx = u - x, dy = v - y;
-        const angle = Math.atan2(dy, dx);
-        const ridges = 1 + .14 * Math.sin(3 * angle - .5) + .11 * Math.sin(5 * angle + .6);
-        const radius = Math.sqrt((dx / a) ** 2 + (dy / b) ** 2) * ridges;
-        return h * Math.max(1 - radius, 0) ** 1.22;
-      };
-      const mountain = Math.max(slope(.17, -.10, .69, 1.06, 1.03), slope(-.33, .06, .40, .74, .56), slope(.57, -.28, .39, .67, .57));
-      const texture = .025 * mountain * (Math.sin(28 * u + 6 * v) + Math.sin(26 * v - 7 * u));
-      return mountain + texture;
-    };
-    const project = (u, v, z) => [width * (.49 + .48 * u + .16 * v), height * (.73 + .29 * v - .57 * z)];
-    const path = points => {
-      context.beginPath();
-      points.forEach(([x, y], index) => index ? context.lineTo(x, y) : context.moveTo(x, y));
-    };
-    for (let i = -10; i <= 10; i++) {
-      const p = i / 10;
-      context.strokeStyle = 'rgba(157,173,145,.13)';
-      context.lineWidth = .65;
-      path([project(p,-1,0),project(p,1,0)]); context.stroke();
-      path([project(-1,p,0),project(1,p,0)]); context.stroke();
-    }
-    const cols = 60, slices = 49;
-    for (let j = 0; j < slices; j++) {
-      const v = -1 + 2 * j / slices, nextV = -1 + 2 * (j + 1) / slices;
-      for (let i = 0; i < cols; i++) {
-        const u = -1 + 2 * i / cols, nextU = -1 + 2 * (i + 1) / cols;
-        const a = surface(u,v), b = surface(nextU,v), c = surface(nextU,nextV), d = surface(u,nextV);
-        const h = (a + b + c + d) / 4;
-        if (h < .003) continue;
-        const verts = [project(u,v,a),project(nextU,v,b),project(nextU,nextV,c),project(u,nextV,d)];
-        const light = Math.max(0, Math.min(1, .50 + (b - a) * 6 - (d - a) * 4));
-        const tint = light * Math.sqrt(h);
-        const base = [30 + 74*tint, 42 + 43*tint, 34 + 23*tint].map(Math.round);
-        context.fillStyle = 'rgb(' + base.join(',') + ')';
-        path(verts); context.closePath(); context.fill();
-        const alpha = Math.min(.92, .08 + Math.sqrt(h) * (.35 + .50 * light));
-        context.strokeStyle = 'rgba(226,174,110,' + alpha + ')';
-        context.lineWidth = h > .85 ? 1.05 : .75;
-        path([verts[3],verts[2]]); context.stroke();
-        if (i % 3 === 0) {
-          context.strokeStyle = 'rgba(203,157,100,' + alpha * .43 + ')';
-          path([verts[0],verts[3]]); context.stroke();
-        }
-      }
-    }
-    const [peakX,peakY] = project(.17, -.10, surface(.17, -.10));
-    context.setLineDash([2,4]); context.strokeStyle = 'rgba(226,189,144,.48)'; context.lineWidth = .9;
-    path([[peakX,peakY-4],[peakX,peakY-14],[peakX+width*.13,peakY-14]]); context.stroke(); context.setLineDash([]);
-    context.fillStyle = '#e6bc8c'; context.beginPath(); context.arc(peakX,peakY,2.4,0,Math.PI*2); context.fill();
-    const fade = context.createLinearGradient(0,0,width,0);
-    fade.addColorStop(0,'rgba(24,35,29,1)'); fade.addColorStop(.16,'rgba(24,35,29,0)');
-    context.globalCompositeOperation = 'destination-out';
-    context.fillStyle = fade; context.fillRect(0,0,width,height);
-    context.globalCompositeOperation = 'source-over';
-  }
-
   const regions = {world:'全球',cn:'国内'};
-  const special = [{id:'overall',name:'综合榜'},{id:'dtco',name:'DTCO 交叉赛道'},{id:'pair',name:'自选交叉赛道'}];
+  const boardTypes = [{id:'overall',name:'综合榜'}];
+  const crossTypes = [{id:'dtco',name:'DTCO 交叉分析'},{id:'pair',name:'自选交叉榜'}];
+  let dtcoCoverage, dtcoReport, dtcoLoading=false, dtcoExpanded=false;
+  let rankWorker=null, rankTimer, rankBusy=false, runId=0, lastScope='', rankRows=[], rankPage=0;
+  const rankPageSize=20;
   let axes = [], active = 'overall', region = 'world';
   const param = new URLSearchParams(location.search);
   const option = (name,value) => new Option(name,value);
   const format = n => Number.isSafeInteger(n) ? new Intl.NumberFormat('zh-CN').format(n) : '—';
-  function fieldItems() { return [special[0],...axes,...special.slice(1)]; }
-  function configureFields() {
-    $('mobile-field').replaceChildren(...fieldItems().map(item=>option(item.name,item.id)));
-    $('field-buttons').replaceChildren(...fieldItems().map(item=>{
-      const button=document.createElement('button');button.type='button';button.dataset.field=item.id;button.textContent=item.name;
+  function fieldItems() { return [...boardTypes,...axes,...crossTypes]; }
+  function setButtons(container,items) {
+    $(container).replaceChildren(...items.map(item=>{
+      const button=document.createElement('button');
+      button.type='button';button.dataset.field=item.id;button.textContent=item.name;
       return button;
     }));
+  }
+  function configureFields() {
+    for (const id of ['field-buttons','mobile-field-buttons']) setButtons(id,axes);
+    for (const id of ['board-types','mobile-board-types']) setButtons(id,boardTypes);
+    for (const id of ['cross-buttons','mobile-cross-buttons']) setButtons(id,crossTypes);
     for (const select of [$('first'),$('second')]) {
       select.replaceChildren(option('选择细分方向',''));
       for (const axis of axes) {
@@ -108,8 +45,7 @@
   function selectField(id,initialTopic='') {
     active=fieldItems().some(item=>item.id===id) ? id : 'overall';
     const axis=axes.find(item=>item.id===active);
-    $('mobile-field').value=active;
-    for (const button of $('field-buttons').children) button.setAttribute('aria-pressed',String(button.dataset.field===active));
+    for (const button of document.querySelectorAll('button[data-field]')) button.setAttribute('aria-pressed',String(button.dataset.field===active));
     $('topic-label').hidden=!axis;
     if (axis) {
       $('topic').replaceChildren(option('本方向综合榜',''),...axis.topics.map(t=>option(t.name,t.id)));
@@ -124,15 +60,23 @@
     for (const item of second.options) item.disabled=Boolean(first.value && item.value===first.value);
     if (first.value && second.value===first.value) second.value='';
     let name='综合榜', note='';
-    if (axis) name=(fine?.name||axis.name)+'榜';
-    if (active==='dtco') {name='DTCO 交叉榜'; note='研究赛道 · 设计与工艺协同优化（DTCO）';}
+    if (axis) { const title = fine?.name || axis.name; name = title + (/^[A-Za-z]+$/.test(title) ? ' 榜' : '榜'); }
+    const isDtco=active==='dtco';
+    $('dtco-data').hidden=!isDtco; $('dtco-analysis').hidden=!isDtco;
+
+    if (active==='dtco') {
+      name='DTCO 交叉分析';note='设计与工艺协同优化';
+      if (!dtcoCoverage) dtcoCoverage=loadDtcoCoverage();
+      if (!dtcoReport && !dtcoLoading) loadDtcoReport();
+    }
     if (active==='pair') {
       name='交叉榜';
-      note=first.value && second.value ? first.selectedOptions[0].text+' × '+second.selectedOptions[0].text : '选择两个不同的细分方向查看交叉榜单状态。';
+      note=first.value && second.value ? first.selectedOptions[0].text+' × '+second.selectedOptions[0].text : '选择两个不同的细分方向试算交叉榜。';
     }
-    $('board-name').textContent=regions[region]+(/^[A-Z]/.test(name)?' ':'')+name;
+    $('board-name').textContent=isDtco ? name : regions[region]+(/^[A-Z]/.test(name)?' ':'')+name;
     $('track-note').hidden=!note; $('track-note').textContent=note;
     for (const item of document.querySelectorAll('[data-region]')) item.setAttribute('aria-pressed',String(item.dataset.region===region));
+    updateRankScope();
   }
   async function fetchJSON(path) {
     const response=await fetch(path,{cache:'no-cache'});
@@ -142,10 +86,184 @@
     try {
       axes=await fetchJSON('./tracks.json'); configureFields();
       region=Object.hasOwn(regions,param.get('region'))?param.get('region'):'world';
-      selectField(param.get('field')||'overall',param.get('topic')||'');
+      if (param.get('field')==='pair') {
+        for (const name of ['first','second']) {
+          if (Array.from($(name).options).some(item=>item.value===param.get(name))) $(name).value=param.get(name);
+        }
+      }
+      selectField(param.get('field') || 'overall',param.get('topic') || '');
     } catch {
       axes=[];configureFields();selectField('overall');$('notice').textContent='细分赛道目录暂时无法读取。';
     }
+  }
+  const escaped = value => String(value ?? '').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+  function sourceLink(url,text) {
+    try {
+      const target=new URL(url);
+      if (['https:','http:'].includes(target.protocol)) return '<a target="_blank" rel="noopener noreferrer" href="'+escaped(target.href)+'">'+escaped(text)+'</a>';
+    } catch {}
+    return escaped(text);
+  }
+  function selectedScope() {
+    return {region,field:active,topic:axes.some(axis=>axis.id===active)?$('topic').value:'',
+      first:active==='pair'?$('first').value:'',second:active==='pair'?$('second').value:''};
+  }
+  function stopCalculation(terminate=rankBusy) {
+    clearTimeout(rankTimer);
+    if (terminate) {rankWorker?.terminate();rankWorker=null;}
+    rankBusy=false;
+    $('cancel-rank').hidden=true;$('compute-rank').disabled=false;
+    $('rank-calculator').removeAttribute('aria-busy');
+  }
+  function updateRankScope() {
+    const scope=selectedScope(),key=JSON.stringify(scope);
+    if (key===lastScope) return;
+    lastScope=key;stopCalculation();rankRows=[];$('rank-rows').replaceChildren();$('rank-output').hidden=true;
+    const incomplete=active==='pair'&&(!scope.first||!scope.second||scope.first===scope.second);
+    $('compute-rank').disabled=Boolean(incomplete);$('compute-rank').textContent='计算排名';
+    const url=new URL(location.href);
+    for (const [key,value] of Object.entries(scope)) {
+      if (!value || (key==='region' && value==='world') || (key==='field' && value==='overall')) url.searchParams.delete(key);
+      else url.searchParams.set(key,value);
+    }
+    history.replaceState(null,'',url);
+    $('calc-status').textContent=incomplete?'请先选择两个不同的细分方向。':'正在准备'+regions[region]+'赛区试算…';
+    if (!incomplete) rankTimer=setTimeout(startCalculation,220);
+  }
+  function showModel(model) {
+    if (!model || !model.title) return;
+    const version=String(model.version || '');
+    let label=model.title;
+    if (version && !label.includes(version)) label+=' '+(/^\d/.test(version)?'v':'')+version;
+    $('calc-title').textContent='试算榜 · '+label;
+    $('calc-description').textContent=model.description || '';
+    const notes=Array.isArray(model.notes)?model.notes:[];
+    $('calc-parameters').replaceChildren(...notes.map(text=>{
+      const item=document.createElement('li');item.textContent=text;return item;
+    }));
+  }
+  function showRanks(result) {
+    showModel(result.model);
+    rankRows=Array.isArray(result.rows)?result.rows.slice(0,100):[];
+    const stats=['符合条件 '+format(result.eligible)+' 位学者','赛道文献 '+format(result.totalWorks)+' 篇'];
+    if (result.asOf) stats.unshift('数据截至 '+result.asOf);
+    if (rankRows.length) stats.push('显示前 '+format(rankRows.length)+' 位');
+    $('calc-status').textContent=stats.join(' · ')+(rankRows.length?'。':'。当前没有可列入的学者。');
+    $('rank-output').hidden=!rankRows.length;
+    $('rank-search').value='';rankPage=0;renderRankPage();
+  }
+  function renderRankPage() {
+    const start=rankPage*rankPageSize;
+    const query=$('rank-search').value.trim().normalize('NFKC').toLowerCase();
+    const matches=rankRows.map((author,index)=>({author,index})).filter(({author})=>
+      !query || [author.name,author.affiliation,author.authorId].some(value=>String(value || '').normalize('NFKC').toLowerCase().includes(query)));
+    const shown=matches.slice(start,start+rankPageSize);
+    $('rank-search-status').textContent=query?'匹配 '+format(matches.length)+' 位':'';
+    $('rank-pages').hidden=matches.length<=rankPageSize;
+    $('rank-prev').disabled=rankPage===0;
+    $('rank-next').disabled=start+shown.length>=matches.length;
+    $('rank-page-status').textContent='第 '+(rankPage+1)+' / '+Math.ceil(matches.length/rankPageSize)+' 页';
+    const ratingFmt=new Intl.NumberFormat('zh-CN',{maximumFractionDigits:2});
+    $('rank-rows').innerHTML=shown.map(({author,index:i})=>{
+      const count=Number.isSafeInteger(author.works)?format(author.works):'—';
+      return '<tr><td>'+escaped(author.rank)+'</td><td><button class="author-btn" type="button" data-person="'+i+
+        '" aria-expanded="false" aria-controls="person-'+i+'">'+escaped(author.name)+' <span aria-hidden="true">⌄</span></button>'+
+        '<small>'+escaped(author.affiliation||'机构未记录')+'</small></td><td>'+escaped(Number.isFinite(author.rating)?ratingFmt.format(author.rating):'—')+
+        '</td><td>'+count+'</td></tr><tr id="person-'+i+'" class="person-detail" hidden><td colspan="4"></td></tr>';
+    }).join('');
+  }
+  function startCalculation() {
+    const scope=selectedScope();
+    if (rankBusy || (scope.field==='pair' && (!scope.first||!scope.second||scope.first===scope.second))) return;
+    clearTimeout(rankTimer);const id=++runId;rankBusy=true;
+    rankRows=[];$('rank-rows').replaceChildren();$('rank-output').hidden=true;
+    $('compute-rank').disabled=true;$('cancel-rank').hidden=false;
+    $('rank-calculator').setAttribute('aria-busy','true');$('calc-status').textContent='正在读取计算数据…';
+    function failed(message) {stopCalculation();$('calc-status').textContent=message;$('compute-rank').textContent='重新计算';}
+    try {
+      const worker=rankWorker || new Worker('./rank-worker.js');rankWorker=worker;
+      worker.onerror=()=>{if(rankWorker===worker)failed('计算工具暂时不可用，请稍后重试。');};
+      worker.onmessage=event=>{
+        const result=event.data;
+        if (rankWorker!==worker || result.id!==id) return;
+        if (result.kind==='progress') $('calc-status').textContent=result.message||'正在计算…';
+        else if (result.kind==='error') failed(result.message||'本次计算未完成，请重试。');
+        else if (result.kind==='result') {stopCalculation(false);showRanks(result);$('compute-rank').textContent='重新计算';}
+      };
+      worker.postMessage({id,...scope,baseUrl:document.baseURI});
+    } catch { failed('浏览器无法启动计算工具，请重试。'); }
+  }
+  $('compute-rank').addEventListener('click',startCalculation);
+  $('cancel-rank').addEventListener('click',()=>{stopCalculation();$('calc-status').textContent='本次计算已取消。';});
+  for (const [id,step] of [['rank-prev',-1],['rank-next',1]]) {
+    $(id).addEventListener('click',()=>{rankPage+=step;renderRankPage();$('rank-output').scrollIntoView({block:'start'});});
+  }
+  $('rank-search').addEventListener('input',()=>{rankPage=0;renderRankPage();});
+  $('rank-rows').addEventListener('click',event=>{
+    const button=event.target.closest('[data-person]');if(!button)return;
+    const i=Number(button.dataset.person), author=rankRows[i],row=$('person-'+i);if(!author||!row)return;
+    const open=row.hidden;row.hidden=!open;button.setAttribute('aria-expanded',String(open));if(!open)return;
+    const papers=Array.isArray(author.papers)?author.papers:[];
+    row.firstElementChild.innerHTML='<p>'+sourceLink(author.url,'作者来源 ↗')+(author.authorId?' · '+escaped(author.authorId):'')+'</p>'+
+      '<strong>代表论文</strong>'+(papers.length?'<ul>'+papers.map(p=>'<li>'+sourceLink(p.url,p.title)+'</li>').join('')+'</ul>':'<p>本次结果未附代表论文。</p>');
+  });
+  function renderDtcoPapers() {
+    if (!dtcoReport) return;
+    const year=$('dtco-year').value,topic=$('dtco-topic').value;
+    const filtered=dtcoReport.papers.filter(work=>(!year||String(work.year)===year) && (!topic||work.topics?.includes(topic)));
+    const visible=dtcoExpanded?filtered:filtered.slice(0,4);
+    $('dtco-paper-status').textContent='筛选结果 '+format(filtered.length)+' 篇'+(visible.length<filtered.length?'，当前显示前 '+visible.length+' 篇。':'。');
+    $('dtco-papers').innerHTML=visible.map(work=>{
+      const basis=work.basis==='abstract'?'摘要证据':work.basis==='title'?'题名证据':'来源证据';
+      const tags=(work.topics||[]).join(' · ');
+      return '<li><p>'+escaped([work.year,work.venueName||work.venue].filter(Boolean).join(' · '))+'</p><h5>'+
+        sourceLink(work.url,work.title)+'</h5><p>'+escaped(tags)+'</p><div>'+sourceLink(work.url,'论文原文 ↗')+'　'+
+        sourceLink(work.evidenceUrl,basis+' ↗')+'</div></li>';
+    }).join('');
+    $('dtco-more').hidden=filtered.length<=4;
+    $('dtco-more').setAttribute('aria-expanded',String(dtcoExpanded));
+    $('dtco-more').textContent=dtcoExpanded?'收起至前 4 篇':'展开其余 '+format(Math.max(0,filtered.length-4))+' 篇';
+    for (const btn of $('annual-bars').children) btn.setAttribute('aria-pressed',String(btn.dataset.year===year));
+    for (const btn of $('topic-counts').children) btn.setAttribute('aria-pressed',String(btn.dataset.topic===topic));
+  }
+  function renderDtcoReport(report) {
+    const years=Object.entries(report.byYear||{}).sort((a,b)=>Number(a[0])-Number(b[0]));
+    const topics=Object.entries(report.byTopic||{}).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0],'zh'));
+    const venues=Object.entries(report.byVenue||{}).sort((a,b)=>b[1]-a[1]);
+    const venueNames=new Map(report.papers.map(work=>[work.venue,work.venueName||work.venue]));
+    const max=Math.max(1,...years.map(entry=>entry[1]));
+    $('analysis-scope').textContent='数据截至 '+report.asOf+'。'+(report.scope || '依据来自公开题名或摘要，主题可交叉。')+(report.basisCounts ? '题名核验 '+format(report.basisCounts.title)+' 篇，摘要核验 '+format(report.basisCounts.abstract)+' 篇。' : '');
+    const stats=[['去重论文',report.total],['IEDM 和 VLSI 专项论文',report.specialtyCount],['有记录的场馆',venues.length]];
+    $('analysis-stats').innerHTML=stats.map(([label,count])=>'<div><span>'+escaped(label)+'</span><strong>'+format(count)+'</strong></div>').join('');
+    $('annual-bars').replaceChildren(...years.map(([year,count])=>{
+      const btn=document.createElement('button');btn.type='button';btn.dataset.year=year;
+      btn.innerHTML='<span>'+escaped(year)+'</span><i aria-hidden="true"></i><b>'+format(count)+'</b>';
+      btn.querySelector('i').style.width=(100*count/max)+'%';btn.setAttribute('aria-label',year+' 年 '+count+' 篇，筛选此年份');return btn;
+    }));
+    $('topic-counts').replaceChildren(...topics.map(([topic,count])=>{
+      const btn=document.createElement('button');btn.type='button';btn.dataset.topic=topic;btn.textContent=topic+' '+format(count);return btn;
+    }));
+    $('venue-counts').innerHTML=venues.map(([id,count])=>'<span>'+escaped(venueNames.get(id)||id)+' <b>'+format(count)+'</b></span>').join('');
+    $('dtco-year').replaceChildren(option('全部年份',''),...years.map(([year])=>option(year,year)));
+    $('dtco-topic').replaceChildren(option('全部主题',''),...topics.map(([topic])=>option(topic,topic)));
+    $('analysis-content').hidden=false;renderDtcoPapers();
+  }
+  async function loadDtcoReport() {
+    dtcoLoading=true;
+    try {
+      const result=await fetchJSON('./data/dtco.json');
+      if (!Array.isArray(result.papers) || !Number.isInteger(result.total)) throw Error('Invalid DTCO data');
+      dtcoReport=result;renderDtcoReport(result);
+    } catch {
+      $('analysis-scope').textContent='当前未能读取逐篇分析文件，可先查看专项收录范围或进入独立论文书目。';
+    } finally {dtcoLoading=false;}
+  }
+  async function loadDtcoCoverage() {
+    try {
+      const report=await fetchJSON('./data/coverage.json');
+      const selected=report.venues.filter(item=>['special/iedm-dtco','special/vlsi-dtco'].includes(item.id));
+      $('dtco-count').textContent=selected.length ? '专项原始书目 · '+selected.map(item=>item.name.replace(' · DTCO','')+' '+format(item.count)+' 篇').join(' · ')+'。' : '';
+    } catch { $('dtco-count').textContent='专项原始书目的明细见收录范围。'; }
   }
   async function showStats() {
     try {
@@ -157,10 +275,21 @@
       $('record-note').textContent='截至 '+data.asOf+' 的资料库统计，覆盖 '+data.firstYear+'–'+data.lastYear+' 年。';
     } catch { $('record-note').textContent='暂时无法读取资料库统计，可直接进入论文书目。'; }
   }
-  $('field-buttons').addEventListener('click',event=>{const item=event.target.closest('[data-field]');if(item) selectField(item.dataset.field);});
-  $('mobile-field').addEventListener('change',event=>selectField(event.target.value));
+  for (const id of ['dtco-year','dtco-topic']) $(id).addEventListener('change',()=>{dtcoExpanded=false;renderDtcoPapers();});
+  for (const [id,select,key] of [['annual-bars','dtco-year','year'],['topic-counts','dtco-topic','topic']]) {
+    $(id).addEventListener('click',event=>{
+      const button=event.target.closest('button');if (!button) return;
+      const value=button.dataset[key];$(select).value=$(select).value===value?'':value;
+      dtcoExpanded=false;renderDtcoPapers();
+    });
+  }
+  $('dtco-more').addEventListener('click',()=>{dtcoExpanded=!dtcoExpanded;renderDtcoPapers();});
+  for (const id of ['field-buttons','board-types','cross-buttons','mobile-field-buttons','mobile-board-types','mobile-cross-buttons']) {
+    $(id).addEventListener('click',event=>{
+      const button=event.target.closest('[data-field]');if (button) selectField(button.dataset.field);
+    });
+  }
   for (const id of ['topic','first','second']) $(id).addEventListener('change',updateBoard);
   document.querySelector('.regions').addEventListener('click',event=>{const item=event.target.closest('[data-region]');if(item){region=item.dataset.region;updateBoard();}});
-  drawSummit(); if ('ResizeObserver' in window) new ResizeObserver(drawSummit).observe($('summit')); else window.addEventListener('resize',drawSummit);
   initFields();showStats();
 })();

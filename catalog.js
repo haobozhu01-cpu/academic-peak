@@ -193,6 +193,19 @@
       byId(status).textContent = '暂时无法读取列表，可使用本节的 JSON 下载链接核查。';
     }
   }
+  async function loadDirections(path) {
+    if (!path) return;
+    const section=byId('directions');
+    section.hidden=false;
+    byId('direction-source').innerHTML=fileLink(path,'查看统计来源 ↗');
+    try {
+      const report=await readJSON(path);
+      byId('direction-status').textContent='五个主赛道合计 '+quantity(report.distinctCount)+' 篇去重论文。'+(report.scope || '');
+      byId('direction-files').innerHTML=Object.entries(report.fields).map(([id,field])=>
+        '<li><span>'+escape(field.name)+'</span><strong>'+quantity(field.count)+' 篇</strong><div>'+fileLink(field.path,'下载书目',true)+' '+
+        fileLink('index.html?field='+encodeURIComponent(id),'查看赛道榜 ↗')+'</div></li>').join('');
+    } catch {byId('direction-status').textContent='暂时无法读取赛道统计。';}
+  }
   async function load() {
     byId('load-error').hidden = true;
     byId('files-status').textContent = '正在读取年度清单…';
@@ -209,13 +222,14 @@
     byId('reading-status').textContent = '正在读取精选书目…';
     byId('recognition-status').textContent = '正在读取展示与奖项记录…';
     await Promise.all([
+      loadDirections(manifest.focusPath),
       populateList(manifest.curatedPath,items => { papers=items; renderPapers(); },'reading-status'),
       populateList(manifest.recognitionPath,items => {
         entries = items.map(record => ({record,category:kind(record.label),text:normalize([record.title,record.venue,record.year,record.label,record.doi].join(' '))}));
         renderEntries();
       },'recognition-status')
     ]);
-    if (['#files','#reading','#recognition'].includes(location.hash)) requestAnimationFrame(()=>byId(location.hash.slice(1)).scrollIntoView());
+    if (['#files','#directions','#reading','#recognition'].includes(location.hash)) requestAnimationFrame(()=>byId(location.hash.slice(1)).scrollIntoView());
   }
   byId('years').addEventListener('click',event=>{
     const button=event.target.closest('[data-year]'); if (button) openYear(button.dataset.year);

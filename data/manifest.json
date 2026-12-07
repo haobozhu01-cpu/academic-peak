@@ -78,16 +78,32 @@
   ],
   "sourcesPath": "data/sources.json",
   "coveragePath": "data/coverage.json",
+  "ratingInput": {
+    "schemaVersion": 1,
+    "path": "data/rating-input.json.gz",
+    "count": 12103,
+    "people": 29566,
+    "bytes": 1852327,
+    "sha256": "e5b05338d190af73edbc0b90a4690cc49f09acd3bfca32b85857370001a409b3"
+  },
+  "focusPath": "data/focus.json",
+  "fieldCounts": {
+    "analog": 2891,
+    "digital": 2198,
+    "eda": 6307,
+    "ai-codesign": 1661,
+    "robotics": 88
+  },
+  "dtcoPath": "data/dtco.json",
+  "dtcoCount": 73,
   "curatedPath": "data/curated.json",
-  "curatedCount": 14,
+  "curatedCount": 12,
   "curatedAxes": {
-    "axis-1": "数字 RTL 与实现",
-    "axis-2": "计算机体系结构",
-    "axis-4": "模拟与高速互连",
-    "axis-5": "AI 算法与系统",
-    "axis-6": "线性代数与矩阵",
-    "axis-7": "概率统计与优化",
-    "axis-8": "分析与信号"
+    "analog": "模拟电路设计",
+    "digital": "数字集成电路设计",
+    "eda": "EDA",
+    "ai-codesign": "AI 算法与体系结构与芯片的协同优化设计",
+    "robotics": "芯片与机器人"
   },
   "recognitionPath": "data/recognition.json",
   "recognitionCoveragePath": "data/recognition-coverage.json",

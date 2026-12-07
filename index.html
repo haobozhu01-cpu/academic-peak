@@ -2,39 +2,54 @@
 <html lang="zh-Hans">
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#19231f"><meta name="description" content="按赛区与研究方向查看巅峰赛排名的发布状态，并访问公开研究论文资料。">
-  <title>巅峰赛排名 · PEAK INDEX</title>
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='7' fill='%2319231f'/%3E%3Cpath d='M4 31 15 12l5 8 6-11 10 22z' fill='none' stroke='%23dca675' stroke-width='2'/%3E%3C/svg%3E">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff"><meta name="theme-color" media="(prefers-color-scheme: dark)" content="#202020"><meta name="description" content="按赛区与研究方向，使用公开论文数据实时计算学者 Elo 试算排名，并核查论文来源。">
+  <title>巅峰赛排名</title>
+  <link rel="icon" href="data:,">
   <link rel="stylesheet" href="./rank.css"><link rel="stylesheet" href="./rail-order.css">
   <script defer src="./rank.js"></script><script defer src="./rail-order.js"></script>
 </head>
 <body>
   <a class="skip" href="#board">跳到榜单</a>
-  <div class="shell">
+  <div class="shell" id="top">
     <aside class="sidebar" aria-label="网站与赛道导航">
-      <a class="brand" href="./index.html" aria-label="巅峰赛排名首页"><svg viewBox="0 0 39 35" aria-hidden="true"><path d="m2 29 13-21 5 8 6-11 11 24H2Z"/><path d="m9 28 6-10 5 8 6-11 6 13"/></svg><span>PEAK INDEX</span></a>
+      <a class="brand" href="./index.html" aria-label="研究工作区首页"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="2" y="3.5" width="16" height="13" rx="2.5"/><path d="M7 4v12"/></svg><span>研究工作区</span></a>
       <div class="side-block"><p class="side-label">网站导航</p><nav class="site-nav" data-site-rail="peak" aria-label="网站导航">
         <div data-rail-id="peak"><a href="./index.html" aria-current="page"><span class="nav-dot" aria-hidden="true"></span>巅峰赛排名</a></div>
         <div data-rail-id="bibliography"><a href="./bibliography.html"><span class="book-icon" aria-hidden="true"></span>研究论文书目</a></div>
       </nav></div>
-      <div class="side-block desktop-fields"><p class="side-label" id="fields-label">研究赛道</p><div id="field-buttons" role="group" aria-labelledby="fields-label"></div></div>
+      <div class="side-block desktop-fields"><p class="side-label" id="types-label">榜型</p><div id="board-types" role="group" aria-labelledby="types-label"></div>
+        <p class="side-label track-heading" id="fields-label">主赛道</p><div id="field-buttons" role="group" aria-labelledby="fields-label"></div>
+        <p class="side-label track-heading" id="cross-label">交叉分析</p><div id="cross-buttons" role="group" aria-labelledby="cross-label"></div></div>
     </aside>
     <main>
-      <section class="hero" aria-labelledby="page-title"><div class="inner hero-inner">
-        <canvas id="summit" aria-hidden="true"></canvas>
-        <div class="hero-copy"><p class="eyebrow">RESEARCH RANKINGS</p><h1 id="page-title">巅峰赛排名</h1><p>选择赛区与研究赛道，查看榜单发布状态。</p></div>
-      </div></section>
+      <header class="page-header"><div class="inner"><h1 id="page-title">巅峰赛排名</h1></div></header>
       <div class="inner body">
         <section id="board" aria-labelledby="board-name">
-          <div class="board-heading"><div><p class="eyebrow subhead">学者榜单</p><h2 id="board-name">全球综合榜</h2></div><div class="regions" role="group" aria-label="选择赛区"><button type="button" data-region="world" aria-pressed="true">全球</button><button type="button" data-region="cn" aria-pressed="false">国内</button></div></div>
-          <div class="selectors"><label class="mobile-fields">研究赛道<select id="mobile-field"></select></label><label id="topic-label" hidden>细分方向<select id="topic"></select></label>
+          <div class="board-heading"><div><h2 id="board-name">全球综合榜</h2></div><div class="regions" role="group" aria-label="选择赛区"><button type="button" data-region="world" aria-pressed="true">全球</button><button type="button" data-region="cn" aria-pressed="false">国内</button></div></div>
+          <div class="mobile-track-picker"><div id="mobile-board-types" role="group" aria-label="榜型"></div><p class="mobile-label">主赛道</p><div id="mobile-field-buttons" role="group" aria-label="主赛道"></div><p class="mobile-label">交叉分析</p><div id="mobile-cross-buttons" role="group" aria-label="交叉分析"></div></div>
+          <div class="selectors"><label id="topic-label" hidden>细分方向<select id="topic"></select></label>
             <div id="pair" hidden><label>第一个方向<select id="first"></select></label><label>第二个方向<select id="second"></select></label></div>
           </div>
-          <p class="track-note" id="track-note" hidden></p>
-          <div class="release"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="6" y="9" width="28" height="25" rx="4"/><path d="M6 16h28M13 5v8m14-8v8m-13 9h5m-5 5h10"/></svg><div><h3>首期排名尚未发布</h3><p>排名规则仍待讨论，确定后将在这里公布首期名单。</p></div></div>
+          <p class="track-note" id="track-note" hidden></p><p class="track-note" id="dtco-data" hidden><span id="dtco-count"></span> <a href="#dtco-analysis">查看论文分析 ↓</a>　<a href="./data/coverage.json">专项收录范围 ↗</a></p>
+          <section id="rank-calculator" class="calculator" aria-labelledby="calc-title">
+            <div class="calc-bar"><div><h3 id="calc-title">试算榜</h3><p id="calc-status" role="status">使用当前赛区与赛道的公开论文记录试算。</p></div><div class="calc-actions"><button type="button" id="compute-rank">计算排名</button><button type="button" id="cancel-rank" hidden>取消</button></div></div>
+            <details class="calc-method"><summary>计算方法与适用范围</summary><p id="calc-description">正在读取评分模块…</p><ul id="calc-parameters"></ul><p><a href="https://github.com/haobozhu01-cpu/academic-peak/blob/main/rating-model.js" target="_blank" rel="noopener noreferrer">查看模型源码 ↗</a></p></details>
+            <div class="rank-output" id="rank-output" hidden><div class="rank-find"><label for="rank-search">查找上榜学者</label><input type="search" id="rank-search" autocomplete="off" placeholder="姓名或机构"><span id="rank-search-status" role="status"></span></div><table><thead><tr><th scope="col">名次</th><th scope="col">学者 / 机构</th><th scope="col">分数</th><th scope="col">论文</th></tr></thead><tbody id="rank-rows"></tbody></table><div id="rank-pages" class="rank-pages" hidden><button type="button" id="rank-prev">上一页</button><span id="rank-page-status" role="status"></span><button type="button" id="rank-next">下一页</button></div></div>
+          </section>
+          <section id="dtco-analysis" class="analysis" aria-labelledby="analysis-title" hidden>
+            <h3 id="analysis-title">DTCO 论文分析</h3><p class="analysis-intro" id="analysis-scope" role="status">正在读取分析数据…</p>
+            <div id="analysis-content" hidden>
+              <div id="analysis-stats" class="analysis-stats"></div>
+              <div class="breakdowns"><section><h4>逐年篇数</h4><div id="annual-bars" class="annual-bars"></div></section><section><h4>研究主题</h4><div id="topic-counts" class="topic-counts"></div></section></div>
+              <details class="venue-breakdown"><summary>按发表场馆查看篇数</summary><div id="venue-counts"></div></details>
+              <div class="paper-heading"><h4>论文与证据</h4><div><label>年份<select id="dtco-year"></select></label><label>主题<select id="dtco-topic"></select></label></div></div>
+              <p class="analysis-intro" id="dtco-paper-status" role="status"></p><ol id="dtco-papers"></ol>
+              <button type="button" class="more-papers" id="dtco-more" hidden aria-controls="dtco-papers"></button>
+            </div>
+          </section>
           <p id="notice" class="notice" role="status"></p>
         </section>
-        <section class="resources" aria-labelledby="resources-title"><div class="resource-head"><div><p class="eyebrow subhead">BIBLIOGRAPHY</p><h2 id="resources-title">公开研究资料</h2></div><a href="./bibliography.html">进入论文书目 ↗</a></div>
+        <section class="resources" aria-labelledby="resources-title"><div class="resource-head"><div><h2 id="resources-title">公开研究资料</h2></div><a href="./bibliography.html">进入论文书目 ↗</a></div>
           <p id="record-note">原始书目、精选论文与会议展示及奖项均可在资料页查阅。</p>
           <div class="stat-grid"><a href="./bibliography.html#files"><span>原始书目</span><strong id="stat-papers">—</strong><small>按年份检索 ↗</small></a><a href="./bibliography.html#reading"><span>精选论文</span><strong id="stat-curated">—</strong><small>查看阅读清单 ↗</small></a><a href="./bibliography.html#recognition"><span>会议展示与奖项</span><strong id="stat-records">—</strong><small>查看核验记录 ↗</small></a></div>
         </section>

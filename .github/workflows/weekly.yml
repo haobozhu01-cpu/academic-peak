@@ -32,6 +32,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Verify the replaceable scoring module
+        run: node tools/verify-model.cjs
       - name: Refresh bibliographic evidence
         if: github.event_name == 'schedule' || inputs.refresh
         run: |
@@ -58,10 +60,10 @@ jobs:
       - name: Prepare public data directory
         run: |
           mkdir _site
-          cp index.html bibliography.html catalog.css catalog*.js rank.css rank.js rail-order.* tracks.json _site/
+          cp index.html bibliography.html catalog.css catalog*.js rank.css rank.js rank-worker.js rating-model.js rail-order.* tracks.json _site/
           mkdir _site/data
-          cp data/*.json data/*.jsonl.gz _site/data/
-          cp -R data/papers _site/data/papers
+          cp data/*.json data/*.gz _site/data/
+          cp -R data/papers data/fields _site/data/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
