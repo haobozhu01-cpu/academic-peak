@@ -16,7 +16,7 @@
 
 替换时保留 `globalThis.PeakRatingModel`，提供 `info`（含 id、version、title、description、notes）、`version` 及纯函数 `rank({papers, authors, region, lastYear, limit})`。输入的论文列表已经过赛道筛选，含作者顺序、全部署名数、来源与已核实展示及奖项。输出 `{eligible,totalWorks,rows}`，行结构在模块首部有完整标注。算法名称和说明随模块更新。网页和 [Worker](rank-worker.js) 负责读取与展示。[模型接口检查](tools/verify-model.cjs) 可用 `node tools/verify-model.cjs` 运行。
 
-国内榜依据已收录的现任主机构，涵盖内地、香港、澳门、台湾。公开机构缺失可能造成漏收。平分时先比较未取整等级分，再比较论文数和稳定作者 ID。希望比较合著口径时，可为 v0.1 的 `rank` 额外传入 `credit: 'fractional'`，按原始署名总数拆分每篇论文的贡献；线上默认 `full`。
+国内榜依据已收录的现任主机构，涵盖内地、香港、澳门、台湾。公开机构缺失可能造成漏收。平分时先比较未取整等级分，再比较论文数和稳定作者 ID。希望比较合著口径时，可为 v0.1 的 `rank` 额外传入 `credit: 'sqrt'` 或 `credit: 'fractional'`，分别给每位合作者分配 1/√n 或 1/n 的权重，其中 n 是原始署名总数。线上使用 `full`。运行 `node tools/compare-credit.cjs` 可查看使用同一批论文、只改变合著口径时，前百名单有多少人重合。
 
 ## 数据范围
 

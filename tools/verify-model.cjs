@@ -20,5 +20,7 @@ assert.equal(run({lastYear:2025}).rows[0].rating,2167);
 assert.deepEqual(run({papers:[...papers].reverse()}).rows,world.rows);
 assert.equal(run({region:'cn'}).rows[0].authorId,'b');
 assert.equal(run({credit:'fractional'}).rows[0].rating<world.rows[0].rating,true);
+assert.ok(run({credit:'sqrt'}).rows[0].rating < world.rows[0].rating);
+assert.ok(run({credit:'sqrt'}).rows[0].rating > run({credit:'fractional'}).rows[0].rating);
 assert.equal(run({papers:[]}).eligible,0);
 console.log('Verified Elo module contract, year transition, tie ordering, geography and contribution modes.');

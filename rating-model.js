@@ -81,7 +81,10 @@
   }
 
   function rank({papers,authors,region,lastYear,limit=100,credit='full'}) {
-    if (!['full','fractional'].includes(credit)) throw Error('未知的合著计数方式');
+    // alpha=0 为线上基线。另两种仅用于讨论和比较署名权重的影响。
+    const exponents = {full:0, sqrt:0.5, fractional:1};
+    if (!Object.hasOwn(exponents,credit)) throw Error('未知的合著计数方式');
+    const alpha = exponents[credit];
     const histories=new Map();
     for (const paper of papers) {
       if (!parameters.difficulty[paper.level]) throw Error('未知的刊会分级');
@@ -100,7 +103,7 @@
       const counts=new Float64Array(3*(lastYear-first+1));
       for (const work of works) {
         // “fractional” 用于离线敏感性检验，分母含所有署名，包括缺少稳定 ID 的作者。
-        const contribution=credit==='fractional' ? 1/Math.max(1,work.authorCount) : 1;
+        const contribution=Math.max(1,work.authorCount)**(-alpha);
         counts[3*(work.year-first)+tierNames.indexOf(work.level)]+=contribution;
       }
       const signature=counts.join(',');
