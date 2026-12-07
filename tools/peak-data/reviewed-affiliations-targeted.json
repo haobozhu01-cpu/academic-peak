@@ -1,0 +1,40 @@
+{
+  "dblp:272/6153": {
+    "aff": "北京大学",
+    "country": "CN",
+    "evidenceUrls": [
+      "https://api.crossref.org/works/10.1109/JSSC.2026.3736716",
+      "https://ic.pku.edu.cn/xwdt/e7a3484f1ca7483897655943f0e68fc1.htm"
+    ],
+    "url": "https://orcid.org/0009-0007-4110-2467"
+  },
+  "dblp:296/0833": {
+    "aff": "Marvell Technology（新加坡）",
+    "country": "SG",
+    "evidenceType": "self-reported-employment",
+    "evidenceUrls": [
+      "https://ic.pku.edu.cn/kxyj/kyhj/714a10b7220f420681e7a9c147100d16.htm",
+      "https://ic.pku.edu.cn/xwdt/e7a3484f1ca7483897655943f0e68fc1.htm"
+    ],
+    "url": "https://sg.linkedin.com/in/siyuan-ye-3a9b4829b/en"
+  },
+  "orcid:0009-0006-9132-4570": {
+    "aff": "Marvell Technology（新加坡）",
+    "country": "SG",
+    "evidenceType": "self-reported-employment",
+    "evidenceUrls": [
+      "https://ic.pku.edu.cn/kxyj/kyhj/714a10b7220f420681e7a9c147100d16.htm",
+      "https://ic.pku.edu.cn/xwdt/e7a3484f1ca7483897655943f0e68fc1.htm"
+    ],
+    "url": "https://sg.linkedin.com/in/siyuan-ye-3a9b4829b/en"
+  },
+  "orcid:0009-0007-4110-2467": {
+    "aff": "北京大学",
+    "country": "CN",
+    "evidenceUrls": [
+      "https://api.crossref.org/works/10.1109/JSSC.2026.3736716",
+      "https://ic.pku.edu.cn/xwdt/e7a3484f1ca7483897655943f0e68fc1.htm"
+    ],
+    "url": "https://orcid.org/0009-0007-4110-2467"
+  }
+}

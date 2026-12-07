@@ -34,11 +34,37 @@ def compact(row):
     return json.dumps(row, ensure_ascii=False, separators=(',', ':'))
 
 
+def reviewed_records(pattern):
+    records = {}
+    for path in sorted(HERE.glob(pattern)):
+        for uid, record in read(path).items():
+            if uid in records and records[uid] != record:
+                raise ValueError(f'Conflicting reviewed metadata for {uid} in {path}')
+            if not record['url'].startswith('https://'):
+                raise ValueError(f'Missing public evidence for {uid} in {path}')
+            records[uid] = record
+    return records
+
+
 @contextlib.contextmanager
 def packed(path):
     with path.open('wb') as raw, gzip.GzipFile(filename='', mode='wb', fileobj=raw,
                                                 compresslevel=5, mtime=0) as stream:
         yield stream
+
+
+def write_author_names(stage, source, people, through):
+    # Chinese names are optional display metadata joined on stable researcher IDs.
+    # They never enter research-field, geographical or scoring decisions.
+    source_names = read(source/'chinese-names.json') if (source/'chinese-names.json').exists() else {}
+    reviewed = reviewed_records('name-evidence*.json')
+    verified_names = {}
+    for uid, record in {**source_names, **reviewed}.items():
+        if uid in people and record.get('nameZh') and record.get('url','').startswith('https://'):
+            verified_names[uid] = {k:record[k] for k in ('nameZh','url','source') if k in record}
+    names_path = stage/'author-names.json'
+    write(names_path, {'asOf':through,'count':len(verified_names),'names':verified_names})
+    return {'path':'data/'+names_path.name,'count':len(verified_names),'sha256':hashlib.sha256(names_path.read_bytes()).hexdigest()}
 
 
 def build(source, stage, previous):
@@ -48,7 +74,10 @@ def build(source, stage, previous):
     venues = {r['id']:r for r in sources['venues']}
     dtco_rows = []
     focused = {axis:[] for axis in AXES}
-    affiliations = read(source/'affiliations.json')
+    affiliations = {**read(source/'affiliations.json'), **reviewed_records('reviewed-affiliations-*.json')}
+    aliases = {uid:entry['canonical'] for uid,entry in reviewed_records('author-aliases.json').items()}
+    if set(aliases).intersection(aliases.values()):
+        raise ValueError('Researcher identity aliases must point directly to a canonical ID')
     used_affiliations = set()
     total, author_counts = 0, Counter()
     if previous and previous['asOf'] > coverage['through']:
@@ -125,6 +154,7 @@ def build(source, stage, previous):
             ids = []
             for author in work['authors']:
                 uid = author.get('id')
+                uid = aliases.get(uid, uid)
                 if not uid or uid in ids:
                     continue
                 ids.append(uid)
@@ -136,6 +166,8 @@ def build(source, stage, previous):
                     people[uid] = {'id':uid,'name':author['name'],'url':base_url+ident,
                                    'country':aff.get('country',''),'affiliation':aff.get('aff',''),
                                    'affiliationUrl':aff.get('url','')}
+                    if aff.get('scholarUrl'):
+                        people[uid]['scholarUrl'] = aff['scholarUrl']
             input_papers.append({**{k:work[k] for k in ('key','year','title','url','venue')},
                                  'level':venues[work['venue']]['level'],'tags':board_tags,
                                  'authorIds':ids,'authorCount':len(work['authors']),
@@ -149,6 +181,7 @@ def build(source, stage, previous):
     input_info = {'schemaVersion':1, 'path':'data/'+ratings_file.name, 'count':len(input_papers),
                   'people':len(people), 'bytes':ratings_file.stat().st_size,
                   'sha256':hashlib.sha256(ratings_file.read_bytes()).hexdigest()}
+    name_info = write_author_names(stage,source,people,coverage['through'])
     for axis, items in focused.items():
         path = focus_dir/f'{axis}.jsonl.gz'
         with packed(path) as out:
@@ -178,7 +211,7 @@ def build(source, stage, previous):
     manifest = {'schemaVersion':1,'asOf':coverage['through'],'total':total,
                 'firstYear':first,'lastYear':last,'files':files,
                 'sourcesPath':'data/sources.json','coveragePath':'data/coverage.json',
-                'ratingInput':input_info,'focusPath':'data/focus.json','fieldCounts':{k:v['count'] for k,v in field_stats.items()},
+                'authorNames':name_info,'ratingInput':input_info,'focusPath':'data/focus.json','fieldCounts':{k:v['count'] for k,v in field_stats.items()},
                 'dtcoPath':'data/dtco.json','dtcoCount':len(dtco_rows),
                 'curatedPath':'data/curated.json','curatedCount':len(curated),'curatedAxes':AXES,
                 'recognitionPath':'data/recognition.json','recognitionCoveragePath':'data/recognition-coverage.json',
@@ -211,9 +244,25 @@ def export(source, target):
     print(f"{result['asOf']}: {result['total']:,} works in {len(result['files'])} shards")
 
 
+def refresh_names(source, target):
+    manifest = read(target/'manifest.json')
+    rating_input = target.parent/manifest['ratingInput']['path']
+    with gzip.open(rating_input,'rt',encoding='utf8') as stream:
+        people = {a['id'] for a in json.load(stream)['people']}
+    with tempfile.TemporaryDirectory(dir=target.parent) as tmp:
+        stage=Path(tmp)
+        meta = write_author_names(stage,source,people,manifest['asOf'])
+        manifest['authorNames'] = meta
+        write(stage/'manifest.json', manifest)
+        (stage/'author-names.json').replace(target/'author-names.json')
+        (stage/'manifest.json').replace(target/'manifest.json')
+        print(f"{meta['count']} source-verified names")
+
+
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--source', type=Path, default=ROOT)
     parser.add_argument('--out', type=Path, default=HERE.parents[1]/'data')
+    parser.add_argument('--names-only', action='store_true', help='refresh display names against the existing immutable rating input')
     args = parser.parse_args()
-    export(args.source, args.out)
+    (refresh_names if args.names_only else export)(args.source, args.out)

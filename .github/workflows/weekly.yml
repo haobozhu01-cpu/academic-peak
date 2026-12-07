@@ -10,6 +10,10 @@ on:
         description: Refresh from official sources before deployment
         type: boolean
         default: false
+      scholar_only:
+        description: Update Google Scholar for the worldwide overall Top 100
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -43,12 +47,19 @@ jobs:
           cp data/coverage.json data/peak-source/coverage.json
           python -u tools/peak-data/fetch.py
           python -u tools/peak-data/affiliations.py data/peak-source
+          if ! python -u tools/peak-data/chinese_names.py data/peak-source; then
+            echo "Chinese name service unavailable; retaining previously verified names"
+            python -c "import json, pathlib; p=pathlib.Path('data'); (p/'peak-source/chinese-names.json').write_text(json.dumps(json.loads((p/'author-names.json').read_text())['names'], ensure_ascii=False))"
+          fi
           python -u tools/peak-data/recognition.py --works data/peak-source/works.jsonl.gz
           python -u tools/peak-data/export_corpus.py
+      - name: Refresh public Google Scholar profiles for the Top 100
+        if: github.event_name == 'schedule' || inputs.refresh || inputs.scholar_only
+        run: python -u tools/peak-data/scholar_profiles.py data
       - name: Verify all shards and evidence links
         run: python -u tools/peak-data/verify_export.py data
       - name: Record the new dataset
-        if: github.event_name == 'schedule' || inputs.refresh
+        if: github.event_name == 'schedule' || inputs.refresh || inputs.scholar_only
         run: |
           git add -- data/
           if ! git diff --cached --quiet; then

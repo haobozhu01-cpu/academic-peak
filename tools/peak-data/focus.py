@@ -161,6 +161,8 @@ def joint(first, second):
 
 def classify(work):
     """Map focus IDs to reasons; a work can match multiple or zero areas."""
+    if work.get('venue') == 'conf/isscc' and re.match(r'^session\s+\d+\s+overview\b', work.get('title', ''), re.I):
+        return {}
     by_key, by_doi = curated()
     reviewed = by_doi.get(normalized_doi(work.get("doi"))) or by_key.get(
         work.get("key")

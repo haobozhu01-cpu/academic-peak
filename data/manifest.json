@@ -1,112 +1,116 @@
 {
-  "schemaVersion": 1,
+  "affiliationCount": 100175,
+  "affiliationsPath": "data/affiliations.jsonl.gz",
   "asOf": "2026-12-08",
-  "total": 672213,
-  "firstYear": 2017,
-  "lastYear": 2026,
-  "files": [
-    {
-      "year": 2017,
-      "count": 40933,
-      "path": "data/papers/2017.jsonl.gz",
-      "bytes": 4907023,
-      "sha256": "b144222c58289b689708c846f37224220a368b8df3e118bb9a9bfa6f761bb61d"
-    },
-    {
-      "year": 2018,
-      "count": 44536,
-      "path": "data/papers/2018.jsonl.gz",
-      "bytes": 5478356,
-      "sha256": "715bd0d4ebff04a38b4773b426ae47e56f637fad5f834c624bae5a7804a28b03"
-    },
-    {
-      "year": 2019,
-      "count": 48821,
-      "path": "data/papers/2019.jsonl.gz",
-      "bytes": 6119893,
-      "sha256": "90480da75207274eef4b3554ef6e4570604bcbd7e36522f6faf796997281fd12"
-    },
-    {
-      "year": 2020,
-      "count": 55144,
-      "path": "data/papers/2020.jsonl.gz",
-      "bytes": 7034470,
-      "sha256": "1456ffa404d8b3ee2382705eabc30c710eaee75658b1e143cf1d026778a04457"
-    },
-    {
-      "year": 2021,
-      "count": 60481,
-      "path": "data/papers/2021.jsonl.gz",
-      "bytes": 7883753,
-      "sha256": "6be6f98bb413e280cfc92aa1c791e86ae72a26c4f1868d5f1ae650cda34237af"
-    },
-    {
-      "year": 2022,
-      "count": 69062,
-      "path": "data/papers/2022.jsonl.gz",
-      "bytes": 9215782,
-      "sha256": "514c4e7610bfb92fd5a72dd6d63b0322117d29732985a8c3b72ff2df3379a5f3"
-    },
-    {
-      "year": 2023,
-      "count": 74880,
-      "path": "data/papers/2023.jsonl.gz",
-      "bytes": 10337992,
-      "sha256": "1aeccd147c974ea86c7eba3ebe8e459007173a1fe3575d78288fee36da6544c7"
-    },
-    {
-      "year": 2024,
-      "count": 91007,
-      "path": "data/papers/2024.jsonl.gz",
-      "bytes": 12909950,
-      "sha256": "4865fe9a58b49a6cb0cdda73edfb8acb7ee2c40488025e44ba661935dbcce0d6"
-    },
-    {
-      "year": 2025,
-      "count": 102183,
-      "path": "data/papers/2025.jsonl.gz",
-      "bytes": 14682327,
-      "sha256": "8f162928aacdf0a11ea2849b504ec7aaaaafbfd532e888aa6f1e8977555a545b"
-    },
-    {
-      "year": 2026,
-      "count": 85166,
-      "path": "data/papers/2026.jsonl.gz",
-      "bytes": 12643319,
-      "sha256": "0be2f60d31e6614786f13ec43554314728a31124ae0c4c8b42eff67d6fcc4d35"
-    }
-  ],
-  "sourcesPath": "data/sources.json",
+  "authorNames": {
+    "count": 88,
+    "path": "data/author-names.json",
+    "sha256": "2aad306c53627a7f4e8a10acfe7ded6ef088485e104bada26b8c952cd17cce8e"
+  },
+  "authorSignaturesWithID": 2907020,
+  "authorSignaturesWithoutID": 250788,
   "coveragePath": "data/coverage.json",
-  "ratingInput": {
-    "schemaVersion": 1,
-    "path": "data/rating-input.json.gz",
-    "count": 12103,
-    "people": 29566,
-    "bytes": 1852327,
-    "sha256": "e5b05338d190af73edbc0b90a4690cc49f09acd3bfca32b85857370001a409b3"
-  },
-  "focusPath": "data/focus.json",
-  "fieldCounts": {
-    "analog": 2891,
-    "digital": 2198,
-    "eda": 6307,
-    "ai-codesign": 1661,
-    "robotics": 88
-  },
-  "dtcoPath": "data/dtco.json",
-  "dtcoCount": 73,
-  "curatedPath": "data/curated.json",
-  "curatedCount": 12,
   "curatedAxes": {
+    "ai-codesign": "AI 算法与体系结构与芯片的协同优化设计",
     "analog": "模拟电路设计",
     "digital": "数字集成电路设计",
     "eda": "EDA",
-    "ai-codesign": "AI 算法与体系结构与芯片的协同优化设计",
     "robotics": "芯片与机器人"
   },
-  "recognitionPath": "data/recognition.json",
-  "recognitionCoveragePath": "data/recognition-coverage.json",
+  "curatedCount": 12,
+  "curatedPath": "data/curated.json",
+  "dtcoCount": 73,
+  "dtcoPath": "data/dtco.json",
+  "fieldCounts": {
+    "ai-codesign": 1658,
+    "analog": 2881,
+    "digital": 2193,
+    "eda": 6307,
+    "robotics": 88
+  },
+  "files": [
+    {
+      "bytes": 4907023,
+      "count": 40933,
+      "path": "data/papers/2017.jsonl.gz",
+      "sha256": "b144222c58289b689708c846f37224220a368b8df3e118bb9a9bfa6f761bb61d",
+      "year": 2017
+    },
+    {
+      "bytes": 5478356,
+      "count": 44536,
+      "path": "data/papers/2018.jsonl.gz",
+      "sha256": "715bd0d4ebff04a38b4773b426ae47e56f637fad5f834c624bae5a7804a28b03",
+      "year": 2018
+    },
+    {
+      "bytes": 6119893,
+      "count": 48821,
+      "path": "data/papers/2019.jsonl.gz",
+      "sha256": "90480da75207274eef4b3554ef6e4570604bcbd7e36522f6faf796997281fd12",
+      "year": 2019
+    },
+    {
+      "bytes": 7034470,
+      "count": 55144,
+      "path": "data/papers/2020.jsonl.gz",
+      "sha256": "1456ffa404d8b3ee2382705eabc30c710eaee75658b1e143cf1d026778a04457",
+      "year": 2020
+    },
+    {
+      "bytes": 7883753,
+      "count": 60481,
+      "path": "data/papers/2021.jsonl.gz",
+      "sha256": "6be6f98bb413e280cfc92aa1c791e86ae72a26c4f1868d5f1ae650cda34237af",
+      "year": 2021
+    },
+    {
+      "bytes": 9215782,
+      "count": 69062,
+      "path": "data/papers/2022.jsonl.gz",
+      "sha256": "514c4e7610bfb92fd5a72dd6d63b0322117d29732985a8c3b72ff2df3379a5f3",
+      "year": 2022
+    },
+    {
+      "bytes": 10337992,
+      "count": 74880,
+      "path": "data/papers/2023.jsonl.gz",
+      "sha256": "1aeccd147c974ea86c7eba3ebe8e459007173a1fe3575d78288fee36da6544c7",
+      "year": 2023
+    },
+    {
+      "bytes": 12909950,
+      "count": 91007,
+      "path": "data/papers/2024.jsonl.gz",
+      "sha256": "4865fe9a58b49a6cb0cdda73edfb8acb7ee2c40488025e44ba661935dbcce0d6",
+      "year": 2024
+    },
+    {
+      "bytes": 14682327,
+      "count": 102183,
+      "path": "data/papers/2025.jsonl.gz",
+      "sha256": "8f162928aacdf0a11ea2849b504ec7aaaaafbfd532e888aa6f1e8977555a545b",
+      "year": 2025
+    },
+    {
+      "bytes": 12643319,
+      "count": 85166,
+      "path": "data/papers/2026.jsonl.gz",
+      "sha256": "0be2f60d31e6614786f13ec43554314728a31124ae0c4c8b42eff67d6fcc4d35",
+      "year": 2026
+    }
+  ],
+  "firstYear": 2017,
+  "focusPath": "data/focus.json",
+  "lastYear": 2026,
+  "ratingInput": {
+    "bytes": 1854726,
+    "count": 12085,
+    "path": "data/rating-input.json.gz",
+    "people": 29550,
+    "schemaVersion": 1,
+    "sha256": "e0a90eca0251462a2b62ec7da18547fcda86a39f094cb1d15941a155a9f14411"
+  },
   "recognitionCounts": {
     "Anantha P. Chandrakasan Award for Distinguished-Technical-Paper": 1,
     "Best Paper": 5,
@@ -120,10 +124,16 @@
     "Outstanding Paper": 5,
     "Spotlight": 767
   },
-  "affiliationsPath": "data/affiliations.jsonl.gz",
-  "affiliationCount": 100118,
-  "authorSignaturesWithID": 2907020,
-  "authorSignaturesWithoutID": 250788,
-  "venuesWithRecords": 341,
-  "venuesInCatalog": 343
+  "recognitionCoveragePath": "data/recognition-coverage.json",
+  "recognitionPath": "data/recognition.json",
+  "schemaVersion": 1,
+  "scholarProfiles": {
+    "count": 28,
+    "path": "data/scholar-profiles.json",
+    "sha256": "193cfed8b70923dbfa22274734c9fb8ccf34cc94e4962280245e66e68f8436aa"
+  },
+  "sourcesPath": "data/sources.json",
+  "total": 672213,
+  "venuesInCatalog": 343,
+  "venuesWithRecords": 341
 }

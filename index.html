@@ -17,7 +17,7 @@
         <div data-rail-id="peak"><a href="./index.html" aria-current="page"><span class="nav-dot" aria-hidden="true"></span>巅峰赛排名</a></div>
         <div data-rail-id="bibliography"><a href="./bibliography.html"><span class="book-icon" aria-hidden="true"></span>研究论文书目</a></div>
       </nav></div>
-      <div class="side-block desktop-fields"><p class="side-label" id="types-label">榜型</p><div id="board-types" role="group" aria-labelledby="types-label"></div>
+      <div class="side-block desktop-fields"><p class="side-label" id="types-label">榜型</p><div id="board-types" role="group" aria-labelledby="types-label"></div><div class="regions" role="group" aria-label="选择赛区"><button type="button" data-region="world" aria-pressed="true">全球</button><button type="button" data-region="cn" aria-pressed="false">国内</button></div>
         <p class="side-label track-heading" id="fields-label">主赛道</p><div id="field-buttons" role="group" aria-labelledby="fields-label"></div>
         <p class="side-label track-heading" id="cross-label">交叉分析</p><div id="cross-buttons" role="group" aria-labelledby="cross-label"></div></div>
     </aside>
@@ -25,7 +25,7 @@
       <header class="page-header"><div class="inner"><h1 id="page-title">巅峰赛排名</h1></div></header>
       <div class="inner body">
         <section id="board" aria-labelledby="board-name">
-          <div class="board-heading"><div><h2 id="board-name">全球综合榜</h2></div><div class="regions" role="group" aria-label="选择赛区"><button type="button" data-region="world" aria-pressed="true">全球</button><button type="button" data-region="cn" aria-pressed="false">国内</button></div></div>
+          <div class="board-heading"><div><h2 id="board-name">全球综合榜</h2></div></div>
           <div class="mobile-track-picker"><div id="mobile-board-types" role="group" aria-label="榜型"></div><p class="mobile-label">主赛道</p><div id="mobile-field-buttons" role="group" aria-label="主赛道"></div><p class="mobile-label">交叉分析</p><div id="mobile-cross-buttons" role="group" aria-label="交叉分析"></div></div>
           <div class="selectors"><label id="topic-label" hidden>细分方向<select id="topic"></select></label>
             <div id="pair" hidden><label>第一个方向<select id="first"></select></label><label>第二个方向<select id="second"></select></label></div>
@@ -34,7 +34,7 @@
           <section id="rank-calculator" class="calculator" aria-labelledby="calc-title">
             <div class="calc-bar"><div><h3 id="calc-title">试算榜</h3><p id="calc-status" role="status">使用当前赛区与赛道的公开论文记录试算。</p></div><div class="calc-actions"><button type="button" id="compute-rank">计算排名</button><button type="button" id="cancel-rank" hidden>取消</button></div></div>
             <details class="calc-method"><summary>计算方法与适用范围</summary><p id="calc-description">正在读取评分模块…</p><ul id="calc-parameters"></ul><p><a href="https://github.com/haobozhu01-cpu/academic-peak/blob/main/rating-model.js" target="_blank" rel="noopener noreferrer">查看模型源码 ↗</a></p></details>
-            <div class="rank-output" id="rank-output" hidden><div class="rank-find"><label for="rank-search">查找上榜学者</label><input type="search" id="rank-search" autocomplete="off" placeholder="姓名或机构"><span id="rank-search-status" role="status"></span></div><table><thead><tr><th scope="col">名次</th><th scope="col">学者 / 机构</th><th scope="col">分数</th><th scope="col">论文</th></tr></thead><tbody id="rank-rows"></tbody></table><div id="rank-pages" class="rank-pages" hidden><button type="button" id="rank-prev">上一页</button><span id="rank-page-status" role="status"></span><button type="button" id="rank-next">下一页</button></div></div>
+            <div class="rank-output" id="rank-output" hidden><div class="rank-find"><label for="rank-search">查找上榜学者</label><input type="search" id="rank-search" autocomplete="off" placeholder="中文名、英文名或机构"><span id="rank-search-status" role="status"></span></div><table><thead><tr><th scope="col">名次</th><th scope="col">学者 / 机构</th><th scope="col">分数</th><th scope="col">论文</th></tr></thead><tbody id="rank-rows"></tbody></table><div id="rank-pages" class="rank-pages" hidden><button type="button" id="rank-prev">上一页</button><span id="rank-page-status" role="status"></span><button type="button" id="rank-next">下一页</button></div></div>
           </section>
           <section id="dtco-analysis" class="analysis" aria-labelledby="analysis-title" hidden>
             <h3 id="analysis-title">DTCO 论文分析</h3><p class="analysis-intro" id="analysis-scope" role="status">正在读取分析数据…</p>

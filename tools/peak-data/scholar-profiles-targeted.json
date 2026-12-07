@@ -1,0 +1,62 @@
+{
+  "dblp:172/1912": {
+    "affiliationOnScholar": "Peking University",
+    "institutionUrl": "https://ic.pku.edu.cn/szdw/zzjs/jcdlsjx1/txy/index.htm",
+    "matchedPaper": "A 13.5-ENOB, 107-μW noise-shaping SAR ADC with PVT-robust closed-loop dynamic amplifier",
+    "nameOnScholar": "Xiyuan Tang",
+    "scholarUrl": "https://scholar.google.com/citations?user=jRelNbQAAAAJ",
+    "sourceUrl": "https://scholar.google.com/citations?user=dtUMGuMAAAAJ",
+    "status": "profile-read",
+    "verifiedEmailDomain": "pku.edu.cn"
+  },
+  "dblp:208/3071": {
+    "affiliationOnScholar": "Peking University",
+    "institutionUrl": "https://ic.pku.edu.cn/en/Faculty/Facultys/IntegratedCircuitDesign/ShenLinxiao/index.htm",
+    "matchedPaper": "A 13.5-ENOB, 107-μW noise-shaping SAR ADC with PVT-robust closed-loop dynamic amplifier",
+    "nameOnScholar": "Linxiao Shen（沈林晓）",
+    "scholarUrl": "https://scholar.google.com/citations?user=cEnf-bsAAAAJ",
+    "sourceUrl": "https://scholar.google.com/citations?user=dtUMGuMAAAAJ",
+    "status": "profile-read",
+    "verifiedEmailDomain": "pku.edu.cn"
+  },
+  "dblp:244/7623": {
+    "affiliationOnScholar": "Korea Advanced Institute of Science and Technology (KAIST)",
+    "institutionUrl": "https://dsim174.github.io/",
+    "matchedPaper": "7.4 GANPU: A 135TFLOPS/W multi-DNN training processor for GANs with speculative dual-sparsity exploitation",
+    "nameOnScholar": "Dongseok Im",
+    "scholarUrl": "https://scholar.google.com/citations?user=7qThsfUAAAAJ",
+    "sourceUrl": "https://dsim174.github.io/",
+    "status": "profile-read",
+    "verifiedEmailDomain": "kaist.ac.kr"
+  },
+  "dblp:375/2289-1": {
+    "affiliationOnScholar": "Tsinghua University",
+    "institutionUrl": "https://www.sic.tsinghua.edu.cn/info/1014/1813.htm",
+    "matchedPaper": "A 0.004-mm2 200-MS/s Pipelined SAR ADC With kT/C Noise Cancellation and Robust Ring-Amp",
+    "nameOnScholar": "Lu Jie",
+    "scholarUrl": "https://scholar.google.com/citations?user=W25-VXUAAAAJ",
+    "sourceUrl": "https://scholar.google.com/citations?user=dtUMGuMAAAAJ",
+    "status": "profile-read",
+    "verifiedEmailDomain": "mail.tsinghua.edu.cn"
+  },
+  "dblp:98/8892": {
+    "affiliationOnScholar": "Associate Professor at Peking University",
+    "institutionUrl": "https://ceca.pku.edu.cn/people/faculty/lyb/index.htm",
+    "matchedPaper": "Dreamplace: Deep learning toolkit-enabled gpu acceleration for modern vlsi placement",
+    "nameOnScholar": "Yibo Lin",
+    "scholarUrl": "https://scholar.google.com/citations?user=155hQCcAAAAJ",
+    "sourceUrl": "https://scholar.google.com/citations?user=cEnf-bsAAAAJ",
+    "status": "profile-read",
+    "verifiedEmailDomain": "pku.edu.cn"
+  },
+  "orcid:0000-0002-9228-5466": {
+    "affiliationOnScholar": "Tsinghua University",
+    "institutionUrl": "https://sunlab.ee.tsinghua.edu.cn/en/author/yi-zhong/",
+    "matchedPaper": "A 0.004-mm2 200-MS/s Pipelined SAR ADC With kT/C Noise Cancellation and Robust Ring-Amp",
+    "nameOnScholar": "Yi Zhong",
+    "scholarUrl": "https://scholar.google.com/citations?user=rhNtab4AAAAJ",
+    "sourceUrl": "https://scholar.google.com/citations?user=dtUMGuMAAAAJ",
+    "status": "profile-read",
+    "verifiedEmailDomain": "mail.tsinghua.edu.cn"
+  }
+}

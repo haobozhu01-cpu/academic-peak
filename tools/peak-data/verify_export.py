@@ -65,6 +65,20 @@ def verify(data):
     with gzip.open(source,'rt') as stream:
         rating_data=json.load(stream)
     people={a['id'] for a in rating_data['people']}
+    names_info=manifest['authorNames']
+    names_path=root/names_info['path']
+    names=load(names_path)['names']
+    check(hashlib.sha256(names_path.read_bytes()).hexdigest()==names_info['sha256'] and len(names)==names_info['count'], 'Public names integrity')
+    check(set(names)<=people and all(r['nameZh'].strip() and urlsplit(r['url']).scheme=='https' for r in names.values()), 'Public names records')
+    scholar_info = manifest['scholarProfiles']
+    scholar_path = root/scholar_info['path']
+    scholar = load(scholar_path)
+    profiles = scholar['profiles']
+    check(scholar['asOf']==manifest['asOf'] and scholar['scope']=='world-overall-top100'
+          and 0<=len(profiles)<=scholar['considered']<=100 and set(profiles)<=people, 'Scholar scope')
+    check(len(profiles)==scholar_info['count'] and hashlib.sha256(scholar_path.read_bytes()).hexdigest()==scholar_info['sha256'], 'Scholar integrity')
+    check(all(urlsplit(p['scholarUrl']).hostname=='scholar.google.com' and p['checkedAt'] and p['nameOnScholar']
+              for p in profiles.values()), 'Scholar evidence links')
     works=rating_data['papers']
     check(len(works)==len({p['key'] for p in works})==info['count'], 'Rating input count')
     check(all(p['key'] in keys and p['tags'] and p['level'] in ('A','B','补充') and set(p['authorIds'])<=people for p in works), 'Rating input records')

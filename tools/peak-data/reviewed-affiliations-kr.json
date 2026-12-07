@@ -1,0 +1,42 @@
+{
+  "dblp:212/1662": {
+    "aff": "韩国中央大学（Chung-Ang University）",
+    "country": "KR",
+    "url": "https://e3home.cau.ac.kr/bm/bm_1.php"
+  },
+  "dblp:36/7200": {
+    "aff": "韩国科学技术院（KAIST）",
+    "country": "KR",
+    "url": "https://pure.kaist.ac.kr/en/persons/seung-tak-ryu/"
+  },
+  "dblp:37/2676": {
+    "aff": "韩国科学技术院（KAIST）",
+    "country": "KR",
+    "url": "https://pure.kaist.ac.kr/en/persons/hoi-jun-yoo/"
+  },
+  "dblp:38/10291": {
+    "aff": "苏黎世联邦理工学院（ETH Zürich）",
+    "country": "CH",
+    "url": "https://ee.ethz.ch/the-department/faculty/professors/person-detail.tjang.html"
+  },
+  "dblp:94/9428": {
+    "aff": "首尔大学",
+    "country": "KR",
+    "url": "https://ece.snu.ac.kr/en/research-faculty/faculty/fulltime?md=view&profid=p894"
+  },
+  "orcid:0000-0002-4564-7938": {
+    "aff": "韩国科学技术院（KAIST）",
+    "country": "KR",
+    "url": "https://pure.kaist.ac.kr/en/persons/hyun-sik-kim/"
+  },
+  "orcid:0000-0002-6661-4879": {
+    "aff": "韩国科学技术院（KAIST）",
+    "country": "KR",
+    "url": "https://pure.kaist.ac.kr/en/persons/hoi-jun-yoo/"
+  },
+  "orcid:0000-0002-6947-7785": {
+    "aff": "韩国科学技术院（KAIST）",
+    "country": "KR",
+    "url": "https://pure.kaist.ac.kr/en/persons/seung-tak-ryu/"
+  }
+}

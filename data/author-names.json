@@ -1,0 +1,446 @@
+{
+  "asOf": "2026-12-08",
+  "count": 88,
+  "names": {
+    "dblp:01/6021": {
+      "nameZh": "蔡明哲",
+      "url": "https://www.wikidata.org/wiki/Q122318535",
+      "source": "Wikidata 中文姓名标签，按同一人的 P27 记录辅助核对（zh）"
+    },
+    "dblp:03/711": {
+      "nameZh": "楊佳玲",
+      "url": "https://www.wikidata.org/wiki/Q102357097",
+      "source": "Wikidata 中文姓名标签，按同一人的 P27 记录辅助核对（zh）"
+    },
+    "dblp:04/1410": {
+      "nameZh": "洪士灝",
+      "url": "https://www.wikidata.org/wiki/Q121493624",
+      "source": "Wikidata 中文原名 P1559（zh-tw）"
+    },
+    "dblp:04/4498-3": {
+      "nameZh": "陈俊洁",
+      "url": "https://www.wikidata.org/wiki/Q130806134",
+      "source": "Wikidata 中文原名 P1559（zh）"
+    },
+    "dblp:07/256-1": {
+      "nameZh": "郑南宁",
+      "url": "https://www.wikidata.org/wiki/Q9096080",
+      "source": "Wikidata 中文姓名标签，按同一人的 P27 记录辅助核对（zh）"
+    },
+    "dblp:08/8179-1": {
+      "nameZh": "蒋炎岩",
+      "url": "https://www.wikidata.org/wiki/Q130811495",
+      "source": "Wikidata 中文姓名标签与同一 DBLP 作者的原文署名一致（zh）"
+    },
+    "dblp:10/10313": {
+      "nameZh": "朱松纯",
+      "url": "https://www.wikidata.org/wiki/Q47670911",
+      "source": "Wikidata 中文姓名标签，按同一人的 P27 记录辅助核对（zh）"
+    },
+    "dblp:118/5569-1": {
+      "nameZh": "陈惠祥",
+      "url": "https://www.wikidata.org/wiki/Q64996029",
+      "source": "Wikidata 中文姓名标签，按同一人的 P27 记录辅助核对（zh）"
+    },
+    "dblp:13/2622": {
+      "nameZh": "江介宏",
+      "url": "https://www.wikidata.org/wiki/Q89172181",
+      "source": "Wikidata 中文原名 P1559（zh-tw）"
+    },
+    "dblp:148/4759": {
+      "nameZh": "羅中泉",
+      "url": "https://www.wikidata.org/wiki/Q41046678",
+      "source": "Wikidata 中文原名 P1559（zh-tw）"
+    },
+    "dblp:181/2667-8": {
+      "nameZh": "唐剑",
+      "url": "https://www.wikidata.org/wiki/Q102309792",
+      "source": "Wikidata 中文原名 P1559（zh-cn）"
+    },
+    "dblp:181/2765-1": {
+      "nameZh": "须成忠",
+      "url": "https://www.wikidata.org/wiki/Q29342558",
+      "source": "Wikidata 中文原名 P1559（zh-hans）"
+    },
+    "dblp:23/6324": {
+      "nameZh": "孙凝晖",
+      "url": "https://www.wikidata.org/wiki/Q83818850",
+      "source": "Wikidata 中文姓名标签与同一 DBLP 作者的原文署名一致（zh）"
+    },
+    "dblp:25/6209": {
+      "nameZh": "吕金虎",
+      "url": "https://www.wikidata.org/wiki/Q29387321",
+      "source": "Wikidata 中文姓名标签与同一 DBLP 作者的原文署名一致（zh）"
+    },
+    "dblp:29/1336": {
+      "nameZh": "盧志遠",
+      "url": "https://www.wikidata.org/wiki/Q9320505",
+      "source": "Wikidata 中文姓名标签，按同一人的 P27 记录辅助核对（zh）"
+    },
+    "dblp:30/545": {
+      "nameZh": "陈关荣",
+      "url": "https://www.wikidata.org/wiki/Q5090766",
+      "source": "Wikidata 中文姓名标签与同一 DBLP 作者的原文署名一致（zh）"
+    },
+    "dblp:31/1943": {
+      "nameZh": "方偉騏",
+      "url": "https://www.wikidata.org/wiki/Q7959877",
+      "source": "Wikidata 中文姓名标签，按同一人的 P27 记录辅助核对（zh）"
+    },
+    "dblp:37/5372-1": {
+      "nameZh": "李晓维",
+      "url": "https://www.wikidata.org/wiki/Q16239997",
+      "source": "Wikidata 中文姓名标签与同一 DBLP 作者的原文署名一致（zh）"
+    },
+    "dblp:45/6569-2": {
+      "nameZh": "刘新旺",
+      "url": "https://www.wikidata.org/wiki/Q92077223",
+      "source": "Wikidata 中文姓名标签与同一 DBLP 作者的原文署名一致（zh）"
+    },
+    "dblp:47/3944-2": {
+      "nameZh": "徐迅",
+      "url": "https://www.wikidata.org/wiki/Q125510697",
+      "source": "Wikidata 中文原名 P1559（zh-cn）"
+    },
+    "dblp:48/474": {
+      "nameZh": "陈云霁",
+      "url": "https://www.wikidata.org/wiki/Q133622507",
+      "source": "Wikidata 中文原名 P1559（zh-hans）"
+    },
+    "dblp:52/4150-3": {
+      "nameZh": "陈虹",
+      "url": "https://www.wikidata.org/wiki/Q60909678",
+      "source": "Wikidata 中文姓名标签，按同一人的 P27 记录辅助核对（zh）"
+    },
+    "dblp:74/1000": {
+      "nameZh": "吳誠文",
+      "url": "https://www.wikidata.org/wiki/Q75458635",
+      "source": "Wikidata 中文姓名标签，按同一人的 P27 记录辅助核对（zh）"
+    },
+    "dblp:74/2828": {
+      "nameZh": "段书凯",
+      "url": "https://www.wikidata.org/wiki/Q51362186",
+      "source": "Wikidata 中文姓名标签，按同一人的 P27 记录辅助核对（zh）"
+    },
+    "dblp:75/3756": {
+      "nameZh": "杨超伟",
+      "url": "https://www.wikidata.org/wiki/Q56672576",
+      "source": "Wikidata 中文原名 P1559（zh-hans）"
+    },
+    "dblp:77/7902-4": {
+      "nameZh": "张统一",
+      "url": "https://www.wikidata.org/wiki/Q9137218",
+      "source": "Wikidata 中文姓名标签，按同一人的 P27 记录辅助核对（zh）；DBLP 的 PID 与 ORCID 关联 77/7902-4"
+    },
+    "dblp:87/254": {
+      "nameZh": "方滨兴",
+      "url": "https://www.wikidata.org/wiki/Q1059181",
+      "source": "Wikidata 中文姓名标签，按同一人的 P27 记录辅助核对（zh）；DBLP 的 PID 与 ORCID 关联 87/254"
+    },
+    "dblp:90/4693-13": {
+      "nameZh": "王鹏飞",
+      "url": "https://www.wikidata.org/wiki/Q131013447",
+      "source": "Wikidata 中文原名 P1559（zh）"
+    },
+    "dblp:97/3791-1": {
+      "nameZh": "鞠雷",
+      "url": "https://www.wikidata.org/wiki/Q102520733",
+      "source": "Wikidata 中文原名 P1559（zh）"
+    },
+    "dblp:98/6552": {
+      "nameZh": "楊家驤",
+      "url": "https://ee.ntu.edu.tw/article/teacher.person/jobSN/1/navSN/356/webSN/376/teacherSN/172",
+      "source": "國立臺灣大學電機工程學系 · 楊家驤 Yang, Chia-Hsiang"
+    },
+    "dblp:c/MingSyanChen": {
+      "nameZh": "陳銘憲",
+      "url": "https://www.wikidata.org/wiki/Q59194085",
+      "source": "Wikidata 中文姓名标签与同一 DBLP 作者的原文署名一致（zh）"
+    },
+    "dblp:g/GuangRGao": {
+      "nameZh": "高光荣",
+      "url": "https://www.wikidata.org/wiki/Q5613601",
+      "source": "Wikidata 中文原名 P1559（zh-cn）"
+    },
+    "dblp:h/BingshengHe": {
+      "nameZh": "何丙胜",
+      "url": "https://www.wikidata.org/wiki/Q130813343",
+      "source": "Wikidata 中文原名 P1559（zh）"
+    },
+    "dblp:k/HTKung": {
+      "nameZh": "孔祥重",
+      "url": "https://www.wikidata.org/wiki/Q5628592",
+      "source": "Wikidata 中文姓名标签与同一 DBLP 作者的原文署名一致（zh）"
+    },
+    "dblp:l/HofungLeung": {
+      "nameZh": "梁浩鋒",
+      "url": "https://www.wikidata.org/wiki/Q57494671",
+      "source": "Wikidata 中文姓名标签与同一 DBLP 作者的原文署名一致（zh）"
+    },
+    "dblp:l/XiangYangLi": {
+      "nameZh": "李向阳",
+      "url": "https://www.wikidata.org/wiki/Q102079629",
+      "source": "Wikidata 中文姓名标签与同一 DBLP 作者的原文署名一致（zh）"
+    },
+    "dblp:t/ShangHuaTeng": {
+      "nameZh": "滕尚华",
+      "url": "https://www.wikidata.org/wiki/Q92663",
+      "source": "Wikidata 中文姓名标签，按同一人的 P27 记录辅助核对（zh）"
+    },
+    "orcid:0000-0002-4281-1018": {
+      "nameZh": "陈文光",
+      "url": "https://www.wikidata.org/wiki/Q130851740",
+      "source": "Wikidata 中文原名 P1559（zh）"
+    },
+    "orcid:0000-0003-0091-5027": {
+      "nameZh": "楊佳玲",
+      "url": "https://www.wikidata.org/wiki/Q102357097",
+      "source": "Wikidata 中文姓名标签，按同一人的 P27 记录辅助核对（zh）"
+    },
+    "orcid:0000-0003-0551-1208": {
+      "nameZh": "孔静",
+      "url": "https://www.wikidata.org/wiki/Q85542154",
+      "source": "Wikidata 中文原名 P1559（zh-cn）"
+    },
+    "orcid:0000-0003-1159-0918": {
+      "nameZh": "宋海越",
+      "url": "https://www.wikidata.org/wiki/Q130991843",
+      "source": "Wikidata 中文原名 P1559（zh）"
+    },
+    "dblp:00/5908": {
+      "nameZh": "陳科宏",
+      "url": "https://iece.dee.nycu.edu.tw/teachers.php?locale=tw&pa=getItem&teacher_id=143",
+      "source": "國立陽明交通大學電機工程研究所教師介紹"
+    },
+    "dblp:15/2486": {
+      "nameZh": "刘勇攀",
+      "url": "https://web.ee.tsinghua.edu.cn/liuyongpan/zh_CN/index/2161/list/index.htm",
+      "source": "清华大学电子工程系教师主页"
+    },
+    "dblp:175/6569": {
+      "nameZh": "陈廷欢",
+      "url": "https://sse.cuhk.edu.cn/faculty/chentinghuan",
+      "source": "香港中文大学（深圳）理工学院中英文教师目录"
+    },
+    "dblp:222/5389": {
+      "nameZh": "潘东方",
+      "url": "https://faculty.ustc.edu.cn/pandongfang/zh_CN/index.htm",
+      "source": "中国科学技术大学微电子学院教师主页"
+    },
+    "dblp:44/11216": {
+      "nameZh": "杜子东",
+      "url": "https://www.ict.ac.cn/sourcedb/cn/jssrck/201810/t20181029_5151252.html",
+      "source": "中国科学院计算技术研究所研究员目录"
+    },
+    "dblp:89/6934": {
+      "nameZh": "張孟凡",
+      "url": "https://eniac.ee.nthu.edu.tw/team.html",
+      "source": "國立清華大學 ENIAC 團隊中英對照教師介紹"
+    },
+    "orcid:0000-0002-7514-0767": {
+      "nameZh": "王润声",
+      "url": "https://www.ai.pku.edu.cn/info/1137/1229.htm",
+      "source": "北京大学人工智能研究院教师主页"
+    },
+    "orcid:0000-0003-2421-353X": {
+      "nameZh": "杨华中",
+      "url": "https://web.ee.tsinghua.edu.cn/yanghuazhong/zh_CN/index.htm",
+      "source": "清华大学电子工程系教师主页"
+    },
+    "dblp:370/8475": {
+      "nameZh": "栾耀晖",
+      "url": "https://admission.pku.edu.cn/docs/20231101155544873752.pdf#page=50",
+      "source": "北京大学集成电路专业直博名单，对照沈林晓公开的中英文学生署名"
+    },
+    "orcid:0000-0002-2119-0451": {
+      "nameZh": "钟毅",
+      "url": "https://ic.pku.edu.cn/szdw/zzjs/jcdlsjx1/zy/index.htm",
+      "source": "北京大学集成电路学院 · 钟毅教师主页与本人 PAICORE 英文论文"
+    },
+    "orcid:0000-0002-9228-5466": {
+      "nameZh": "仲易",
+      "url": "https://sunlab.ee.tsinghua.edu.cn/zh/post/master_recruitment/",
+      "source": "清华大学孙楠实验室中英文招募公告，与 Yi Zhong 的模拟电路论文及 ORCID 任职记录相符"
+    },
+    "dblp:116/7660": {
+      "nameZh": "耿浩",
+      "url": "https://sist.shanghaitech.edu.cn/genghao_en/main.htm",
+      "source": "上海科技大学教师主页"
+    },
+    "dblp:161/0248": {
+      "nameZh": "涂鋒斌",
+      "url": "https://researchportal.hkust.edu.hk/en/persons/fengbin-tu/",
+      "source": "香港科技大學教师主页"
+    },
+    "dblp:23/8030": {
+      "nameZh": "景乃锋",
+      "url": "https://icisee.sjtu.edu.cn/jiaoshiml/jingnaifeng.html",
+      "source": "上海交通大学教师主页"
+    },
+    "dblp:72/11307": {
+      "nameZh": "贾海昆",
+      "url": "https://icas.tsinghua-sz.edu.cn/WebPeople/Detail/155",
+      "source": "清华大学教师主页"
+    },
+    "dblp:79/6099": {
+      "nameZh": "严昌浩",
+      "url": "https://faculty.fudan.edu.cn/yanchanghao/zh_CN/jsxx/145451/jsxx/jsxx.htm",
+      "source": "复旦大学教师主页"
+    },
+    "orcid:0000-0002-4097-5123": {
+      "nameZh": "谭志超",
+      "url": "https://mypage.zju.edu.cn/zctan",
+      "source": "浙江大学教师主页"
+    },
+    "dblp:272/6153": {
+      "nameZh": "崔佳佳",
+      "url": "https://ic.pku.edu.cn/xwdt/e7a3484f1ca7483897655943f0e68fc1.htm",
+      "source": "北京大学集成电路学院的 ISSCC 获奖作者名单，与对应论文英文署名核对"
+    },
+    "dblp:296/0833": {
+      "nameZh": "叶思源",
+      "url": "https://ic.pku.edu.cn/xwdt/e7a3484f1ca7483897655943f0e68fc1.htm",
+      "source": "北京大学集成电路学院的 ISSCC 获奖作者名单，与对应论文英文署名核对"
+    },
+    "orcid:0009-0006-9132-4570": {
+      "nameZh": "叶思源",
+      "url": "https://ic.pku.edu.cn/xwdt/e7a3484f1ca7483897655943f0e68fc1.htm",
+      "source": "北京大学集成电路学院的 ISSCC 获奖作者名单，与对应论文英文署名核对"
+    },
+    "orcid:0009-0007-4110-2467": {
+      "nameZh": "崔佳佳",
+      "url": "https://ic.pku.edu.cn/xwdt/e7a3484f1ca7483897655943f0e68fc1.htm",
+      "source": "北京大学集成电路学院的 ISSCC 获奖作者名单，与对应论文英文署名核对"
+    },
+    "dblp:05/853": {
+      "nameZh": "卓成",
+      "url": "https://person.zju.edu.cn/person/chengzhuo",
+      "source": "浙江大学 · 卓成教师主页"
+    },
+    "dblp:15/4830-2": {
+      "nameZh": "路延",
+      "url": "https://web.ee.tsinghua.edu.cn/luyan/zh_CN/index/10525/list/index.htm",
+      "source": "清华大学电子工程系 · 路延教师主页（列明澳门大学与清华大学任职时间）"
+    },
+    "dblp:17/5023-1": {
+      "nameZh": "孙楠",
+      "url": "https://web.ee.tsinghua.edu.cn/sunnan/zh_CN/index.htm",
+      "source": "清华大学电子工程系 · Nan Sun 教师主页"
+    },
+    "dblp:172/1912": {
+      "nameZh": "唐希源",
+      "url": "https://ic.pku.edu.cn/szdw/zzjs/jcdlsjx1/txy/index.htm",
+      "source": "北京大学集成电路学院 · 唐希源教师主页，与英文版 Xiyuan Tang 同列联系地址及经历"
+    },
+    "dblp:198/5785": {
+      "nameZh": "陈荣梅",
+      "url": "https://cbic.pku.edu.cn/kyjz/rcdw.htm",
+      "source": "北京大学碳基集成电路研究中心 · 教师队伍"
+    },
+    "dblp:208/3071": {
+      "nameZh": "沈林晓",
+      "url": "https://ic.pku.edu.cn/en/Faculty/Facultys/IntegratedCircuitDesign/ShenLinxiao/index.htm",
+      "source": "北京大学集成电路学院 · Shen, Linxiao 教师主页"
+    },
+    "dblp:241/8543": {
+      "nameZh": "唐建石",
+      "url": "https://www.sic.tsinghua.edu.cn/info/1015/1798.htm",
+      "source": "清华大学集成电路学院 · 唐建石 Jianshi Tang"
+    },
+    "dblp:28/4556-1": {
+      "nameZh": "余備",
+      "url": "https://www3.erg.cuhk.edu.hk/erg/FacultyMembers/ByName",
+      "source": "香港中文大學工程學院 · Faculty Members"
+    },
+    "dblp:31/6230-1": {
+      "nameZh": "程林",
+      "url": "https://sme.ustc.edu.cn/2022/0601/c30996a556909/page.htm",
+      "source": "中国科学技术大学集成电路学院 · 程林教师主页，电源管理与模拟电路"
+    },
+    "dblp:375/2289-1": {
+      "nameZh": "揭路",
+      "url": "https://www.sic.tsinghua.edu.cn/info/1014/1813.htm",
+      "source": "清华大学集成电路学院 · 揭路教师主页"
+    },
+    "dblp:438/5812": {
+      "nameZh": "彭练矛",
+      "url": "https://cbic.pku.edu.cn/kyjz/rcdw.htm",
+      "source": "北京大学碳基集成电路研究中心 · 教师队伍"
+    },
+    "dblp:48/7723": {
+      "nameZh": "朱樟明",
+      "url": "https://www.xidian.edu.cn/info/1020/27149.htm",
+      "source": "西安电子科技大学 · 朱樟明教授"
+    },
+    "dblp:53/2969-1": {
+      "nameZh": "周学海",
+      "url": "https://sse.ustc.edu.cn/2020/0326/c19871a626033/page.htm",
+      "source": "中国科学技术大学软件学院 · 周学海教师主页及 WooKong 论文"
+    },
+    "dblp:58/5423-1": {
+      "nameZh": "殷俊",
+      "url": "https://reg.um.edu.mo/download/um-academic-calendar/12a-sl-ime.pdf#page=2",
+      "source": "澳門大學 · 微電子研究院中英文教職員名錄"
+    },
+    "dblp:62/6404": {
+      "nameZh": "冼世榮",
+      "url": "https://reg.um.edu.mo/download/um-academic-calendar/12a-sl-ime.pdf#page=1",
+      "source": "澳門大學 · 微電子研究院中英文教職員名錄"
+    },
+    "dblp:63/4181": {
+      "nameZh": "何宗易",
+      "url": "https://www3.erg.cuhk.edu.hk/erg/FacultyMembers/ByName",
+      "source": "香港中文大學工程學院 · Faculty Members"
+    },
+    "dblp:66/6802-1": {
+      "nameZh": "王志华",
+      "url": "https://icas.tsinghua-sz.edu.cn/WebPeople/Detail/1",
+      "source": "清华大学集成电路与系统研究组 · 王志华教师主页与英文署名论文清单"
+    },
+    "dblp:81/6224": {
+      "nameZh": "麥沛然",
+      "url": "https://ime.um.edu.mo/people/pimak/",
+      "source": "澳門大學 · 模擬與混合信號集成電路全國重點實驗室教师主页"
+    },
+    "dblp:82/3167-1": {
+      "nameZh": "諸嫣",
+      "url": "https://reg.um.edu.mo/download/um-academic-calendar/12a-sl-ime.pdf#page=2",
+      "source": "澳門大學 · 微電子研究院中英文教職員名錄"
+    },
+    "dblp:87/4252": {
+      "nameZh": "陳知行",
+      "url": "https://ime.um.edu.mo/people/ivorchan/",
+      "source": "澳門大學 · 模擬與混合信號集成電路全國重點實驗室教师主页"
+    },
+    "dblp:94/9850": {
+      "nameZh": "叶乐",
+      "url": "https://ic.pku.edu.cn/szdw/zzjs/jcdlsjx1/yl/",
+      "source": "北京大学集成电路学院 · 叶乐教师主页"
+    },
+    "dblp:98/3428": {
+      "nameZh": "尹首一",
+      "url": "https://www.sic.tsinghua.edu.cn/info/1040/1567.htm",
+      "source": "清华大学集成电路学院 · 尹首一教师主页"
+    },
+    "dblp:98/8892": {
+      "nameZh": "林亦波",
+      "url": "https://ceca.pku.edu.cn/people/faculty/lyb/index.htm",
+      "source": "北京大学高能效计算与应用中心 · 林亦波 Yibo Lin"
+    },
+    "dblp:m/RuiPauloMartins": {
+      "nameZh": "馬許願",
+      "url": "https://reg.um.edu.mo/download/um-academic-calendar/12a-sl-ime.pdf#page=1",
+      "source": "澳門大學 · 微電子研究院中英文教職員名錄"
+    },
+    "orcid:0000-0001-7220-0464": {
+      "nameZh": "張明磊",
+      "url": "https://reg.um.edu.mo/download/um-academic-calendar/12a-sl-ime.pdf#page=2",
+      "source": "澳門大學 · 微電子研究院中英文教職員名錄"
+    },
+    "orcid:0000-0003-0497-194X": {
+      "nameZh": "黃沫",
+      "url": "https://reg.um.edu.mo/download/um-academic-calendar/12a-sl-ime.pdf#page=2",
+      "source": "澳門大學 · 微電子研究院中英文教職員名錄"
+    }
+  }
+}

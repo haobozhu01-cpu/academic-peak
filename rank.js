@@ -97,12 +97,16 @@
     }
   }
   const escaped = value => String(value ?? '').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
-  function sourceLink(url,text) {
+  function publicSource(url) {
     try {
       const target=new URL(url);
-      if (['https:','http:'].includes(target.protocol)) return '<a target="_blank" rel="noopener noreferrer" href="'+escaped(target.href)+'">'+escaped(text)+'</a>';
+      if (['https:','http:'].includes(target.protocol)) return target.href;
     } catch {}
-    return escaped(text);
+    return '';
+  }
+  function sourceLink(url,text) {
+    const target=publicSource(url);
+    return target ? '<a target="_blank" rel="noopener noreferrer" href="'+escaped(target)+'">'+escaped(text)+'</a>' : escaped(text);
   }
   function selectedScope() {
     return {region,field:active,topic:axes.some(axis=>axis.id===active)?$('topic').value:'',
@@ -144,7 +148,17 @@
   }
   function showRanks(result) {
     showModel(result.model);
-    rankRows=Array.isArray(result.rows)?result.rows.slice(0,100):[];
+    rankRows=(Array.isArray(result.rows)?result.rows.slice(0,100):[]).map(author=>{
+      const source=publicSource(author.nameSource);
+      const raw=String(author.name || '');
+      const byline=String(author.authorId || '').startsWith('dblp:') ? raw.replace(/\s+0\d{3}$/u,'') : raw;
+      const nameZh=source && typeof author.nameZh==='string' ? author.nameZh.trim() : '';
+      const affiliation=String(author.affiliation || '').trim();
+      const scholarSearch=new URL('https://scholar.google.com/citations');
+      scholarSearch.searchParams.set('view_op','search_authors');
+      scholarSearch.searchParams.set('mauthors',byline);
+      return {...author,byline,nameZh,nameSource:source,affiliation,scholarSearch:scholarSearch.href};
+    });
     const stats=['符合条件 '+format(result.eligible)+' 位学者','赛道文献 '+format(result.totalWorks)+' 篇'];
     if (result.asOf) stats.unshift('数据截至 '+result.asOf);
     if (rankRows.length) stats.push('显示前 '+format(rankRows.length)+' 位');
@@ -156,7 +170,7 @@
     const start=rankPage*rankPageSize;
     const query=$('rank-search').value.trim().normalize('NFKC').toLowerCase();
     const matches=rankRows.map((author,index)=>({author,index})).filter(({author})=>
-      !query || [author.name,author.affiliation,author.authorId].some(value=>String(value || '').normalize('NFKC').toLowerCase().includes(query)));
+      !query || [author.nameZh,author.byline,author.name,author.affiliation,author.authorId].some(value=>String(value || '').normalize('NFKC').toLowerCase().includes(query)));
     const shown=matches.slice(start,start+rankPageSize);
     $('rank-search-status').textContent=query?'匹配 '+format(matches.length)+' 位':'';
     $('rank-pages').hidden=matches.length<=rankPageSize;
@@ -166,9 +180,13 @@
     const ratingFmt=new Intl.NumberFormat('zh-CN',{maximumFractionDigits:2});
     $('rank-rows').innerHTML=shown.map(({author,index:i})=>{
       const count=Number.isSafeInteger(author.works)?format(author.works):'—';
+      const name=author.nameZh && author.nameZh!==author.byline
+        ? escaped(author.nameZh)+' <span class="byline">（'+escaped(author.byline)+'）</span>' : escaped(author.byline);
+      const organization=author.affiliation ? escaped(author.affiliation) :
+        '机构未记录 · '+sourceLink(author.scholarSearch,'Google Scholar 查单位 ↗');
       return '<tr><td>'+escaped(author.rank)+'</td><td><button class="author-btn" type="button" data-person="'+i+
-        '" aria-expanded="false" aria-controls="person-'+i+'">'+escaped(author.name)+' <span aria-hidden="true">⌄</span></button>'+
-        '<small>'+escaped(author.affiliation||'机构未记录')+'</small></td><td>'+escaped(Number.isFinite(author.rating)?ratingFmt.format(author.rating):'—')+
+        '" aria-expanded="false" aria-controls="person-'+i+'">'+name+' <span aria-hidden="true">⌄</span></button>'+
+        '<small class="'+(author.affiliation?'':'missing-institution')+'">'+organization+'</small></td><td>'+escaped(Number.isFinite(author.rating)?ratingFmt.format(author.rating):'—')+
         '</td><td>'+count+'</td></tr><tr id="person-'+i+'" class="person-detail" hidden><td colspan="4"></td></tr>';
     }).join('');
   }
@@ -204,7 +222,16 @@
     const i=Number(button.dataset.person), author=rankRows[i],row=$('person-'+i);if(!author||!row)return;
     const open=row.hidden;row.hidden=!open;button.setAttribute('aria-expanded',String(open));if(!open)return;
     const papers=Array.isArray(author.papers)?author.papers:[];
-    row.firstElementChild.innerHTML='<p>'+sourceLink(author.url,'作者来源 ↗')+(author.authorId?' · '+escaped(author.authorId):'')+'</p>'+
+    const institutionLinks=[];
+    if (author.affiliation && publicSource(author.affiliationUrl)) institutionLinks.push(sourceLink(author.affiliationUrl,'单位来源 ↗'));
+    const scholarProfile=publicSource(author.scholarUrl);
+    if (scholarProfile && !author.scholarAffiliation) institutionLinks.push(sourceLink(scholarProfile,'Google Scholar 主页 ↗'));
+    const scholarNote=scholarProfile && author.scholarAffiliation
+      ? '<p>Google Scholar 自述单位　'+escaped(author.scholarAffiliation)+' · '+sourceLink(scholarProfile,'Google Scholar 主页 ↗')+'</p>' : '';
+    row.firstElementChild.innerHTML='<p>书目原始署名　'+escaped(author.name)+'</p>'+
+      (author.nameZh?'<p>'+sourceLink(author.nameSource,'中文姓名来源 ↗')+'</p>':'')+
+      (institutionLinks.length?'<p>'+institutionLinks.join(' · ')+'</p>':'')+scholarNote+
+      '<p>'+sourceLink(author.url,'作者来源 ↗')+(author.authorId?' · '+escaped(author.authorId):'')+'</p>'+
       '<strong>代表论文</strong>'+(papers.length?'<ul>'+papers.map(p=>'<li>'+sourceLink(p.url,p.title)+'</li>').join('')+'</ul>':'<p>本次结果未附代表论文。</p>');
   });
   function renderDtcoPapers() {
@@ -290,6 +317,13 @@
     });
   }
   for (const id of ['topic','first','second']) $(id).addEventListener('change',updateBoard);
-  document.querySelector('.regions').addEventListener('click',event=>{const item=event.target.closest('[data-region]');if(item){region=item.dataset.region;updateBoard();}});
+  const regionPicker=document.querySelector('.regions');
+  const mobileFields=window.matchMedia('(max-width:640px)');
+  function positionRegionPicker() {
+    const boardTypes=mobileFields.matches ? 'mobile-board-types' : 'board-types';
+    $(boardTypes).after(regionPicker);
+  }
+  positionRegionPicker();mobileFields.addEventListener('change',positionRegionPicker);
+  regionPicker.addEventListener('click',event=>{const item=event.target.closest('[data-region]');if(item){region=item.dataset.region;updateBoard();}});
   initFields();showStats();
 })();

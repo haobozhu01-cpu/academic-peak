@@ -1,0 +1,226 @@
+{
+  "accessLimits": [],
+  "asOf": "2026-12-08",
+  "considered": 100,
+  "missingAffiliations": [],
+  "profiles": {
+    "dblp:00/5908": {
+      "affiliationOnScholar": "Chair Professor and Director of Power Electronics Center",
+      "checkedAt": "2026-12-08",
+      "nameOnScholar": "Ke-Horng Chen",
+      "scholarUrl": "https://scholar.google.com/citations?user=OukVr38AAAAJ",
+      "sourceUrl": "https://powericlab.web.nycu.edu.tw/about/"
+    },
+    "dblp:07/6841": {
+      "affiliationOnScholar": "Professor for Electronic Design Automation, Technical University of Munich",
+      "checkedAt": "2026-12-08",
+      "matchedPaper": "Columba 2.0: A co-layout synthesis tool for continuous-flow microfluidic biochips",
+      "nameOnScholar": "Ulf Schlichtmann",
+      "scholarUrl": "https://scholar.google.com/citations?user=FfYm0ggAAAAJ",
+      "sourceUrl": "https://www.wikidata.org/entity/Q60814161"
+    },
+    "dblp:09/5632": {
+      "affiliationOnScholar": "University College Dublin (UCD)",
+      "checkedAt": "2026-12-08",
+      "nameOnScholar": "Robert Bogdan Staszewski",
+      "scholarUrl": "https://scholar.google.com/citations?user=1oZi4B8AAAAJ",
+      "sourceUrl": "https://www.wikidata.org/entity/Q57915373"
+    },
+    "dblp:15/2486": {
+      "affiliationOnScholar": "Professor @ Tsinghua University",
+      "checkedAt": "2026-12-08",
+      "matchedPaper": "GraphH: A processing-in-memory architecture for large-scale graph processing",
+      "nameOnScholar": "Yongpan Liu",
+      "scholarUrl": "https://scholar.google.com/citations?user=zZ1QL4YAAAAJ",
+      "sourceUrl": "https://scholar.google.com/citations?user=zZ1QL4YAAAAJ"
+    },
+    "dblp:161/0248": {
+      "affiliationOnScholar": "Assistant Professor at HKUST",
+      "checkedAt": "2026-12-08",
+      "matchedPaper": "A high energy efficient reconfigurable hybrid neural network processor for deep learning applications",
+      "nameOnScholar": "Fengbin Tu",
+      "scholarUrl": "https://scholar.google.com/citations?user=whszODQAAAAJ",
+      "sourceUrl": "https://www.wikidata.org/entity/Q130938058"
+    },
+    "dblp:17/5023-1": {
+      "affiliationOnScholar": "Professor, Tsinghua University",
+      "checkedAt": "2026-12-08",
+      "matchedPaper": "A 13.5-ENOB, 107-μW noise-shaping SAR ADC with PVT-robust closed-loop dynamic amplifier",
+      "nameOnScholar": "Nan Sun (孙楠)",
+      "scholarUrl": "https://scholar.google.com/citations?user=dtUMGuMAAAAJ",
+      "sourceUrl": "https://www.wikidata.org/entity/Q130845192"
+    },
+    "dblp:172/1912": {
+      "affiliationOnScholar": "Peking University",
+      "checkedAt": "2026-12-08",
+      "matchedPaper": "A 13.5-ENOB, 107-μW noise-shaping SAR ADC with PVT-robust closed-loop dynamic amplifier",
+      "nameOnScholar": "Xiyuan Tang",
+      "scholarUrl": "https://scholar.google.com/citations?user=jRelNbQAAAAJ",
+      "sourceUrl": "https://scholar.google.com/citations?user=dtUMGuMAAAAJ"
+    },
+    "dblp:175/6569": {
+      "affiliationOnScholar": "The Chinese University of Hong Kong, Shenzhen",
+      "checkedAt": "2026-12-08",
+      "matchedPaper": "Correlated multi-objective multi-fidelity optimization for HLS directives design",
+      "nameOnScholar": "Tinghuan Chen",
+      "scholarUrl": "https://scholar.google.com/citations?user=gZcc-RQAAAAJ",
+      "sourceUrl": "https://scholar.google.com/citations?user=gZcc-RQAAAAJ"
+    },
+    "dblp:208/3071": {
+      "affiliationOnScholar": "Peking University",
+      "checkedAt": "2026-12-08",
+      "matchedPaper": "A 13.5-ENOB, 107-μW noise-shaping SAR ADC with PVT-robust closed-loop dynamic amplifier",
+      "nameOnScholar": "Linxiao Shen（沈林晓）",
+      "scholarUrl": "https://scholar.google.com/citations?user=cEnf-bsAAAAJ",
+      "sourceUrl": "https://scholar.google.com/citations?user=dtUMGuMAAAAJ"
+    },
+    "dblp:244/7623": {
+      "affiliationOnScholar": "Korea Advanced Institute of Science and Technology (KAIST)",
+      "checkedAt": "2026-12-08",
+      "matchedPaper": "7.4 GANPU: A 135TFLOPS/W multi-DNN training processor for GANs with speculative dual-sparsity exploitation",
+      "nameOnScholar": "Dongseok Im",
+      "scholarUrl": "https://scholar.google.com/citations?user=7qThsfUAAAAJ",
+      "sourceUrl": "https://dsim174.github.io/"
+    },
+    "dblp:37/5372-1": {
+      "affiliationOnScholar": "Institute of Computing Technology, Chinese Academy of Sciences",
+      "checkedAt": "2026-12-08",
+      "matchedPaper": "Flexflow: A flexible dataflow accelerator architecture for convolutional neural networks",
+      "nameOnScholar": "Xiaowei Li (李晓维)",
+      "scholarUrl": "https://scholar.google.com/citations?user=meHMisYAAAAJ",
+      "sourceUrl": "https://www.wikidata.org/entity/Q130809040"
+    },
+    "dblp:375/2289-1": {
+      "affiliationOnScholar": "Tsinghua University",
+      "checkedAt": "2026-12-08",
+      "matchedPaper": "A 0.004-mm2 200-MS/s Pipelined SAR ADC With kT/C Noise Cancellation and Robust Ring-Amp",
+      "nameOnScholar": "Lu Jie",
+      "scholarUrl": "https://scholar.google.com/citations?user=W25-VXUAAAAJ",
+      "sourceUrl": "https://scholar.google.com/citations?user=dtUMGuMAAAAJ"
+    },
+    "dblp:43/4685-1": {
+      "affiliationOnScholar": "Associate Professor, Tsinghua University",
+      "checkedAt": "2026-12-08",
+      "matchedPaper": "Towards pervasive and user satisfactory cnn across gpu microarchitectures",
+      "nameOnScholar": "Yang HU",
+      "scholarUrl": "https://scholar.google.com/citations?user=2W3uYmQAAAAJ",
+      "sourceUrl": "https://www.wikidata.org/entity/Q130938060"
+    },
+    "dblp:44/11216": {
+      "affiliationOnScholar": "Institute of Computing Technology, Chinese Academy of Sciences (ICT, CAS)",
+      "checkedAt": "2026-12-08",
+      "matchedPaper": "Codev: Empowering llms with hdl generation through multi-level summarization",
+      "nameOnScholar": "Zidong Du (杜子东)",
+      "scholarUrl": "https://scholar.google.com/citations?user=8N9ym9YAAAAJ",
+      "sourceUrl": "https://zidongdu.github.io/"
+    },
+    "dblp:49/10052-1": {
+      "affiliationOnScholar": "Institute of Computing Technology, Chinese Academy of Sciences",
+      "checkedAt": "2026-12-08",
+      "matchedPaper": "Codev: Empowering llms with hdl generation through multi-level summarization",
+      "nameOnScholar": "Xing Hu",
+      "scholarUrl": "https://scholar.google.com/citations?user=Hc3iRxUAAAAJ",
+      "sourceUrl": "https://www.wikidata.org/entity/Q130934791"
+    },
+    "dblp:63/4181": {
+      "affiliationOnScholar": "Chinese University of Hong Kong",
+      "checkedAt": "2026-12-08",
+      "nameOnScholar": "Tsung-Yi Ho",
+      "scholarUrl": "https://scholar.google.com/citations?user=TRDUYkAAAAAJ",
+      "sourceUrl": "https://www.wikidata.org/entity/Q89138584"
+    },
+    "dblp:89/6934": {
+      "affiliationOnScholar": "National Tsing Hua University, Taiwan & TSMC",
+      "checkedAt": "2026-12-08",
+      "matchedPaper": "A 65nm 1Mb nonvolatile computing-in-memory ReRAM macro with sub-16ns multiply-and-accumulate for binary DNN AI edge processors",
+      "nameOnScholar": "Meng-Fan Chang",
+      "scholarUrl": "https://scholar.google.com/citations?user=7rcOEiIAAAAJ",
+      "sourceUrl": "https://scholar.google.com/citations?user=7rcOEiIAAAAJ"
+    },
+    "dblp:98/4156": {
+      "affiliationOnScholar": "Huazhong University of Science and Technology",
+      "checkedAt": "2026-12-08",
+      "nameOnScholar": "Hai Jin",
+      "scholarUrl": "https://scholar.google.com/citations?user=o02W0aEAAAAJ",
+      "sourceUrl": "https://www.wikidata.org/entity/Q130806040"
+    },
+    "dblp:98/8892": {
+      "affiliationOnScholar": "Associate Professor at Peking University",
+      "checkedAt": "2026-12-08",
+      "matchedPaper": "Dreamplace: Deep learning toolkit-enabled gpu acceleration for modern vlsi placement",
+      "nameOnScholar": "Yibo Lin",
+      "scholarUrl": "https://scholar.google.com/citations?user=155hQCcAAAAJ",
+      "sourceUrl": "https://scholar.google.com/citations?user=cEnf-bsAAAAJ"
+    },
+    "dblp:b/LucaBenini": {
+      "affiliationOnScholar": "ETH Zürich, Università di Bologna",
+      "checkedAt": "2026-12-08",
+      "matchedPaper": "The cost of application-class processing: Energy and performance analysis of a linux-ready 1.7-ghz 64-bit risc-v core in 22-nm fdsoi technology",
+      "nameOnScholar": "Luca Benini",
+      "scholarUrl": "https://scholar.google.com/citations?user=8riq3sYAAAAJ",
+      "sourceUrl": "https://www.wikidata.org/entity/Q62559567"
+    },
+    "dblp:c/KrishnenduChakrabarty": {
+      "affiliationOnScholar": "Fulton Professor of Microelectronics, School of Electrical and Computer and Energy Engineering",
+      "checkedAt": "2026-12-08",
+      "nameOnScholar": "Krishnendu Chakrabarty",
+      "scholarUrl": "https://scholar.google.com/citations?user=R_VPUyEAAAAJ",
+      "sourceUrl": "https://www.wikidata.org/entity/Q108863796"
+    },
+    "dblp:m/RuiPauloMartins": {
+      "affiliationOnScholar": "Life Fellow IEEE, Chair Professor (ECE), Director of IME, University of Macau",
+      "checkedAt": "2026-12-08",
+      "matchedPaper": "An analog-assisted tri-loop digital low-dropout regulator",
+      "nameOnScholar": "Rui Martins",
+      "scholarUrl": "https://scholar.google.com/citations?user=Uhlgxo0AAAAJ",
+      "sourceUrl": "https://www.wikidata.org/entity/Q58784099"
+    },
+    "dblp:p/DavidZhigangPan": {
+      "affiliationOnScholar": "Professor, Silicon Labs Endowed Chair, ECE Dept., University of Texas at Austin",
+      "checkedAt": "2026-12-08",
+      "matchedPaper": "Dreamplace: Deep learning toolkit-enabled gpu acceleration for modern vlsi placement",
+      "nameOnScholar": "David Z. Pan",
+      "scholarUrl": "https://scholar.google.com/citations?user=3aLlroEAAAAJ",
+      "sourceUrl": "https://www.wikidata.org/entity/Q94483702"
+    },
+    "dblp:p/IrithPomeranz": {
+      "affiliationOnScholar": "Purdue University",
+      "checkedAt": "2026-12-08",
+      "nameOnScholar": "Irith Pomeranz",
+      "scholarUrl": "https://scholar.google.com/citations?user=PJBZlDMAAAAJ",
+      "sourceUrl": "https://www.wikidata.org/entity/Q68362758"
+    },
+    "dblp:x/YuanXie": {
+      "affiliationOnScholar": "Chair Professor of Hong Kong University of Science and Technology (HKUST)",
+      "checkedAt": "2026-12-08",
+      "matchedPaper": "DLAU: A scalable deep learning accelerator unit on FPGA",
+      "nameOnScholar": "Yuan Xie",
+      "scholarUrl": "https://scholar.google.com/citations?user=dK2ZuDcAAAAJ",
+      "sourceUrl": "https://www.wikidata.org/entity/Q130819783"
+    },
+    "orcid:0000-0002-7514-0767": {
+      "affiliationOnScholar": "Peking University",
+      "checkedAt": "2026-12-08",
+      "matchedPaper": "Circuitnet: An open-source dataset for machine learning in vlsi cad applications with improved domain-specific evaluation metric and learning strategies",
+      "nameOnScholar": "Runsheng Wang",
+      "scholarUrl": "https://scholar.google.com/citations?user=TZ_39qQAAAAJ",
+      "sourceUrl": "https://scholar.google.com/citations?user=TZ_39qQAAAAJ"
+    },
+    "orcid:0000-0002-9228-5466": {
+      "affiliationOnScholar": "Tsinghua University",
+      "checkedAt": "2026-12-08",
+      "matchedPaper": "A 0.004-mm2 200-MS/s Pipelined SAR ADC With kT/C Noise Cancellation and Robust Ring-Amp",
+      "nameOnScholar": "Yi Zhong",
+      "scholarUrl": "https://scholar.google.com/citations?user=rhNtab4AAAAJ",
+      "sourceUrl": "https://scholar.google.com/citations?user=dtUMGuMAAAAJ"
+    },
+    "orcid:0000-0003-2421-353X": {
+      "affiliationOnScholar": "Professor of Electronics Engineering, Tsinghua University",
+      "checkedAt": "2026-12-08",
+      "nameOnScholar": "Huazhong Yang",
+      "scholarUrl": "https://scholar.google.com/citations?user=3m8I0XAAAAAJ",
+      "sourceUrl": "https://scholar.google.com/citations?user=3m8I0XAAAAAJ"
+    }
+  },
+  "scope": "world-overall-top100"
+}

@@ -2,7 +2,7 @@
 
 [打开巅峰赛排名](https://haobozhu01-cpu.github.io/academic-peak/) · [在线检索论文](https://haobozhu01-cpu.github.io/academic-peak/bibliography.html) · [读取最新数据清单](https://raw.githubusercontent.com/haobozhu01-cpu/academic-peak/main/data/manifest.json) · [查看每周更新记录](https://github.com/haobozhu01-cpu/academic-peak/actions/workflows/weekly.yml)
 
-首页默认打开「巅峰赛排名」，可选择全球、国内、研究子领域或交叉方向。浏览器从 GitHub 读取本期论文、作者与机构数据，就地计算最多 100 名的试算榜。左栏入口可拖动换位，键盘也可聚焦拖动把手后按方向键。
+首页默认打开「巅峰赛排名」，可选择全球、国内、研究子领域或交叉方向。浏览器从 GitHub 读取本期论文、作者与机构数据，就地计算最多 100 名的试算榜。左栏「综合榜」下方可切换全球和国内。中英文姓名均可检索，展开学者行可查看机构及姓名来源。对缺少单位的学者，点击「Google Scholar 查单位」会直接用该学者的论文署名搜索作者。左栏入口可拖动换位，键盘也可聚焦拖动把手后按方向键。
 
 在独立的论文书目页，选择年份即可在线检索题名、作者或刊会。每条书目保留原始来源链接，可展开查看结构化记录。其他网站可以嵌入静态网页，也可以直接读取公开 JSON。公开页面标注当前模型版本，每位作者的行内可展开查看相应论文。
 
@@ -45,19 +45,31 @@ const latestYearURL = new URL(latest.path, root);
         style="width:100%;height:85vh;border:0"></iframe>
 ```
 
-另附与本期作者 ID 对应的公开机构资料，数据来自 DBLP 标注的现任主机构。机构资料可用于研究地域口径，存在缺失和更新时差。按刊会统计时，同一论文可能关联多个来源，全库按作品去重。论文全文和第三方摘要可通过原始出版链接查看。[DBLP 元数据说明](https://dblp.org/db/about/copyright.html) · [Crossref 元数据说明](https://www.crossref.org/documentation/retrieve-metadata/)
+另附与本期作者 ID 对应的公开机构资料，优先使用已核查的院校、雇主、实验室目录或近期官方会议资料，并保留 DBLP 标注的现任主机构作为常规来源。中文名来自经身份匹配的机构、作者或语言标注资料，按原字形显示，不推断国籍。经论文署名核实的多个作者标识在评分前合并，ISSCC 的场次导读从试算中排除。[核实的身份合并](tools/peak-data/author-aliases.json) · [本周中文姓名与来源](data/author-names.json)
+
+机构资料可用于研究地域口径，存在缺失和更新时差。按刊会统计时，同一论文可能关联多个来源，全库按作品去重。论文全文和第三方摘要可通过原始出版链接查看。[DBLP 元数据说明](https://dblp.org/db/about/copyright.html) · [Crossref 元数据说明](https://www.crossref.org/documentation/retrieve-metadata/)
+
+Google Scholar 的每周补查只处理当期全球综合榜前 100 名。先访问有身份依据的作者主页，再为仍缺单位者搜索作者名。未链接的候选人需要姓名与收录论文标题同时匹配。作者名片的单位保留原文和核查日期；与校方或雇主的现任资料有差异时，两项分别显示。登录或限流可能留下待核实记录。个人的自述单位可供展示，国内分区仍以能核实所在地区的主机构为准。[本期 Google Scholar 补查结果](data/scholar-profiles.json)
 
 ## 周更与复现
 
 GitHub Actions 计划在每周日 03:00（UTC+8）启动，实际完成时间取决于上游与 GitHub 排队。刷新成功且校验通过后提交新的数据，失败时保留上期。每次提交保留可按版本读取的历史记录。当前的年份窗口随年滚动，已核实的会议荣誉按注明的届次重建。
 
-使用 Python 3.12，在仓库根目录运行：
+只更新全球综合前 100 名的 Google Scholar 资料，可在 [GitHub Actions](https://github.com/haobozhu01-cpu/academic-peak/actions/workflows/weekly.yml) 点 **Run workflow**、勾选 **Update Google Scholar for the worldwide overall Top 100**，或从任何目录调用下列命令。该操作使用 GitHub 上的数据，完成后自动发布。
+
+```sh
+gh workflow run weekly.yml -R haobozhu01-cpu/academic-peak -f scholar_only=true
+```
+
+完整本地复现使用 Python 3.12 和 Node.js，在仓库根目录运行：
 
 ```sh
 python -m pip install -r requirements.txt
 python tools/peak-data/fetch.py
 python tools/peak-data/affiliations.py data/peak-source
+python tools/peak-data/chinese_names.py data/peak-source
 python tools/peak-data/recognition.py --works data/peak-source/works.jsonl.gz
 python tools/peak-data/export_corpus.py
+python tools/peak-data/scholar_profiles.py data
 python tools/peak-data/verify_export.py data
 ```
