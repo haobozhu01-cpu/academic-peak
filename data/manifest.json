@@ -130,7 +130,7 @@
   "scholarProfiles": {
     "count": 28,
     "path": "data/scholar-profiles.json",
-    "sha256": "4df7347129c5151cbea4e74aa8755fb990ef8d06ca0318613588556008a60e4b"
+    "sha256": "130b03ae53e5070a2eaba05dba112b0b882d357cc05d883ff53e00d4e0c79939"
   },
   "sourcesPath": "data/sources.json",
   "total": 672213,

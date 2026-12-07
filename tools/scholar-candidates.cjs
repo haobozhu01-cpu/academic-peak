@@ -9,8 +9,11 @@ const manifest = JSON.parse(fs.readFileSync(path.join(dataDir,'manifest.json'),'
 const data = JSON.parse(gunzipSync(fs.readFileSync(path.join(dataDir,path.basename(manifest.ratingInput.path)))));
 const authors = new Map(data.people.map(person=>[person.id,person]));
 const ranking = PeakRatingModel.rank({papers:data.papers,authors,region:'world',lastYear:manifest.lastYear,limit:100});
+const names = JSON.parse(fs.readFileSync(path.join(dataDir,path.basename(manifest.authorNames.path)),'utf8')).names;
 const candidates = ranking.rows.map(row=>({
-  id:row.authorId,name:row.name.replace(/\s+0\d{3}$/u,''),affiliation:row.affiliation,
+  rank:row.rank,rating:row.rating,works:row.works,id:row.authorId,
+  name:row.name.replace(/\s+0\d{3}$/u,''),nameZh:names[row.authorId]?.nameZh || '',
+  affiliation:row.affiliation,affiliationUrl:authors.get(row.authorId).affiliationUrl,
   titles:data.papers.filter(paper=>paper.authorIds.includes(row.authorId)).map(paper=>paper.title)
 }));
 process.stdout.write(JSON.stringify(candidates));

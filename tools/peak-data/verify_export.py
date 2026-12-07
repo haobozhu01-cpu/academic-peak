@@ -74,6 +74,11 @@ def verify(data):
     scholar_path = root/scholar_info['path']
     scholar = load(scholar_path)
     profiles = scholar['profiles']
+    ranking = scholar['ranking']
+    ranked_ids = {r['id'] for r in ranking}
+    check(len(ranked_ids)==len(ranking)==scholar['considered'] and set(profiles)<=ranked_ids<=people
+          and [r['rank'] for r in ranking]==list(range(1,len(ranking)+1))
+          and all(isinstance(r['rating'],(int,float)) for r in ranking), 'Top 100 ranking integrity')
     check(scholar['asOf']==manifest['asOf'] and scholar['scope']=='world-overall-top100'
           and 0<=len(profiles)<=scholar['considered']<=100 and set(profiles)<=people, 'Scholar scope')
     check(len(profiles)==scholar_info['count'] and hashlib.sha256(scholar_path.read_bytes()).hexdigest()==scholar_info['sha256'], 'Scholar integrity')

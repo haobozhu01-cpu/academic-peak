@@ -183,11 +183,20 @@ def refresh(data):
 
 def save(data,manifest,rows,profiles,blocked):
     target = data/'scholar-profiles.json'
+    ranking = []
+    for row in rows:
+        entry = {k:v for k,v in row.items() if k!='titles' and v!=''}
+        profile = profiles.get(row['id'],{})
+        if profile:
+            entry['scholarUrl'] = profile['scholarUrl']
+            if not row['affiliation'] and profile.get('affiliationOnScholar'):
+                entry.update(affiliation=profile['affiliationOnScholar'],affiliationUrl=profile['scholarUrl'])
+        ranking.append(entry)
     unresolved = [{'id':r['id'],'name':r['name'],
                    'searchUrl':f"{ORIGIN}/citations?"+urlencode({'view_op':'search_authors','mauthors':r['name']})}
                   for r in rows if not r['affiliation'] and not profiles.get(r['id'],{}).get('affiliationOnScholar')]
     report = {'asOf':manifest['asOf'],'scope':'world-overall-top100','considered':len(rows),
-              'profiles':profiles,'missingAffiliations':unresolved,'accessLimits':blocked}
+              'ranking':ranking,'profiles':profiles,'missingAffiliations':unresolved,'accessLimits':blocked}
     def write(path,obj):
         tmp = path.with_suffix('.tmp')
         tmp.write_text(json.dumps(obj,ensure_ascii=False,sort_keys=True,indent=2)+'\n',encoding='utf8')

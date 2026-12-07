@@ -55,6 +55,8 @@ Google Scholar 的每周补查只处理当期全球综合榜前 100 名。先访
 
 GitHub Actions 计划在每周日 03:00（UTC+8）启动，实际完成时间取决于上游与 GitHub 排队。刷新成功且校验通过后提交新的数据，失败时保留上期。每次提交保留可按版本读取的历史记录。当前的年份窗口随年滚动，已核实的会议荣誉按注明的届次重建。
 
+读取全球综合榜可直接获取 [榜单 JSON](https://haobozhu01-cpu.github.io/academic-peak/data/scholar-profiles.json)。其中 `ranking` 按名次返回最多 100 行，每行含稳定 ID、姓名、Elo、论文数，以及已核查的单位和来源。`profiles` 按同一 ID 提供从 Scholar 读取的资料与日期。
+
 只更新全球综合前 100 名的 Google Scholar 资料，可在 [GitHub Actions](https://github.com/haobozhu01-cpu/academic-peak/actions/workflows/weekly.yml) 点 **Run workflow**、勾选 **Update Google Scholar for the worldwide overall Top 100**，或从任何目录调用下列命令。该操作使用 GitHub 上的数据，完成后自动发布。
 
 ```sh
