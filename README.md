@@ -1,8 +1,10 @@
-# Academic Peak · 研究论文书目
+# Academic Peak · 巅峰赛排名
 
-[在线检索论文](https://haobozhu01-cpu.github.io/academic-peak/) · [读取最新数据清单](https://raw.githubusercontent.com/haobozhu01-cpu/academic-peak/main/data/manifest.json) · [查看每周更新记录](https://github.com/haobozhu01-cpu/academic-peak/actions/workflows/weekly.yml)
+[打开巅峰赛排名](https://haobozhu01-cpu.github.io/academic-peak/) · [在线检索论文](https://haobozhu01-cpu.github.io/academic-peak/bibliography.html) · [读取最新数据清单](https://raw.githubusercontent.com/haobozhu01-cpu/academic-peak/main/data/manifest.json) · [查看每周更新记录](https://github.com/haobozhu01-cpu/academic-peak/actions/workflows/weekly.yml)
 
-选择年份即可在线检索题名、作者或刊会。每条书目保留原始来源链接，可展开查看结构化记录。其他网站可以嵌入静态网页，也可以直接读取公开 JSON。当前阶段发布论文和证据，学者评分方法待定。
+首页默认打开「巅峰赛排名」，可选择全球、国内、研究子领域或交叉方向。首期名次等待评分方法确定。左栏入口可拖动换位，键盘也可聚焦拖动把手后按方向键。
+
+在独立的论文书目页，选择年份即可在线检索题名、作者或刊会。每条书目保留原始来源链接，可展开查看结构化记录。其他网站可以嵌入静态网页，也可以直接读取公开 JSON。当前阶段发布论文和证据，学者评分方法待定。
 
 ## 数据范围
 
@@ -25,7 +27,7 @@ const latestYearURL = new URL(latest.path, root);
 
 ```html
 <iframe src="https://haobozhu01-cpu.github.io/academic-peak/"
-        title="研究论文书目" loading="lazy"
+        title="巅峰赛排名" loading="lazy"
         style="width:100%;height:85vh;border:0"></iframe>
 ```
 

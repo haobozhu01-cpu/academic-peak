@@ -1,48 +1,45 @@
 <!doctype html>
 <html lang="zh-Hans">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#1b2d27">
-  <meta name="description" content="按年下载学术论文原始书目，浏览精选论文，核查会议 Oral、Spotlight 和获奖记录。">
-  <title>学术论文数据目录 · PEAK</title>
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='7' fill='%231b2d27'/%3E%3Cpath d='M8 29 17 11l4 8 4-11 8 21z' fill='none' stroke='%23e7bd8d' stroke-width='2'/%3E%3C/svg%3E">
-  <link rel="stylesheet" href="./catalog.css">
-  <script src="./catalog.js" defer></script>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#19231f"><meta name="description" content="按赛区与研究方向查看巅峰赛排名的发布状态，并访问公开研究论文资料。">
+  <title>巅峰赛排名 · PEAK INDEX</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='7' fill='%2319231f'/%3E%3Cpath d='M4 31 15 12l5 8 6-11 10 22z' fill='none' stroke='%23dca675' stroke-width='2'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./rank.css"><link rel="stylesheet" href="./rail-order.css">
+  <script defer src="./rank.js"></script><script defer src="./rail-order.js"></script>
 </head>
 <body>
-  <a class="skip" href="#files">跳到年度数据</a>
-  <header id="top"><div class="wrap bar">
-    <a class="brand" href="#top"><svg viewBox="0 0 36 32" aria-hidden="true"><path d="m2 27 11-19 5 8 6-12 10 23H2Z"/><path d="m9 27 4-8 5 7 6-12 6 13"/></svg><span>PEAK</span></a>
-    <nav aria-label="目录"><a href="#files">年度书目</a><a href="#reading">精选论文</a><a href="#recognition">展示与奖项</a></nav>
-  </div></header>
-  <main class="wrap">
-    <section class="intro" aria-labelledby="title"><div><p class="kicker">OPEN BIBLIOGRAPHY</p><h1 id="title">学术论文数据目录</h1><p class="lead">逐年检索或下载原始书目，查阅精选论文和会议展示、获奖记录的原始出处。</p></div>
-      <div class="meta"><span>数据截至</span><strong id="cutoff">读取清单中…</strong><a href="./data/manifest.json">查看数据清单 ↗</a></div>
-    </section>
-
-    <section id="files" aria-labelledby="files-title"><div class="section-title"><div><h2 id="files-title">年度书目</h2><p id="files-status" role="status">正在读取年度清单…</p></div><div class="actions" id="source-links"></div></div>
-      <div id="load-error" hidden><p>暂时无法读取书目清单。可直接打开清单文件，或重新加载页面。</p><a href="./data/manifest.json">打开清单</a> <button type="button" id="retry">重试</button></div>
-      <table id="shards"><caption class="sr">按年份下载书目分片并检查 SHA-256</caption><thead><tr><th scope="col">年份</th><th scope="col">书目数</th><th scope="col">文件大小</th><th scope="col">校验与下载</th></tr></thead><tbody id="years"></tbody></table>
-      <p class="table-note">在线浏览时只加载选定年份。年度分片为 gzip 压缩的 JSON Lines，每行一条书目。SHA-256 可用于校验下载文件。</p>
-    </section>
-
-    <section id="year-reader" aria-labelledby="year-title" hidden>
-      <div class="section-title"><div><h2 id="year-title" tabindex="-1">在线浏览书目</h2><p id="year-status" role="status"></p></div><button type="button" class="action" id="close-year">关闭年度浏览</button></div>
-      <div class="year-tools"><label>年份<select id="year-select"></select></label><label>检索当前年份<input id="year-query" type="search" placeholder="题名、作者、场馆或 DOI" autocomplete="off"></label></div>
-      <ul id="year-results" class="year-results"></ul>
-      <form class="pagination" id="year-pages" hidden><button type="button" id="year-previous">上一页</button><label>第 <input type="number" id="year-page" min="1" step="1" aria-label="目标页码"> 页</label><span id="year-page-total"></span><button type="submit">跳转</button><button type="button" id="year-next">下一页</button></form>
-    </section>
-    <section id="reading" aria-labelledby="reading-title"><div class="section-title"><div><h2 id="reading-title">精选论文</h2><p id="reading-status" role="status"></p></div><div id="reading-download"></div></div>
-      <div id="reading-axes" class="tabs reading-tabs" role="group" aria-label="按精选阅读方向筛选"></div><ul id="papers" class="paper-grid"></ul><button type="button" class="more" id="reading-more" hidden aria-controls="papers"></button>
-    </section>
-
-    <section id="recognition" aria-labelledby="recognition-title"><div class="section-title"><div><h2 id="recognition-title">会议展示与奖项</h2><p>仅列出已核验的会议、年份和轨道。Oral 与 Spotlight 是展示形式，获奖与荣誉提名保留官方名称。</p></div><div id="recognition-download"></div></div>
-      <div class="filterbar"><div id="kinds" class="tabs" role="group" aria-label="按展示或奖项筛选"></div><label class="search"><span>检索记录</span><input id="recognition-query" type="search" placeholder="论文、会议或年份" autocomplete="off"></label></div>
-      <p id="recognition-status" role="status"></p><ul id="recognitions" class="evidence-list"></ul><div class="pagination" id="pager" hidden><button type="button" id="previous">上一页</button><span id="page-number"></span><button type="button" id="next">下一页</button></div>
-    </section>
-  </main>
-  <footer><div class="wrap footer"><span>学术论文数据目录</span><a href="#top">回到顶部 ↑</a></div></footer>
-  <noscript><p>请启用 JavaScript 浏览目录，或直接<a href="./data/manifest.json">打开数据清单</a>。</p></noscript>
+  <a class="skip" href="#board">跳到榜单</a>
+  <div class="shell">
+    <aside class="sidebar" aria-label="网站与赛道导航">
+      <a class="brand" href="./index.html" aria-label="巅峰赛排名首页"><svg viewBox="0 0 39 35" aria-hidden="true"><path d="m2 29 13-21 5 8 6-11 11 24H2Z"/><path d="m9 28 6-10 5 8 6-11 6 13"/></svg><span>PEAK INDEX</span></a>
+      <div class="side-block"><p class="side-label">网站导航</p><nav class="site-nav" data-site-rail="peak" aria-label="网站导航">
+        <div data-rail-id="peak"><a href="./index.html" aria-current="page"><span class="nav-dot" aria-hidden="true"></span>巅峰赛排名</a></div>
+        <div data-rail-id="bibliography"><a href="./bibliography.html"><span class="book-icon" aria-hidden="true"></span>研究论文书目</a></div>
+      </nav></div>
+      <div class="side-block desktop-fields"><p class="side-label" id="fields-label">研究赛道</p><div id="field-buttons" role="group" aria-labelledby="fields-label"></div></div>
+    </aside>
+    <main>
+      <section class="hero" aria-labelledby="page-title"><div class="inner hero-inner">
+        <canvas id="summit" aria-hidden="true"></canvas>
+        <div class="hero-copy"><p class="eyebrow">RESEARCH RANKINGS</p><h1 id="page-title">巅峰赛排名</h1><p>选择赛区与研究赛道，查看榜单发布状态。</p></div>
+      </div></section>
+      <div class="inner body">
+        <section id="board" aria-labelledby="board-name">
+          <div class="board-heading"><div><p class="eyebrow subhead">学者榜单</p><h2 id="board-name">全球综合榜</h2></div><div class="regions" role="group" aria-label="选择赛区"><button type="button" data-region="world" aria-pressed="true">全球</button><button type="button" data-region="cn" aria-pressed="false">国内</button></div></div>
+          <div class="selectors"><label class="mobile-fields">研究赛道<select id="mobile-field"></select></label><label id="topic-label" hidden>细分方向<select id="topic"></select></label>
+            <div id="pair" hidden><label>第一个方向<select id="first"></select></label><label>第二个方向<select id="second"></select></label></div>
+          </div>
+          <p class="track-note" id="track-note" hidden></p>
+          <div class="release"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="6" y="9" width="28" height="25" rx="4"/><path d="M6 16h28M13 5v8m14-8v8m-13 9h5m-5 5h10"/></svg><div><h3>首期排名尚未发布</h3><p>排名规则仍待讨论，确定后将在这里公布首期名单。</p></div></div>
+          <p id="notice" class="notice" role="status"></p>
+        </section>
+        <section class="resources" aria-labelledby="resources-title"><div class="resource-head"><div><p class="eyebrow subhead">BIBLIOGRAPHY</p><h2 id="resources-title">公开研究资料</h2></div><a href="./bibliography.html">进入论文书目 ↗</a></div>
+          <p id="record-note">原始书目、精选论文与会议展示及奖项均可在资料页查阅。</p>
+          <div class="stat-grid"><a href="./bibliography.html#files"><span>原始书目</span><strong id="stat-papers">—</strong><small>按年份检索 ↗</small></a><a href="./bibliography.html#reading"><span>精选论文</span><strong id="stat-curated">—</strong><small>查看阅读清单 ↗</small></a><a href="./bibliography.html#recognition"><span>会议展示与奖项</span><strong id="stat-records">—</strong><small>查看核验记录 ↗</small></a></div>
+        </section>
+      </div>
+    </main>
+  </div>
 </body>
 </html>

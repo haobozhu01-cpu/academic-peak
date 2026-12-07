@@ -1,0 +1,6 @@
+[data-site-rail] > [data-rail-id] { display:flex; align-items:center; min-width:0; gap:1px; }
+[data-site-rail] > [data-rail-id] > :first-child { flex:1; min-width:0; }
+[data-site-rail] .rail-grip { display:inline-grid; place-items:center; flex:0 0 20px; width:20px; height:32px; padding:0; border:0; border-radius:4px; background:transparent; color:inherit; opacity:.6; cursor:grab; touch-action:none; user-select:none; -webkit-user-select:none; }
+[data-site-rail] .rail-grip:is(:hover,:focus-visible), [data-site-rail] .rail-moving .rail-grip { opacity:1; background:#a8a99b26; }
+[data-site-rail] .rail-moving .rail-grip { cursor:grabbing; }
+@media (pointer:coarse) { [data-site-rail] .rail-grip { flex-basis:28px; width:28px; height:36px; } }

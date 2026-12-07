@@ -58,7 +58,7 @@ jobs:
       - name: Prepare public data directory
         run: |
           mkdir _site
-          cp index.html catalog.css catalog*.js _site/
+          cp index.html bibliography.html catalog.css catalog*.js rank.css rank.js rail-order.* tracks.json _site/
           mkdir _site/data
           cp data/*.json data/*.jsonl.gz _site/data/
           cp -R data/papers _site/data/papers
