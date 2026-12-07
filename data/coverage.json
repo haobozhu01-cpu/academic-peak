@@ -12,6 +12,7 @@
   "duplicatesRemoved": 18,
   "excludedCandidates": 124200,
   "worksWithoutAuthorID": 8535,
+  "worksWithoutByline": 116,
   "unresolvedAuthors": 250788,
   "sources": [
     {
@@ -7336,6 +7337,5 @@
         }
       }
     }
-  ],
-  "worksWithoutByline": 116
+  ]
 }
