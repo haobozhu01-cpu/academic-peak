@@ -39,6 +39,7 @@ jobs:
       - name: Verify the replaceable scoring module
         run: |
           node tools/verify-model.cjs
+          node tools/verify-worker.cjs
           python -m unittest discover -s tools/peak-data -p 'test_*.py'
       - name: Restore historical citation observations
         if: github.event_name == 'schedule' || inputs.refresh
@@ -86,6 +87,7 @@ jobs:
         run: |
           mkdir _site
           cp index.html bibliography.html catalog.css catalog*.js rank.css rank.js rank-worker.js rating-model.js rail-order.* tracks.json _site/
+          python tools/build-rank-assets.py _site
           mkdir _site/data
           cp data/*.json data/*.gz _site/data/
           cp -R data/papers data/fields _site/data/

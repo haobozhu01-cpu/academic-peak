@@ -11,6 +11,9 @@
   }
   if (openOldBookSection()) return;
   window.addEventListener('hashchange',openOldBookSection);
+  const workerPath=document.currentScript?.dataset.worker || './rank-worker.js';
+  const snapshotLifetime=15*60*1000;
+  let manifestRequest, manifestChecked=0;
   const $ = id => document.getElementById(id);
   const regions = {world:'全球',cn:'国内'};
   const boardTypes = [{id:'overall',name:'综合榜'}];
@@ -91,6 +94,15 @@
     const response=await fetch(path,{cache:'no-cache'});
     if (!response.ok) throw Error(String(response.status)); return response.json();
   }
+  function getManifest(refresh=false) {
+    if (!manifestRequest || refresh || Date.now()-manifestChecked>=snapshotLifetime) {
+      const request=fetchJSON('./data/manifest.json');
+      manifestRequest=request;manifestChecked=Date.now();
+      showStats(request);
+      request.catch(()=>{if (manifestRequest===request) manifestRequest=null;});
+    }
+    return manifestRequest;
+  }
   async function initFields() {
     try {
       const tracks=await fetchJSON('./tracks.json');
@@ -123,7 +135,7 @@
     return {region,field:active,topic:axes.some(axis=>axis.id===active)?$('topic').value:'',
       first:active==='pair'?$('first').value:'',second:active==='pair'?$('second').value:''};
   }
-  function stopCalculation(terminate=rankBusy) {
+  function stopCalculation(terminate=false) {
     clearTimeout(rankTimer);
     if (terminate) {rankWorker?.terminate();rankWorker=null;}
     rankBusy=false;
@@ -135,7 +147,7 @@
     if (key===lastScope) return;
     const initial=!lastScope;
     if (!initial) rankQuery='';
-    lastScope=key;stopCalculation();rankRows=[];$('rank-rows').replaceChildren();$('rank-output').hidden=true;
+    lastScope=key;runId++;stopCalculation();rankRows=[];$('rank-rows').replaceChildren();$('rank-output').hidden=true;
     const incomplete=active==='pair'&&(!scope.first||!scope.second||scope.first===scope.second);
     $('compute-rank').disabled=Boolean(incomplete);$('compute-rank').textContent='计算排名';
     const url=new URL(location.href);
@@ -147,7 +159,7 @@
     if (!rankQuery) url.searchParams.delete('q');
     history.replaceState(null,'',url);
     $('calc-status').textContent=incomplete?'请先选择两个不同的细分方向。':'正在准备'+regions[region]+'赛区试算…';
-    if (!incomplete) rankTimer=setTimeout(startCalculation,220);
+    if (!incomplete) rankTimer=setTimeout(startCalculation,active==='pair'?30:0);
   }
   function showModel(model) {
     if (!model || !model.title) return;
@@ -208,29 +220,31 @@
         '</td><td>'+count+'</td></tr><tr id="person-'+i+'" class="person-detail" hidden><td colspan="4"></td></tr>';
     }).join('');
   }
-  function startCalculation() {
+  async function startCalculation(refresh=false) {
     const scope=selectedScope();
     if (rankBusy || (scope.field==='pair' && (!scope.first||!scope.second||scope.first===scope.second))) return;
     clearTimeout(rankTimer);const id=++runId;rankBusy=true;
     rankRows=[];$('rank-rows').replaceChildren();$('rank-output').hidden=true;
     $('compute-rank').disabled=true;$('cancel-rank').hidden=false;
     $('rank-calculator').setAttribute('aria-busy','true');$('calc-status').textContent='正在读取计算数据…';
-    function failed(message) {stopCalculation();$('calc-status').textContent=message;$('compute-rank').textContent='重新计算';}
+    function failed(message) {stopCalculation(true);$('calc-status').textContent=message;$('compute-rank').textContent='重新计算';}
     try {
-      const worker=rankWorker || new Worker('./rank-worker.js');rankWorker=worker;
-      worker.onerror=()=>{if(rankWorker===worker)failed('计算工具暂时不可用，请稍后重试。');};
+      const worker=rankWorker || new Worker(workerPath);rankWorker=worker;
+      worker.onerror=()=>{if(rankWorker===worker && runId===id)failed('计算工具暂时不可用，请稍后重试。');};
       worker.onmessage=event=>{
         const result=event.data;
-        if (rankWorker!==worker || result.id!==id) return;
+        if (rankWorker!==worker || result.id!==id || runId!==id) return;
         if (result.kind==='progress') $('calc-status').textContent=result.message||'正在计算…';
         else if (result.kind==='error') failed(result.message||'本次计算未完成，请重试。');
         else if (result.kind==='result') {stopCalculation(false);showRanks(result);$('compute-rank').textContent='重新计算';}
       };
-      worker.postMessage({id,...scope,baseUrl:document.baseURI});
-    } catch { failed('浏览器无法启动计算工具，请重试。'); }
+      const snapshot=await getManifest(refresh);
+      if (id!==runId || rankWorker!==worker) return;
+      worker.postMessage({id,...scope,manifest:snapshot,refresh,supersede:true});
+    } catch { if (id===runId) failed('无法读取计算工具或数据清单，请重试。'); }
   }
-  $('compute-rank').addEventListener('click',startCalculation);
-  $('cancel-rank').addEventListener('click',()=>{stopCalculation();$('calc-status').textContent='本次计算已取消。';});
+  $('compute-rank').addEventListener('click',()=>startCalculation(true));
+  $('cancel-rank').addEventListener('click',()=>{runId++;stopCalculation(true);$('calc-status').textContent='本次计算已取消。';});
   for (const [id,step] of [['rank-prev',-1],['rank-next',1]]) {
     $(id).addEventListener('click',()=>{rankPage+=step;renderRankPage();$('rank-output').scrollIntoView({block:'start'});});
   }
@@ -356,9 +370,10 @@
       $('dtco-count').textContent=selected.length ? '专项原始书目 · '+selected.map(item=>item.name.replace(' · DTCO','')+' '+format(item.count)+' 篇').join(' · ')+'。' : '';
     } catch { $('dtco-count').textContent='专项原始书目的明细见收录范围。'; }
   }
-  async function showStats() {
+  async function showStats(request) {
     try {
-      const data=await fetchJSON('./data/manifest.json');
+      const data=await request;
+      if (request!==manifestRequest) return;
       $('stat-papers').textContent=format(data.total);
       $('stat-curated').textContent=format(data.curatedCount);
       const counts=Object.values(data.recognitionCounts||{});
@@ -389,5 +404,5 @@
   }
   positionRegionPicker();mobileFields.addEventListener('change',positionRegionPicker);
   regionPicker.addEventListener('click',event=>{const item=event.target.closest('[data-region]');if(item){region=item.dataset.region;updateBoard();}});
-  initFields();showStats();
+  initFields();getManifest();
 })();

@@ -24,7 +24,11 @@
 
 **科研任职**使用公开证据登记。入选团队须有至少两篇在最近三年收录的 CCF A 或补充旗舰论文，且能逐篇查到团队归属。加入相关赛道的研究成员加 5 分；经企业正式确认的在任首席科学家加 25 分，两项取最高值。高校实验室成员统一按 5 分处理，教授、副教授、主任等职称均不影响分数。任职证据标注核实日期，超过一年需复核；窗口滚动后会重新检查团队成果。尚未登记的任职没有附加分。初期组织覆盖有限。[本期团队与任职来源](data/research-groups.json)
 
-替换时保留 `globalThis.PeakRatingModel`，提供 `info`（含 id、version、title、description、notes）、`version` 及纯函数 `rank({papers, authors, region, lastYear, limit})`。输入的论文列表已经过赛道筛选，含作者顺序、全部署名数、来源与已核实展示及奖项。输出 `{eligible,totalWorks,rows}`，行结构在模块首部有完整标注。算法名称和说明随模块更新。网页和 [Worker](rank-worker.js) 负责读取与展示。[模型接口检查](tools/verify-model.cjs) 可用 `node tools/verify-model.cjs` 运行。
+替换算法时保留 `globalThis.PeakRatingModel`，提供 `info`（含 id、version、title、description、notes）、`version` 和纯函数 `rank`。输入包括已筛选的论文列表 `papers`、按稳定 ID 索引的作者表 `authors`（`Map`）、赛区 `region`（`world` 或 `cn`）及截止年份 `lastYear`。可选的 `limit` 默认取 100。综合榜的 `fieldScopes` 默认为空数组；方向榜传入主方向 ID，如 `['digital']`；自选交叉榜传入两个主方向 ID。这个参数决定历史高引和团队任职使用哪些方向的证据。
+
+调用 `rank` 可直接取得候选人数 `eligible`、计分论文数 `totalWorks` 和按名次排序的 `rows`。每一行都含近期 Elo、历史高引与任职加分，以及相应证据。模型接口可用 `node tools/verify-model.cjs` 检查。[算法源码](rating-model.js) · [网页评分入口](rank-worker.js) · [接口检查](tools/verify-model.cjs)
+
+修改带注释的评分源码并推送到 `main`，GitHub Actions 会自动将模型与 Worker 合并、压缩，按内容哈希发布到 Pages。普通切榜复用本期数据和最近 12 个榜单。页面打开超过 15 分钟后，下次切榜会重新检查数据版本；点击「重新计算」可立即核对版本并重算当前榜。[发布构建脚本](tools/build-rank-assets.py)
 
 国内榜依据已收录的现任主机构，涵盖内地、香港、澳门、台湾。公开机构缺失可能造成漏收。平分时先比较未取整等级分，再比较论文数和稳定作者 ID。希望比较合著口径时，可为 v0.2 的 `rank` 额外传入 `credit: 'sqrt'` 或 `credit: 'fractional'`，分别给每位合作者分配 1/√n 或 1/n 的权重，其中 n 是原始署名总数。线上使用 `full`。运行 `node tools/compare-credit.cjs` 可查看使用同一批论文、只改变合著口径时，前百名单有多少人重合。
 

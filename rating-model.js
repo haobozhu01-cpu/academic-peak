@@ -28,6 +28,8 @@
   const difficulties = Object.values(parameters.difficulty);
   const slope = Math.log(10) / 400;
   const domestic = new Set(['CN','HK','MO','TW']);
+  // 评分只取决于从首次发文起的年度分档计数；不同页面可复用相同的推算结果。
+  const temporalMemo = new Map();
 
   // x[t] 是第 t 年的分数相对基准的偏移。高斯先验和年度转移使目标严格凸。
   // 最大后验估计同时结合所有年份，按年更新，避免论文在同年内的处理顺序改变分数。
@@ -41,20 +43,23 @@
     const off = -keep * drift;
     const prior = Float64Array.from({length:n},(_,i)=>
       (i === 0 ? initial : drift) + (i < n - 1 ? keep ** 2 * drift : 0));
+    const diag = new Float64Array(n), step = new Float64Array(n), trial = new Float64Array(n);
     function loss(path) {
       let total = .5 * initial * path[0] ** 2;
       for (let i=0;i<n;i++) {
         if (i) total += .5 * drift * (path[i] - keep * path[i-1]) ** 2;
         for (let k=0;k<difficulties.length;k++) {
+          const count = counts[3*i+k];
+          if (count===0) continue;
           const z = slope * (difficulties[k]-parameters.base-path[i]);
-          total += counts[3*i+k] * (Math.max(z,0)+Math.log1p(Math.exp(-Math.abs(z))));
+          total += count * (Math.max(z,0)+Math.log1p(Math.exp(-Math.abs(z))));
         }
       }
       return total;
     }
+    let oldLoss;
     for (let it=0;it<40;it++) {
-      const diag = prior.slice();
-      const step = new Float64Array(n);
+      diag.set(prior);
       for (let i=0;i<n;i++) {
         step[i] = prior[i]*x[i] + off*((i?x[i-1]:0)+(i<n-1?x[i+1]:0));
         for (let k=0;k<3;k++) {
@@ -72,16 +77,29 @@
       }
       step[n-1]/=diag[n-1];
       for (let i=n-2;i>=0;i--) step[i]=(step[i]-off*step[i+1])/diag[i];
-      if (Math.max(...step.map(Math.abs)) < 1e-7) return parameters.base+x[n-1];
-      const old=loss(x);
+      if (step.every(value=>Math.abs(value)<1e-7)) return parameters.base+x[n-1];
+      oldLoss??=loss(x);
       let weight=1;
       for (let j=0;j<35;j++) {
-        const trial=x.map((value,i)=>value-weight*step[i]);
-        if (loss(trial) <= old+1e-12*(1+old)) { x.set(trial); break; }
+        for (let i=0;i<n;i++) trial[i]=x[i]-weight*step[i];
+        const nextLoss=loss(trial);
+        if (nextLoss <= oldLoss+1e-12*(1+oldLoss)) { x.set(trial); oldLoss=nextLoss; break; }
         weight*=.5;
       }
     }
     throw Error('Elo 求解未收敛');
+  }
+
+  function temporalRating(counts) {
+    const signature=counts.join(',');
+    let score=temporalMemo.get(signature);
+    if (score===undefined) {
+      score=estimate(counts);
+      // 限定长期运行 Worker 的缓存大小。清除只影响重算耗时。
+      if (temporalMemo.size>=4096) temporalMemo.clear();
+      temporalMemo.set(signature,score);
+    }
+    return score;
   }
 
   // A field filter uses its own publication-year cohort. The overall board
@@ -118,50 +136,61 @@
       }
       included.add(paper.key);
       if (!parameters.difficulty[paper.level]) throw Error('未知的刊会分级');
-      for (const id of new Set(paper.authorIds)) {
-        const author=authors.get(id);
-        if (!author || (region==='cn' && !domestic.has(author.country))) continue;
-        if (!histories.has(id)) histories.set(id,[]);
-        histories.get(id).push(paper);
+      for (const id of paper.authorIds ?? []) {
+        // 同一篇论文的重复署名总是该作者最近一次入列的论文。
+        const works=histories.get(id);
+        if (!works) histories.set(id,[paper]);
+        else if (works[works.length-1]!==paper) works.push(paper);
       }
     }
-    const memo=new Map(), candidates=[];
+    const candidates=[];
+    const yearCounts=new Float64Array(3*parameters.recentYears);
     for (const [id,works] of histories) {
       if (works.length<parameters.minPapers) continue;
-      const recent=works.filter(w=>w.year>=recentStart);
-      const historical=works.filter(w=>w.year<recentStart);
-      const first=recent.reduce((year,w)=>Math.min(year,w.year),lastYear);
-      const counts=new Float64Array(3*(lastYear-first+1));
-      const contribution=work=>Math.max(1,work.authorCount || work.authorIds.length)**(-alpha);
-      for (const work of recent) {
-        counts[3*(work.year-first)+tierNames.indexOf(work.level)]+=contribution(work);
+      const author=authors.get(id);
+      if (!author || (region==='cn' && !domestic.has(author.country))) continue;
+      let first=lastYear, recentCount=0, historicalCount=0, historicCredit=0;
+      yearCounts.fill(0);
+      for (const work of works) {
+        const contribution=alpha===0 ? 1 : Math.max(1,work.authorCount || work.authorIds.length)**(-alpha);
+        if (work.year>=recentStart) {
+          first=Math.min(first,work.year);
+          recentCount++;
+          yearCounts[3*(work.year-recentStart)+tierNames.indexOf(work.level)]+=contribution;
+        } else if (work.year<recentStart) {
+          historicalCount++;
+          historicCredit+=contribution;
+        }
       }
-      const signature=counts.join(',');
-      if (!memo.has(signature)) memo.set(signature,estimate(counts));
-      const temporal=memo.get(signature);
-      const historicCredit=historical.reduce((sum,work)=>sum+contribution(work),0);
+      const temporal=temporalRating(yearCounts.subarray(3*(first-recentStart)));
       // 边际递减：完整权重下第 1/2/3 篇历史高引分别再加 20/10/5 分。
       const bonus=parameters.classicBonusCap*(1-2**(-historicCredit));
-      const group=roleEvidence(authors.get(id),fieldScopes,lastYear);
+      const group=roleEvidence(author,fieldScopes,lastYear);
       // 高校职级永不进入公式。正式企业首席取代普通团队分，兼任不叠加。
       let institutionBonus=0;
       if (group) institutionBonus=group.kind==='company' && group.role==='chief-scientist' && group.roleUrl
         ? parameters.chiefBonus : parameters.teamBonus;
-      candidates.push({id,score:temporal+bonus+institutionBonus,temporal,bonus,group,institutionBonus,recent,historical,works});
+      candidates.push({id,author,score:temporal+bonus+institutionBonus,temporal,bonus,group,institutionBonus,recentCount,historicalCount,works});
     }
-    candidates.sort((a,b)=>b.score-a.score || b.works.length-a.works.length || (a.id<b.id?-1:a.id>b.id?1:0));
-    const rows=candidates.slice(0,limit).map(({id,score,temporal,bonus,group,institutionBonus,recent,historical,works},i)=>{
-      const a=authors.get(id);
+    // 大榜只展示一小部分时，先按裸分找门槛，再对全部同分者按论文数与 ID 精排。
+    let selected=candidates;
+    if (Number.isInteger(limit) && limit>0 && limit*4<candidates.length) {
+      const scores=Float64Array.from(candidates,c=>c.score).sort();
+      const threshold=scores[scores.length-limit];
+      if (!Number.isNaN(scores[scores.length-1])) selected=candidates.filter(c=>c.score>=threshold);
+    }
+    selected.sort((a,b)=>b.score-a.score || b.works.length-a.works.length || (a.id<b.id?-1:a.id>b.id?1:0));
+    const rows=selected.slice(0,limit).map(({id,author:a,score,temporal,bonus,group,institutionBonus,recentCount,historicalCount,works},i)=>{
       const papers=[...works].sort((l,r)=>r.year-l.year || l.key.localeCompare(r.key)).slice(0,3)
         .map(w=>({title:w.title,url:w.url,year:w.year}));
-      const classicPapers=historical.sort((l,r)=>r.classic.citations-l.classic.citations || l.key.localeCompare(r.key)).slice(0,3).map(w=>{
+      const classicPapers=works.filter(w=>w.year<recentStart).sort((l,r)=>r.classic.citations-l.classic.citations || l.key.localeCompare(r.key)).slice(0,3).map(w=>{
         const [axis,group]=classics.get(w.key);
         return {title:w.title,url:w.url,publishedYear:w.year,evidenceUrl:w.classic.url,
                 citations:w.classic.citations,peerRank:group.rank,peerSize:group.matched,axis,method:'Crossref'};
       });
       return {rank:i+1,authorId:id,name:a.name,affiliation:a.affiliation,url:a.url,rating:Math.round(score),
               temporalRating:Math.round(temporal*10)/10,classicBonus:Math.round(bonus*10)/10,
-              recentWorks:recent.length,historicalHighCitedCount:historical.length,classicCount:historical.length,
+              recentWorks:recentCount,historicalHighCitedCount:historicalCount,classicCount:historicalCount,
               institutionBonus,researchGroup:group,classicPapers,works:works.length,papers};
     });
     return {eligible:candidates.length,totalWorks:included.size,recentWorks:included.size-classics.size,
