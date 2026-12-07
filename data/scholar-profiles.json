@@ -1,5 +1,7 @@
 {
-  "accessLimits": [],
+  "accessLimits": [
+    "profile: HTTP 403"
+  ],
   "asOf": "2026-12-08",
   "considered": 100,
   "missingAffiliations": [],
