@@ -1,0 +1,188 @@
+{
+  "version": 1,
+  "scope": "仅涵盖列出的会议、年份和轨道。Oral 与 Spotlight 取自官方录用决定。奖项按当届官方公告逐篇核对，含当届论文荣誉提名。普通海报、主旨和邀请报告、外部联合展示及往届论文时间检验奖均不在本表。",
+  "matching": "AI 会议按当届 OpenReview 论文标识去重，硬件会议用 IEEE/ACM 的原会议 DOI。各项认定单独成行；硬件奖不附带 Oral 或 Spotlight 身份。",
+  "editions": [
+    {
+      "venue": "ICLR",
+      "year": 2024,
+      "coverageType": "complete-official-decisions-and-current-paper-awards",
+      "programUrl": "https://iclr.cc/static/virtual/data/iclr-2024-orals-posters.json",
+      "programSha256": "23f4d0512a8d9d65b3b4e4908201416f0e343b188f85d33f3cf6a8d1b22f969a",
+      "awardsUrl": "https://media.iclr.cc/Conferences/ICLR2024/ICLR2024_Press_Release.pdf",
+      "includedTracks": [
+        "Conference"
+      ],
+      "programEventCount": 2382,
+      "distinctAcceptedPapersInTracks": 2260,
+      "decisionCounts": {
+        "Oral": 86,
+        "Poster": 1807,
+        "Spotlight": 367
+      },
+      "labelRows": 469,
+      "includedLabels": {
+        "Honorable Mention": 11,
+        "Oral": 86,
+        "Outstanding Paper": 5,
+        "Spotlight": 367
+      }
+    },
+    {
+      "venue": "NeurIPS",
+      "year": 2023,
+      "coverageType": "complete-official-decisions-and-current-paper-awards",
+      "programUrl": "https://neurips.cc/static/virtual/data/neurips-2023-orals-posters.json",
+      "programSha256": "cd701e2a0869169ea970d929f9558beab77130e97e7ab18ae6ca7ce026c1c174",
+      "awardsUrl": "https://blog.neurips.cc/2023/12/11/announcing-the-neurips-2023-paper-awards/",
+      "includedTracks": [
+        "Conference",
+        "Datasets and Benchmarks"
+      ],
+      "programEventCount": 3661,
+      "distinctAcceptedPapersInTracks": 3540,
+      "decisionCounts": {
+        "Oral": 77,
+        "Poster": 3063,
+        "Spotlight": 400
+      },
+      "labelRows": 483,
+      "includedLabels": {
+        "Oral": 77,
+        "Outstanding Datasets and Benchmarks Paper": 2,
+        "Outstanding Main Track Paper": 2,
+        "Outstanding Main Track Runner-Up": 2,
+        "Spotlight": 400
+      }
+    },
+    {
+      "venue": "DAC",
+      "year": 2019,
+      "coverageType": "selected-award-categories",
+      "scope": "仅核查该年官方获奖名单中列名的研究最佳论文；工程报告与提名不在范围。",
+      "awardsUrl": "https://dac.com/56th-dac-2019-best-paper-presentation-recipients",
+      "includedTracks": [
+        "Research"
+      ],
+      "labelRows": 1,
+      "decisionCounts": null,
+      "distinctAcceptedPapersInTracks": null,
+      "includedLabels": {
+        "Best Paper": 1
+      }
+    },
+    {
+      "venue": "DAC",
+      "year": 2021,
+      "coverageType": "selected-award-categories",
+      "scope": "仅核查该年官方获奖名单中列名的研究最佳论文；工程报告与提名不在范围。",
+      "awardsUrl": "https://ieee-ceda.org/paper-award/dac-best-paper-award",
+      "includedTracks": [
+        "Research"
+      ],
+      "labelRows": 1,
+      "decisionCounts": null,
+      "distinctAcceptedPapersInTracks": null,
+      "includedLabels": {
+        "Best Paper": 1
+      }
+    },
+    {
+      "venue": "DAC",
+      "year": 2023,
+      "coverageType": "selected-award-categories",
+      "scope": "仅核查该年官方获奖名单中列名的研究最佳论文；工程报告与提名不在范围。",
+      "awardsUrl": "https://ieee-ceda.org/paper-award/dac-best-paper-award",
+      "includedTracks": [
+        "Research"
+      ],
+      "labelRows": 2,
+      "decisionCounts": null,
+      "distinctAcceptedPapersInTracks": null,
+      "includedLabels": {
+        "Best Paper": 2
+      }
+    },
+    {
+      "venue": "DAC",
+      "year": 2024,
+      "coverageType": "selected-award-categories",
+      "scope": "仅核查该年官方获奖名单中列名的研究最佳论文；工程报告与提名不在范围。",
+      "awardsUrl": "https://dac.com/press-release/the-61st-dac-chips-to-systems-conference-best-paper-awards",
+      "includedTracks": [
+        "Research"
+      ],
+      "labelRows": 1,
+      "decisionCounts": null,
+      "distinctAcceptedPapersInTracks": null,
+      "includedLabels": {
+        "Best Paper": 1
+      }
+    },
+    {
+      "venue": "ISSCC",
+      "year": 2023,
+      "coverageType": "selected-award-categories",
+      "scope": "完整收录 2023 年 Lewis Winner 和 Anantha P. Chandrakasan 两个奖项，依据 2024 年颁奖手册。其他奖项不在范围。",
+      "awardsUrl": "https://www.isscc.org/s/ISSCC2024-AwardsHandout.pdf",
+      "includedTracks": [
+        "Technical papers"
+      ],
+      "labelRows": 3,
+      "decisionCounts": null,
+      "distinctAcceptedPapersInTracks": null,
+      "includedLabels": {
+        "Anantha P. Chandrakasan Award for Distinguished-Technical-Paper": 1,
+        "Lewis Winner Award for Outstanding Paper": 2
+      }
+    },
+    {
+      "venue": "VLSI Symposium",
+      "year": 2021,
+      "coverageType": "selected-award-categories",
+      "scope": "选取该年 Circuits 分支学生最佳论文。Technology 分支、其他奖和其他年份不在范围。",
+      "awardsUrl": "https://archive.vlsisymposium.org/24web/best-student-paper-award-winners/",
+      "includedTracks": [
+        "Circuits"
+      ],
+      "labelRows": 1,
+      "decisionCounts": null,
+      "distinctAcceptedPapersInTracks": null,
+      "includedLabels": {
+        "Best Student Paper Award (Circuits)": 1
+      }
+    },
+    {
+      "venue": "VLSI Symposium",
+      "year": 2023,
+      "coverageType": "selected-award-categories",
+      "scope": "选取该年 Circuits 分支学生最佳论文。Technology 分支、其他奖和其他年份不在范围。",
+      "awardsUrl": "https://archive.vlsisymposium.org/24web/best-student-paper-award-winners/",
+      "includedTracks": [
+        "Circuits"
+      ],
+      "labelRows": 1,
+      "decisionCounts": null,
+      "distinctAcceptedPapersInTracks": null,
+      "includedLabels": {
+        "Best Student Paper Award (Circuits)": 1
+      }
+    },
+    {
+      "venue": "VLSI Symposium",
+      "year": 2024,
+      "coverageType": "selected-award-categories",
+      "scope": "选取该年 Circuits 分支学生最佳论文。Technology 分支、其他奖和其他年份不在范围。",
+      "awardsUrl": "https://archive.vlsisymposium.org/24web/best-student-paper-award-winners/",
+      "includedTracks": [
+        "Circuits"
+      ],
+      "labelRows": 1,
+      "decisionCounts": null,
+      "distinctAcceptedPapersInTracks": null,
+      "includedLabels": {
+        "Best Student Paper Award (Circuits)": 1
+      }
+    }
+  ]
+}

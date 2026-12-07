@@ -1,0 +1,242 @@
+[
+  {
+    "title": "Towards DTCO in High Temperature GaN-on-Si Technology: Arithmetic Logic Unit at 300 °C and CAD Framework Up to 500 °C",
+    "year": 2023,
+    "venue": "VLSI Symposium",
+    "doi": "10.23919/vlsitechnologyandcir57934.2023.10185364",
+    "url": "https://doi.org/10.23919/VLSITechnologyandCir57934.2023.10185364",
+    "evidenceUrl": "https://ieeexplore.ieee.org/abstract/document/10185364",
+    "axes": [
+      "axis-1"
+    ],
+    "topics": [
+      "DTCO"
+    ],
+    "why": "把高温 GaN 器件特性引入数字设计流程。研究分别给出了 300 °C 下算术逻辑单元的结果和覆盖至 500 °C 的 CAD 框架。",
+    "evidenceType": "高温电路与设计工具验证",
+    "corpusKey": "doi:10.23919/vlsitechnologyandcir57934.2023.10185364",
+    "inCorpus": true
+  },
+  {
+    "title": "SRAM Scaling Opportunities Below 0.01 μm² Using Double-Row CFET Architecture with Wordline-Folded Bitcell Design for Performance Optimization",
+    "year": 2025,
+    "venue": "VLSI Symposium",
+    "doi": "10.23919/vlsitechnologyandcir65189.2025.11075033",
+    "url": "https://doi.org/10.23919/VLSITechnologyandCir65189.2025.11075033",
+    "evidenceUrl": "https://archive.vlsisymposium.org/25web/wp-content/uploads/VLSI2025_Advanceprogram0611.pdf#page=63",
+    "axes": [
+      "axis-1",
+      "axis-2"
+    ],
+    "topics": [
+      "DTCO",
+      "SRAM"
+    ],
+    "why": "在双排 CFET SRAM 中联合设计相邻位单元与字线。会议摘要给出了折叠与未折叠字线方案的对照，前者的写裕量提高了 162 mV。",
+    "evidenceType": "会议正式技术日程与设计对照",
+    "corpusKey": "doi:10.23919/vlsitechnologyandcir65189.2025.11075033",
+    "inCorpus": true
+  },
+  {
+    "title": "Power and Thermal Integrity Analysis of High Performance and Low Power CPUs at Sub-2nm Node Designed with Various Advanced Backside PDNs",
+    "year": 2024,
+    "venue": "IEDM",
+    "doi": "10.1109/iedm50854.2024.10873426",
+    "url": "https://doi.org/10.1109/IEDM50854.2024.10873426",
+    "evidenceUrl": "https://s-pack.org/wp-content/uploads/2025/01/31-1_Wed_Wang_0667.pdf",
+    "axes": [
+      "axis-1",
+      "axis-2"
+    ],
+    "topics": [
+      "DTCO",
+      "供电网络"
+    ],
+    "why": "在高性能与低功耗 CPU 设计上比较多种供电网络，同时分析电压降和热点温度，展示背面供电选择如何影响芯片级指标。",
+    "evidenceType": "作者版原文与电热联合评估",
+    "corpusKey": "doi:10.1109/iedm50854.2024.10873426",
+    "inCorpus": true
+  },
+  {
+    "title": "DREAMPlace: Deep Learning Toolkit-Enabled GPU Acceleration for Modern VLSI Placement",
+    "year": 2019,
+    "venue": "DAC",
+    "doi": "10.1145/3316781.3317803",
+    "key": "conf/dac/LinDLRKP19",
+    "url": "https://doi.org/10.1145/3316781.3317803",
+    "evidenceUrl": "https://dac.com/56th-dac-2019-best-paper-presentation-recipients",
+    "axes": [
+      "axis-1",
+      "axis-7"
+    ],
+    "why": "把芯片全局布局写成可在 GPU 上求解的优化问题。可结合线长与单元密度两项目标，观察数值优化怎样影响布局质量和运行时间。",
+    "evidenceType": "DAC 2019 最佳论文",
+    "corpusKey": "conf/dac/LinDLRKP19",
+    "inCorpus": true
+  },
+  {
+    "title": "8.7 A 112Gb/s ADC-DSP-Based PAM-4 Transceiver for Long-Reach Applications with >40dB Channel Loss in 7nm FinFET",
+    "year": 2021,
+    "venue": "ISSCC",
+    "doi": "10.1109/ISSCC42613.2021.9365929",
+    "key": "conf/isscc/MishraTHHLRSMRT21",
+    "url": "https://doi.org/10.1109/ISSCC42613.2021.9365929",
+    "evidenceUrl": "https://ieeexplore.ieee.org/abstract/document/9365929",
+    "axes": [
+      "axis-4",
+      "axis-8"
+    ],
+    "why": "在单通道 112 Gb/s 的 PAM-4 链路上，把超过 40 dB 的信道损耗与 ADC 采样、数字均衡联系起来，适合对照收发器实测结果学习高速链路预算。",
+    "evidenceType": "IEEE 正式会议论文与实测指标",
+    "corpusKey": "conf/isscc/MishraTHHLRSMRT21",
+    "inCorpus": true
+  },
+  {
+    "title": "In-Datacenter Performance Analysis of a Tensor Processing Unit",
+    "year": 2017,
+    "venue": "ISCA",
+    "doi": "10.1145/3079856.3080246",
+    "key": "conf/isca/JouppiYPPABBBBB17",
+    "url": "https://doi.org/10.1145/3079856.3080246",
+    "evidenceUrl": "https://research.google/pubs/in-datacenter-performance-analysis-of-a-tensor-processing-unit/",
+    "axes": [
+      "axis-2",
+      "axis-5"
+    ],
+    "why": "用真实数据中心的推理负载评估第一代 TPU。论文把矩阵乘法阵列、片上存储和第 99 百分位响应时间放在同一次系统比较中。",
+    "evidenceType": "Google 研究团队原文与系统测量",
+    "corpusKey": "conf/isca/JouppiYPPABBBBB17",
+    "inCorpus": true
+  },
+  {
+    "title": "FireSim: FPGA-Accelerated Cycle-Exact Scale-Out System Simulation in the Public Cloud",
+    "year": 2018,
+    "venue": "ISCA",
+    "doi": "10.1109/ISCA.2018.00014",
+    "key": "conf/isca/KarandikarMKBAL18",
+    "url": "https://doi.org/10.1109/ISCA.2018.00014",
+    "evidenceUrl": "https://slice.eecs.berkeley.edu/projects/firesim/",
+    "axes": [
+      "axis-1",
+      "axis-2"
+    ],
+    "why": "把处理器 RTL 放上云端 FPGA，并与网络仿真联接，展示怎样在同一个实验里保留周期级行为并比较上千节点的系统设计。",
+    "evidenceType": "伯克利项目记录与 IEEE Micro Top Picks",
+    "corpusKey": "conf/isca/KarandikarMKBAL18",
+    "inCorpus": true
+  },
+  {
+    "title": "TVM: An Automated End-to-End Optimizing Compiler for Deep Learning",
+    "year": 2018,
+    "venue": "OSDI",
+    "key": "conf/osdi/ChenMJZYSCWHCGK18",
+    "url": "https://www.usenix.org/system/files/osdi18-chen.pdf",
+    "evidenceUrl": "https://www.usenix.org/conference/osdi18/presentation/chen",
+    "axes": [
+      "axis-2",
+      "axis-5"
+    ],
+    "why": "将图级算子融合与底层运算调度放到同一条编译流程里。可顺着文中的示例，比较同一神经网络如何映射到不同硬件，并考察内存访问与延迟隐藏。",
+    "evidenceType": "USENIX OSDI 正式论文与报告",
+    "corpusKey": "conf/osdi/ChenMJZYSCWHCGK18",
+    "inCorpus": true
+  },
+  {
+    "title": "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness",
+    "year": 2022,
+    "venue": "NeurIPS",
+    "key": "conf/nips/DaoFERR22",
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2022/hash/67d57c32e20fd0a7a302cb81d36e40d5-Abstract.html",
+    "evidenceUrl": "https://proceedings.neurips.cc/paper_files/paper/2022/file/67d57c32e20fd0a7a302cb81d36e40d5-Paper-Conference.pdf",
+    "axes": [
+      "axis-6",
+      "axis-2",
+      "axis-5"
+    ],
+    "why": "把注意力矩阵乘法分块，在 GPU 片上 SRAM 内完成归一化，减少与高带宽显存之间的数据搬运。论文分析了访存复杂度，并在序列长度 1024 的 GPT-2 训练设置中报告约 3 倍加速。",
+    "evidenceType": "复杂度分析与训练实测",
+    "doi": "10.52202/068431-1189",
+    "corpusKey": "conf/nips/DaoFERR22",
+    "inCorpus": true
+  },
+  {
+    "title": "Learning Fast Algorithms for Linear Transforms Using Butterfly Factorizations",
+    "year": 2019,
+    "venue": "ICML",
+    "key": "conf/icml/DaoGERR19",
+    "url": "https://proceedings.mlr.press/v97/dao19a.html",
+    "evidenceUrl": "https://proceedings.mlr.press/v97/dao19a/dao19a.pdf",
+    "axes": [
+      "axis-6",
+      "axis-8",
+      "axis-5"
+    ],
+    "why": "把线性变换写成一串稀疏蝶形矩阵的乘积。在作者测试的最高 1024 维上，学习得到的计算能以机器精度重现 Cooley–Tukey 快速傅里叶变换，运算量为 O(N log N)。",
+    "evidenceType": "矩阵构造与数值精度实验",
+    "corpusKey": "conf/icml/DaoGERR19",
+    "inCorpus": true
+  },
+  {
+    "title": "Fast and Accurate Least-Mean-Squares Solvers",
+    "year": 2019,
+    "venue": "NeurIPS",
+    "key": "conf/nips/MaaloufJF19",
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2019/hash/475fbefa9ebfba9233364533aafd02a3-Abstract.html",
+    "evidenceUrl": "https://neurips.cc/Conferences/2019/Awards",
+    "axes": [
+      "axis-6",
+      "axis-7"
+    ],
+    "why": "用 Carathéodory 定理从矩阵行的外积中选取加权子集，精确保留 Gram 矩阵，从而在压缩后的数据上求解最小二乘问题。获 NeurIPS 2019 杰出论文荣誉提名。",
+    "evidenceType": "数学构造与会议荣誉提名",
+    "corpusKey": "conf/nips/MaaloufJF19",
+    "inCorpus": true
+  },
+  {
+    "title": "Scalable Global Optimization via Local Bayesian Optimization",
+    "year": 2019,
+    "venue": "NeurIPS",
+    "key": "conf/nips/ErikssonPGTP19",
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2019/hash/6c990b7aca7bc7058f5e98ea909e924b-Abstract.html",
+    "evidenceUrl": "https://proceedings.neurips.cc/paper_files/paper/2019/file/6c990b7aca7bc7058f5e98ea909e924b-Paper.pdf#page=7",
+    "axes": [
+      "axis-7"
+    ],
+    "why": "在局部信赖域内用高斯过程拟合代价高昂的黑盒目标，按观察结果调整搜索范围。论文图 4 比较了 200 维 Ackley 函数上的方法，在一万次评估预算内，TuRBO-1 得到了所列方法中最低的目标值。",
+    "evidenceType": "受控黑盒优化基准",
+    "corpusKey": "conf/nips/ErikssonPGTP19",
+    "inCorpus": true
+  },
+  {
+    "title": "Denoising Diffusion Probabilistic Models",
+    "year": 2020,
+    "venue": "NeurIPS",
+    "key": "conf/nips/HoJA20",
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2020/hash/4c5bcfec8584af0d967f1ab10179ca4b-Abstract.html",
+    "evidenceUrl": "https://proceedings.neurips.cc/paper_files/paper/2020/file/4c5bcfec8584af0d967f1ab10179ca4b-Paper.pdf",
+    "axes": [
+      "axis-7",
+      "axis-5"
+    ],
+    "why": "把逐步加噪表示为马尔可夫链，用神经网络学习反向去噪，并把训练目标与去噪得分匹配联系起来。作者在 CIFAR-10 无条件图像生成实验中报告 FID 为 3.17。",
+    "evidenceType": "概率建模与生成基准",
+    "corpusKey": "conf/nips/HoJA20",
+    "inCorpus": true
+  },
+  {
+    "title": "Neural Ordinary Differential Equations",
+    "year": 2018,
+    "venue": "NeurIPS",
+    "key": "conf/nips/ChenRBD18",
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2018/hash/69386f6bb1dfed68692a24c8686939b9-Abstract.html",
+    "evidenceUrl": "https://neurips.cc/Conferences/2018/Awards",
+    "axes": [
+      "axis-8",
+      "axis-5"
+    ],
+    "why": "用神经网络表示隐藏状态的时间导数，再由常微分方程求解器得到输出。伴随方程计算训练梯度，无需保存前向求解的每个中间状态。获 NeurIPS 2018 最佳论文奖。",
+    "evidenceType": "微分方程方法与会议最佳论文奖",
+    "corpusKey": "conf/nips/ChenRBD18",
+    "inCorpus": true
+  }
+]

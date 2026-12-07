@@ -1,0 +1,79 @@
+name: Weekly bibliography
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '0 19 * * 6'  # Sunday 03:00 Asia/Taipei
+  workflow_dispatch:
+    inputs:
+      refresh:
+        description: Refresh from official sources before deployment
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+concurrency:
+  group: academic-peak-publication
+  cancel-in-progress: false
+env:
+  TZ: Asia/Taipei
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Refresh bibliographic evidence
+        if: github.event_name == 'schedule' || inputs.refresh
+        run: |
+          set -eu
+          python -m pip install -r requirements.txt
+          mkdir -p data/peak-source
+          cp data/coverage.json data/peak-source/coverage.json
+          python -u tools/peak-data/fetch.py
+          python -u tools/peak-data/affiliations.py data/peak-source
+          python -u tools/peak-data/recognition.py --works data/peak-source/works.jsonl.gz
+          python -u tools/peak-data/export_corpus.py
+      - name: Verify all shards and evidence links
+        run: python -u tools/peak-data/verify_export.py data
+      - name: Record the new dataset
+        if: github.event_name == 'schedule' || inputs.refresh
+        run: |
+          git add -- data/
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m "Refresh bibliography for $(date +%F)"
+            git push origin HEAD:main
+          fi
+      - name: Prepare public data directory
+        run: |
+          mkdir _site
+          cp index.html catalog.css catalog*.js _site/
+          mkdir _site/data
+          cp data/*.json data/*.jsonl.gz _site/data/
+          cp -R data/papers _site/data/papers
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+  deploy:
+    needs: publish
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    steps:
+      - id: publish
+        uses: actions/deploy-pages@v4

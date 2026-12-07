@@ -1,0 +1,7169 @@
+{
+  "edition": "CCF 第七版（2026年3月正式版）",
+  "listingCount": 340,
+  "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/",
+  "pdf": "https://kyc.lsu.edu.cn/_upload/article/files/20/77/2cbaa3754eb9aff9ed74cafed8ff/23a8de02-594c-445f-b084-69b0193c05b3.pdf",
+  "sha256": "271b630b576bf8a4f802e767f5694caded93680e22b3a19bef7902591c45c1d3",
+  "venues": [
+    {
+      "name": "TOCS",
+      "fullName": "ACM Transactions on Computer Systems",
+      "level": "A",
+      "kind": "journal",
+      "area": "计算机体系结构/并行与分布计算/存储系统",
+      "catalogPage": 2,
+      "catalogRow": 1,
+      "url": "http://dblp.uni-trier.de/db/journals/tocs/",
+      "stream": "journals/tocs",
+      "id": "journals/tocs",
+      "areas": [
+        "计算机体系结构/并行与分布计算/存储系统"
+      ],
+      "catalogRows": [
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "TOS",
+      "fullName": "ACM Transactions on Storage",
+      "level": "A",
+      "kind": "journal",
+      "area": "计算机体系结构/并行与分布计算/存储系统",
+      "catalogPage": 2,
+      "catalogRow": 2,
+      "url": "http://dblp.uni-trier.de/db/journals/tos/",
+      "stream": "journals/tos",
+      "id": "journals/tos",
+      "areas": [
+        "计算机体系结构/并行与分布计算/存储系统"
+      ],
+      "catalogRows": [
+        [
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "name": "TCAD",
+      "fullName": "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems",
+      "level": "A",
+      "kind": "journal",
+      "area": "计算机体系结构/并行与分布计算/存储系统",
+      "catalogPage": 2,
+      "catalogRow": 3,
+      "url": "http://dblp.uni-trier.de/db/journals/tcad/",
+      "stream": "journals/tcad",
+      "id": "journals/tcad",
+      "areas": [
+        "计算机体系结构/并行与分布计算/存储系统"
+      ],
+      "catalogRows": [
+        [
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "name": "TC",
+      "fullName": "IEEE Transactions on Computers",
+      "level": "A",
+      "kind": "journal",
+      "area": "计算机体系结构/并行与分布计算/存储系统",
+      "catalogPage": 2,
+      "catalogRow": 4,
+      "url": "http://dblp.uni-trier.de/db/journals/tc/index.html",
+      "stream": "journals/tc",
+      "id": "journals/tc",
+      "areas": [
+        "计算机体系结构/并行与分布计算/存储系统"
+      ],
+      "catalogRows": [
+        [
+          2,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "TPDS",
+      "fullName": "IEEE Transactions on Parallel and Distributed Systems",
+      "level": "A",
+      "kind": "journal",
+      "area": "计算机体系结构/并行与分布计算/存储系统",
+      "catalogPage": 2,
+      "catalogRow": 5,
+      "url": "http://dblp.uni-trier.de/db/journals/tpds/",
+      "stream": "journals/tpds",
+      "id": "journals/tpds",
+      "areas": [
+        "计算机体系结构/并行与分布计算/存储系统"
+      ],
+      "catalogRows": [
+        [
+          2,
+          5
+        ]
+      ]
+    },
+    {
+      "name": "TACO",
+      "fullName": "ACM Transactions on Architecture and Code Optimization",
+      "level": "A",
+      "kind": "journal",
+      "area": "计算机体系结构/并行与分布计算/存储系统",
+      "catalogPage": 2,
+      "catalogRow": 6,
+      "url": "http://dblp.uni-trier.de/db/journals/taco/",
+      "stream": "journals/taco",
+      "id": "journals/taco",
+      "areas": [
+        "计算机体系结构/并行与分布计算/存储系统"
+      ],
+      "catalogRows": [
+        [
+          2,
+          6
+        ]
+      ]
+    },
+    {
+      "name": "TAAS",
+      "fullName": "ACM Transactions on Autonomous and Adaptive Systems",
+      "level": "B",
+      "kind": "journal",
+      "area": "计算机体系结构/并行与分布计算/存储系统",
+      "catalogPage": 3,
+      "catalogRow": 1,
+      "url": "http://dblp.uni-trier.de/db/journals/taas/",
+      "stream": "journals/taas",
+      "id": "journals/taas",
+      "areas": [
+        "计算机体系结构/并行与分布计算/存储系统"
+      ],
+      "catalogRows": [
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "TODAES",
+      "fullName": "ACM Transactions on Design Automation of Electronic Systems",
+      "level": "B",
+      "kind": "journal",
+      "area": "计算机体系结构/并行与分布计算/存储系统",
+      "catalogPage": 3,
+      "catalogRow": 2,
+      "url": "http://dblp.uni-trier.de/db/journals/todaes/",
+      "stream": "journals/todaes",
+      "id": "journals/todaes",
+      "areas": [
+        "计算机体系结构/并行与分布计算/存储系统"
+      ],
+      "catalogRows": [
+        [
+          3,
+          2
+        ]
+      ]
+    },
+    {
+      "name": "TECS",
+      "fullName": "ACM Transactions on Embedded Computing Systems",
+      "level": "B",
+      "kind": "journal",
+      "area": "计算机体系结构/并行与分布计算/存储系统",
+      "catalogPage": 3,
+      "catalogRow": 3,
+      "url": "http://dblp.uni-trier.de/db/journals/tecs/",
+      "stream": "journals/tecs",
+      "id": "journals/tecs",
+      "areas": [
+        "计算机体系结构/并行与分布计算/存储系统"
+      ],
+      "catalogRows": [
+        [
+          3,
+          3
+        ]
+      ]
+    },
+    {
+      "name": "TRETS",
+      "fullName": "ACM Transactions on Reconfigurable Technology and Systems",
+      "level": "B",
+      "kind": "journal",
+      "area": "计算机体系结构/并行与分布计算/存储系统",
+      "catalogPage": 3,
+      "catalogRow": 4,
+      "url": "http://dblp.uni-trier.de/db/journals/trets/",
+      "stream": "journals/trets",
+      "id": "journals/trets",
+      "areas": [
+        "计算机体系结构/并行与分布计算/存储系统"
+      ],
+      "catalogRows": [
+        [
+          3,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "TVLSI",
+      "fullName": "IEEE Transactions on Very Large Scale Integration (VLSI) Systems",
+      "level": "B",
+      "kind": "journal",
+      "area": "计算机体系结构/并行与分布计算/存储系统",
+      "catalogPage": 3,
+      "catalogRow": 5,
+      "url": "http://dblp.uni-trier.de/db/journals/tvlsi/",
+      "stream": "journals/tvlsi",
+      "id": "journals/tvlsi",
+      "areas": [
+        "计算机体系结构/并行与分布计算/存储系统"
+      ],
+      "catalogRows": [
+        [
+          3,
+          5
+        ]
+      ]
+    },
+    {
+      "name": "JPDC",
+      "fullName": "Journal of Parallel and Distributed Computing",
+      "level": "B",
+      "kind": "journal",
+      "area": "计算机体系结构/并行与分布计算/存储系统",
+      "catalogPage": 3,
+      "catalogRow": 6,
+      "url": "http://dblp.uni-trier.de/db/journals/jpdc/",
+      "stream": "journals/jpdc",
+      "id": "journals/jpdc",
+      "areas": [
+        "计算机体系结构/并行与分布计算/存储系统"
+      ],
+      "catalogRows": [
+        [
+          3,
+          6
+        ]
+      ]
+    },
+    {
+      "name": "JSA",
+      "fullName": "Journal of Systems Architecture: Embedded Software Design",
+      "level": "B",
+      "kind": "journal",
+      "area": "计算机体系结构/并行与分布计算/存储系统",
+      "catalogPage": 3,
+      "catalogRow": 7,
+      "url": "http://dblp.uni-trier.de/db/journals/jsa/",
+      "stream": "journals/jsa",
+      "id": "journals/jsa",
+      "areas": [
+        "计算机体系结构/并行与分布计算/存储系统"
+      ],
+      "catalogRows": [
+        [
+          3,
+          7
+        ]
+      ]
+    },
+    {
+      "name": "Parallel Computing",
+      "fullName": "Parallel Computing",
+      "level": "B",
+      "kind": "journal",
+      "area": "计算机体系结构/并行与分布计算/存储系统",
+      "catalogPage": 3,
+      "catalogRow": 8,
+      "url": "https://dblp.org/db/journals/pc/index.html",
+      "stream": "journals/pc",
+      "id": "journals/pc",
+      "areas": [
+        "计算机体系结构/并行与分布计算/存储系统"
+      ],
+      "catalogRows": [
+        [
+          3,
+          8
+        ]
+      ]
+    },
+    {
+      "name": "Performance Evaluation: An International Journal",
+      "fullName": "Performance Evaluation: An International Journal",
+      "level": "B",
+      "kind": "journal",
+      "area": "计算机体系结构/并行与分布计算/存储系统",
+      "catalogPage": 3,
+      "catalogRow": 9,
+      "url": "https://dblp.org/db/journals/pe/index.html",
+      "stream": "journals/pe",
+      "id": "journals/pe",
+      "areas": [
+        "计算机体系结构/并行与分布计算/存储系统"
+      ],
+      "catalogRows": [
+        [
+          3,
+          9
+        ]
+      ]
+    },
+    {
+      "name": "TCC",
+      "fullName": "IEEE Transactions on Cloud Computing",
+      "level": "B",
+      "kind": "journal",
+      "area": "计算机体系结构/并行与分布计算/存储系统",
+      "catalogPage": 3,
+      "catalogRow": 10,
+      "url": "https://dblp.uni-trier.de/db/journals/tcc/",
+      "stream": "journals/tcc",
+      "id": "journals/tcc",
+      "areas": [
+        "计算机体系结构/并行与分布计算/存储系统"
+      ],
+      "catalogRows": [
+        [
+          3,
+          10
+        ]
+      ]
+    },
+    {
+      "name": "PPoPP",
+      "fullName": "ACM SIGPLAN Symposium on Principles & Practice of Parallel Programming",
+      "level": "A",
+      "kind": "conference",
+      "area": "计算机体系结构/并行与分布计算/存储系统",
+      "catalogPage": 5,
+      "catalogRow": 1,
+      "url": "http://dblp.uni-trier.de/db/conf/ppopp/",
+      "stream": "conf/ppopp",
+      "id": "conf/ppopp",
+      "areas": [
+        "计算机体系结构/并行与分布计算/存储系统"
+      ],
+      "catalogRows": [
+        [
+          5,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "FAST",
+      "fullName": "USENIX Conference on File and Storage Technologies",
+      "level": "A",
+      "kind": "conference",
+      "area": "计算机体系结构/并行与分布计算/存储系统",
+      "catalogPage": 5,
+      "catalogRow": 2,
+      "url": "http://dblp.uni-trier.de/db/conf/fast/",
+      "stream": "conf/fast",
+      "id": "conf/fast",
+      "areas": [
+        "计算机体系结构/并行与分布计算/存储系统"
+      ],
+      "catalogRows": [
+        [
+          5,
+          2
+        ]
+      ]
+    },
+    {
+      "name": "DAC",
+      "fullName": "Design Automation Conference",
+      "level": "A",
+      "kind": "conference",
+      "area": "计算机体系结构/并行与分布计算/存储系统",
+      "catalogPage": 5,
+      "catalogRow": 3,
+      "url": "https://dblp.uni-trier.de/db/conf/dac/",
+      "stream": "conf/dac",
+      "id": "conf/dac",
+      "areas": [
+        "计算机体系结构/并行与分布计算/存储系统"
+      ],
+      "catalogRows": [
+        [
+          5,
+          3
+        ]
+      ]
+    },
+    {
+      "name": "HPCA",
+      "fullName": "IEEE International Symposium on High Performance Computer Architecture",
+      "level": "A",
+      "kind": "conference",
+      "area": "计算机体系结构/并行与分布计算/存储系统",
+      "catalogPage": 5,
+      "catalogRow": 4,
+      "url": "http://dblp.uni-trier.de/db/conf/hpca/",
+      "stream": "conf/hpca",
+      "id": "conf/hpca",
+      "areas": [
+        "计算机体系结构/并行与分布计算/存储系统"
+      ],
+      "catalogRows": [
+        [
+          5,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "MICRO",
+      "fullName": "IEEE/ACM International Symposium on Microarchitecture",
+      "level": "A",
+      "kind": "conference",
+      "area": "计算机体系结构/并行与分布计算/存储系统",
+      "catalogPage": 5,
+      "catalogRow": 5,
+      "url": "https://dblp.uni-trier.de/db/conf/micro/index.html",
+      "stream": "conf/micro",
+      "id": "conf/micro",
+      "areas": [
+        "计算机体系结构/并行与分布计算/存储系统"
+      ],
+      "catalogRows": [
+        [
+          5,
+          5
+        ]
+      ]
+    },
+    {
+      "name": "SC",
+      "fullName": "International Conference for High Performance Computing, Networking, Storage, and Analysis",
+      "level": "A",
+      "kind": "conference",
+      "area": "计算机体系结构/并行与分布计算/存储系统",
+      "catalogPage": 5,
+      "catalogRow": 6,
+      "url": "http://dblp.uni-trier.de/db/conf/sc/",
+      "stream": "conf/sc",
+      "id": "conf/sc",
+      "areas": [
+        "计算机体系结构/并行与分布计算/存储系统"
+      ],
+      "catalogRows": [
+        [
+          5,
+          6
+        ]
+      ]
+    },
+    {
+      "name": "ASPLOS",
+      "fullName": "International Conference on Architectural Support for Programming Languages and Operating Systems",
+      "level": "A",
+      "kind": "conference",
+      "area": "计算机体系结构/并行与分布计算/存储系统",
+      "catalogPage": 5,
+      "catalogRow": 7,
+      "url": "http://dblp.uni-trier.de/db/conf/asplos/",
+      "stream": "conf/asplos",
+      "id": "conf/asplos",
+      "areas": [
+        "计算机体系结构/并行与分布计算/存储系统"
+      ],
+      "catalogRows": [
+        [
+          5,
+          7
+        ]
+      ]
+    },
+    {
+      "name": "ISCA",
+      "fullName": "International Symposium on Computer Architecture",
+      "level": "A",
+      "kind": "conference",
+      "area": "计算机体系结构/并行与分布计算/存储系统",
+      "catalogPage": 5,
+      "catalogRow": 8,
+      "url": "http://dblp.uni-trier.de/db/conf/isca/",
+      "stream": "conf/isca",
+      "id": "conf/isca",
+      "areas": [
+        "计算机体系结构/并行与分布计算/存储系统"
+      ],
+      "catalogRows": [
+        [
+          5,
+          8
+        ]
+      ]
+    },
+    {
+      "name": "ACM SIGOPS ATC （原USENIX ATC）",
+      "fullName": "ACM SIGOPS Annual Technical Conference",
+      "level": "A",
+      "kind": "conference",
+      "area": "计算机体系结构/并行与分布计算/存储系统",
+      "catalogPage": 5,
+      "catalogRow": 9,
+      "url": "http://dblp.uni-trier.de/db/conf/usenix/index.html",
+      "stream": "conf/usenix",
+      "id": "conf/usenix",
+      "areas": [
+        "计算机体系结构/并行与分布计算/存储系统"
+      ],
+      "catalogRows": [
+        [
+          5,
+          9
+        ]
+      ]
+    },
+    {
+      "name": "EuroSys",
+      "fullName": "European Conference on Computer Systems",
+      "level": "A",
+      "kind": "conference",
+      "area": "计算机体系结构/并行与分布计算/存储系统",
+      "catalogPage": 5,
+      "catalogRow": 10,
+      "url": "http://dblp.uni-trier.de/db/conf/eurosys/",
+      "stream": "conf/eurosys",
+      "id": "conf/eurosys",
+      "areas": [
+        "计算机体系结构/并行与分布计算/存储系统"
+      ],
+      "catalogRows": [
+        [
+          5,
+          10
+        ]
+      ]
+    },
+    {
+      "name": "HPDC",
+      "fullName": "The International ACM Symposium on High-Performance Parallel and Distributed Computing",
+      "level": "A",
+      "kind": "conference",
+      "area": "计算机体系结构/并行与分布计算/存储系统",
+      "catalogPage": 5,
+      "catalogRow": 11,
+      "url": "http://dblp.uni-trier.de/db/conf/hpdc/",
+      "stream": "conf/hpdc",
+      "id": "conf/hpdc",
+      "areas": [
+        "计算机体系结构/并行与分布计算/存储系统"
+      ],
+      "catalogRows": [
+        [
+          5,
+          11
+        ]
+      ]
+    },
+    {
+      "name": "SoCC",
+      "fullName": "ACM Symposium on Cloud Computing",
+      "level": "B",
+      "kind": "conference",
+      "area": "计算机体系结构/并行与分布计算/存储系统",
+      "catalogPage": 6,
+      "catalogRow": 1,
+      "url": "http://dblp.uni-trier.de/db/conf/cloud/",
+      "stream": "conf/cloud",
+      "id": "conf/cloud",
+      "areas": [
+        "计算机体系结构/并行与分布计算/存储系统"
+      ],
+      "catalogRows": [
+        [
+          6,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "SPAA",
+      "fullName": "ACM Symposium on Parallelism in Algorithms and Architectures",
+      "level": "B",
+      "kind": "conference",
+      "area": "计算机体系结构/并行与分布计算/存储系统",
+      "catalogPage": 6,
+      "catalogRow": 2,
+      "url": "http://dblp.uni-trier.de/db/conf/spaa/",
+      "stream": "conf/spaa",
+      "id": "conf/spaa",
+      "areas": [
+        "计算机体系结构/并行与分布计算/存储系统"
+      ],
+      "catalogRows": [
+        [
+          6,
+          2
+        ]
+      ]
+    },
+    {
+      "name": "PODC",
+      "fullName": "ACM Symposium on Principles of Distributed Computing",
+      "level": "B",
+      "kind": "conference",
+      "area": "计算机体系结构/并行与分布计算/存储系统",
+      "catalogPage": 6,
+      "catalogRow": 3,
+      "url": "http://dblp.uni-trier.de/db/conf/podc/",
+      "stream": "conf/podc",
+      "id": "conf/podc",
+      "areas": [
+        "计算机体系结构/并行与分布计算/存储系统"
+      ],
+      "catalogRows": [
+        [
+          6,
+          3
+        ]
+      ]
+    },
+    {
+      "name": "FPGA",
+      "fullName": "ACM/SIGDA International Symposium on Field-Programmable Gate Arrays",
+      "level": "B",
+      "kind": "conference",
+      "area": "计算机体系结构/并行与分布计算/存储系统",
+      "catalogPage": 6,
+      "catalogRow": 4,
+      "url": "http://dblp.uni-trier.de/db/conf/fpga/",
+      "stream": "conf/fpga",
+      "id": "conf/fpga",
+      "areas": [
+        "计算机体系结构/并行与分布计算/存储系统"
+      ],
+      "catalogRows": [
+        [
+          6,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "CGO",
+      "fullName": "The International Symposium on Code Generation and Optimization",
+      "level": "B",
+      "kind": "conference",
+      "area": "计算机体系结构/并行与分布计算/存储系统",
+      "catalogPage": 6,
+      "catalogRow": 5,
+      "url": "http://dblp.uni-trier.de/db/conf/cgo/",
+      "stream": "conf/cgo",
+      "id": "conf/cgo",
+      "areas": [
+        "计算机体系结构/并行与分布计算/存储系统"
+      ],
+      "catalogRows": [
+        [
+          6,
+          5
+        ]
+      ]
+    },
+    {
+      "name": "DATE",
+      "fullName": "Design, Automation & Test in Europe",
+      "level": "B",
+      "kind": "conference",
+      "area": "计算机体系结构/并行与分布计算/存储系统",
+      "catalogPage": 6,
+      "catalogRow": 6,
+      "url": "http://dblp.uni-trier.de/db/conf/date/",
+      "stream": "conf/date",
+      "id": "conf/date",
+      "areas": [
+        "计算机体系结构/并行与分布计算/存储系统"
+      ],
+      "catalogRows": [
+        [
+          6,
+          6
+        ]
+      ]
+    },
+    {
+      "name": "HOT CHIPS",
+      "fullName": "Hot Chips: A Symposium on High Performance Chips",
+      "level": "B",
+      "kind": "conference",
+      "area": "计算机体系结构/并行与分布计算/存储系统",
+      "catalogPage": 6,
+      "catalogRow": 7,
+      "url": "https://dblp.org/db/conf/hotchips/index.html",
+      "stream": "conf/hotchips",
+      "id": "conf/hotchips",
+      "areas": [
+        "计算机体系结构/并行与分布计算/存储系统"
+      ],
+      "catalogRows": [
+        [
+          6,
+          7
+        ]
+      ]
+    },
+    {
+      "name": "CLUSTER",
+      "fullName": "IEEE International Conference on Cluster Computing",
+      "level": "B",
+      "kind": "conference",
+      "area": "计算机体系结构/并行与分布计算/存储系统",
+      "catalogPage": 6,
+      "catalogRow": 8,
+      "url": "https://dblp.uni-trier.de/db/conf/cluster/",
+      "stream": "conf/cluster",
+      "id": "conf/cluster",
+      "areas": [
+        "计算机体系结构/并行与分布计算/存储系统"
+      ],
+      "catalogRows": [
+        [
+          6,
+          8
+        ]
+      ]
+    },
+    {
+      "name": "ICCD",
+      "fullName": "International Conference on Computer Design",
+      "level": "B",
+      "kind": "conference",
+      "area": "计算机体系结构/并行与分布计算/存储系统",
+      "catalogPage": 6,
+      "catalogRow": 9,
+      "url": "http://dblp.uni-trier.de/db/conf/iccd/",
+      "stream": "conf/iccd",
+      "id": "conf/iccd",
+      "areas": [
+        "计算机体系结构/并行与分布计算/存储系统"
+      ],
+      "catalogRows": [
+        [
+          6,
+          9
+        ]
+      ]
+    },
+    {
+      "name": "ICCAD",
+      "fullName": "International Conference on Computer-Aided Design",
+      "level": "B",
+      "kind": "conference",
+      "area": "计算机体系结构/并行与分布计算/存储系统",
+      "catalogPage": 6,
+      "catalogRow": 10,
+      "url": "http://dblp.uni-trier.de/db/conf/iccad/",
+      "stream": "conf/iccad",
+      "id": "conf/iccad",
+      "areas": [
+        "计算机体系结构/并行与分布计算/存储系统"
+      ],
+      "catalogRows": [
+        [
+          6,
+          10
+        ]
+      ]
+    },
+    {
+      "name": "ICDCS",
+      "fullName": "IEEE International Conference on Distributed Computing Systems",
+      "level": "B",
+      "kind": "conference",
+      "area": "计算机体系结构/并行与分布计算/存储系统",
+      "catalogPage": 6,
+      "catalogRow": 11,
+      "url": "http://dblp.uni-trier.de/db/conf/icdcs/",
+      "stream": "conf/icdcs",
+      "id": "conf/icdcs",
+      "areas": [
+        "计算机体系结构/并行与分布计算/存储系统"
+      ],
+      "catalogRows": [
+        [
+          6,
+          11
+        ]
+      ]
+    },
+    {
+      "name": "CODES+ISSS",
+      "fullName": "International Conference on Hardware/Software Co-design and System Synthesis",
+      "level": "B",
+      "kind": "conference",
+      "area": "计算机体系结构/并行与分布计算/存储系统",
+      "catalogPage": 6,
+      "catalogRow": 12,
+      "url": "https://dblp.uni-trier.de/db/conf/codesisss/index.html",
+      "stream": "conf/codesisss",
+      "id": "conf/codesisss",
+      "areas": [
+        "计算机体系结构/并行与分布计算/存储系统"
+      ],
+      "catalogRows": [
+        [
+          6,
+          12
+        ]
+      ]
+    },
+    {
+      "name": "HiPEAC",
+      "fullName": "International Conference on High Performance and Embedded Architectures and Compilers",
+      "level": "B",
+      "kind": "conference",
+      "area": "计算机体系结构/并行与分布计算/存储系统",
+      "catalogPage": 6,
+      "catalogRow": 13,
+      "url": "http://dblp.uni-trier.de/db/conf/hipeac/",
+      "stream": "conf/hipeac",
+      "id": "conf/hipeac",
+      "areas": [
+        "计算机体系结构/并行与分布计算/存储系统"
+      ],
+      "catalogRows": [
+        [
+          6,
+          13
+        ]
+      ]
+    },
+    {
+      "name": "SIGMETRICS",
+      "fullName": "International Conference on Measurement and Modeling of Computer Systems",
+      "level": "B",
+      "kind": "conference",
+      "area": "计算机体系结构/并行与分布计算/存储系统",
+      "catalogPage": 7,
+      "catalogRow": 14,
+      "url": "http://dblp.uni-trier.de/db/conf/sigmetrics/",
+      "stream": "conf/sigmetrics",
+      "id": "conf/sigmetrics",
+      "areas": [
+        "计算机体系结构/并行与分布计算/存储系统"
+      ],
+      "catalogRows": [
+        [
+          7,
+          14
+        ]
+      ]
+    },
+    {
+      "name": "PACT",
+      "fullName": "International Conference on Parallel Architectures and Compilation Techniques",
+      "level": "B",
+      "kind": "conference",
+      "area": "计算机体系结构/并行与分布计算/存储系统",
+      "catalogPage": 7,
+      "catalogRow": 15,
+      "url": "http://dblp.uni-trier.de/db/conf/IEEEpact/",
+      "stream": "conf/IEEEpact",
+      "id": "conf/IEEEpact",
+      "areas": [
+        "计算机体系结构/并行与分布计算/存储系统"
+      ],
+      "catalogRows": [
+        [
+          7,
+          15
+        ]
+      ]
+    },
+    {
+      "name": "ICPP",
+      "fullName": "International Conference on Parallel Processing",
+      "level": "B",
+      "kind": "conference",
+      "area": "计算机体系结构/并行与分布计算/存储系统",
+      "catalogPage": 7,
+      "catalogRow": 16,
+      "url": "http://dblp.uni-trier.de/db/conf/icpp/",
+      "stream": "conf/icpp",
+      "id": "conf/icpp",
+      "areas": [
+        "计算机体系结构/并行与分布计算/存储系统"
+      ],
+      "catalogRows": [
+        [
+          7,
+          16
+        ]
+      ]
+    },
+    {
+      "name": "ICS",
+      "fullName": "International Conference on Supercomputing",
+      "level": "B",
+      "kind": "conference",
+      "area": "计算机体系结构/并行与分布计算/存储系统",
+      "catalogPage": 7,
+      "catalogRow": 17,
+      "url": "http://dblp.uni-trier.de/db/conf/ics/",
+      "stream": "conf/ics",
+      "id": "conf/ics",
+      "areas": [
+        "计算机体系结构/并行与分布计算/存储系统"
+      ],
+      "catalogRows": [
+        [
+          7,
+          17
+        ]
+      ]
+    },
+    {
+      "name": "VEE",
+      "fullName": "International Conference on Virtual Execution Environments",
+      "level": "B",
+      "kind": "conference",
+      "area": "计算机体系结构/并行与分布计算/存储系统",
+      "catalogPage": 7,
+      "catalogRow": 18,
+      "url": "http://dblp.uni-trier.de/db/conf/vee/",
+      "stream": "conf/vee",
+      "id": "conf/vee",
+      "areas": [
+        "计算机体系结构/并行与分布计算/存储系统"
+      ],
+      "catalogRows": [
+        [
+          7,
+          18
+        ]
+      ]
+    },
+    {
+      "name": "IPDPS",
+      "fullName": "IEEE International Parallel & Distributed Processing Symposium",
+      "level": "B",
+      "kind": "conference",
+      "area": "计算机体系结构/并行与分布计算/存储系统",
+      "catalogPage": 7,
+      "catalogRow": 19,
+      "url": "http://dblp.uni-trier.de/db/conf/ipps/",
+      "stream": "conf/ipps",
+      "id": "conf/ipps",
+      "areas": [
+        "计算机体系结构/并行与分布计算/存储系统"
+      ],
+      "catalogRows": [
+        [
+          7,
+          19
+        ]
+      ]
+    },
+    {
+      "name": "Performance",
+      "fullName": "International Symposium on Computer Performance, Modeling, Measurements and Evaluation",
+      "level": "B",
+      "kind": "conference",
+      "area": "计算机体系结构/并行与分布计算/存储系统",
+      "catalogPage": 7,
+      "catalogRow": 20,
+      "url": "http://dblp.uni-trier.de/db/conf/performance/",
+      "stream": "conf/performance",
+      "id": "conf/performance",
+      "areas": [
+        "计算机体系结构/并行与分布计算/存储系统"
+      ],
+      "catalogRows": [
+        [
+          7,
+          20
+        ]
+      ]
+    },
+    {
+      "name": "ITC",
+      "fullName": "International Test Conference",
+      "level": "B",
+      "kind": "conference",
+      "area": "计算机体系结构/并行与分布计算/存储系统",
+      "catalogPage": 7,
+      "catalogRow": 21,
+      "url": "http://dblp.uni-trier.de/db/conf/itc/",
+      "stream": "conf/itc",
+      "id": "conf/itc",
+      "areas": [
+        "计算机体系结构/并行与分布计算/存储系统"
+      ],
+      "catalogRows": [
+        [
+          7,
+          21
+        ]
+      ]
+    },
+    {
+      "name": "LISA",
+      "fullName": "Large Installation System Administration Conference",
+      "level": "B",
+      "kind": "conference",
+      "area": "计算机体系结构/并行与分布计算/存储系统",
+      "catalogPage": 7,
+      "catalogRow": 22,
+      "url": "http://dblp.uni-trier.de/db/conf/lisa/",
+      "stream": "conf/lisa",
+      "id": "conf/lisa",
+      "areas": [
+        "计算机体系结构/并行与分布计算/存储系统"
+      ],
+      "catalogRows": [
+        [
+          7,
+          22
+        ]
+      ]
+    },
+    {
+      "name": "MSST",
+      "fullName": "Mass Storage Systems and Technologies",
+      "level": "B",
+      "kind": "conference",
+      "area": "计算机体系结构/并行与分布计算/存储系统",
+      "catalogPage": 7,
+      "catalogRow": 23,
+      "url": "http://dblp.uni-trier.de/db/conf/mss/",
+      "stream": "conf/mss",
+      "id": "conf/mss",
+      "areas": [
+        "计算机体系结构/并行与分布计算/存储系统"
+      ],
+      "catalogRows": [
+        [
+          7,
+          23
+        ]
+      ]
+    },
+    {
+      "name": "RTAS",
+      "fullName": "IEEE Real-Time and Embedded Technology and Applications Symposium",
+      "level": "B",
+      "kind": "conference",
+      "area": "计算机体系结构/并行与分布计算/存储系统",
+      "catalogPage": 7,
+      "catalogRow": 24,
+      "url": "http://dblp.uni-trier.de/db/conf/rtas/",
+      "stream": "conf/rtas",
+      "id": "conf/rtas",
+      "areas": [
+        "计算机体系结构/并行与分布计算/存储系统"
+      ],
+      "catalogRows": [
+        [
+          7,
+          24
+        ]
+      ]
+    },
+    {
+      "name": "Euro-Par",
+      "fullName": "European Conference on Parallel and Distributed Computing Springer",
+      "level": "B",
+      "kind": "conference",
+      "area": "计算机体系结构/并行与分布计算/存储系统",
+      "catalogPage": 7,
+      "catalogRow": 25,
+      "url": "http://dblp.uni-trier.de/db/conf/europar/",
+      "stream": "conf/europar",
+      "id": "conf/europar",
+      "areas": [
+        "计算机体系结构/并行与分布计算/存储系统"
+      ],
+      "catalogRows": [
+        [
+          7,
+          25
+        ]
+      ]
+    },
+    {
+      "name": "ISCAS",
+      "fullName": "IEEE International Symposium on Circuits and Systems",
+      "level": "B",
+      "kind": "conference",
+      "area": "计算机体系结构/并行与分布计算/存储系统",
+      "catalogPage": 7,
+      "catalogRow": 26,
+      "url": "http://dblp.uni-trier.de/db/conf/iscas/",
+      "stream": "conf/iscas",
+      "id": "conf/iscas",
+      "areas": [
+        "计算机体系结构/并行与分布计算/存储系统"
+      ],
+      "catalogRows": [
+        [
+          7,
+          26
+        ]
+      ]
+    },
+    {
+      "name": "JSAC",
+      "fullName": "IEEE Journal on Selected Areas in Communications",
+      "level": "A",
+      "kind": "journal",
+      "area": "计算机网络",
+      "catalogPage": 10,
+      "catalogRow": 1,
+      "url": "http://dblp.uni-trier.de/db/journals/jsac/",
+      "stream": "journals/jsac",
+      "id": "journals/jsac",
+      "areas": [
+        "计算机网络"
+      ],
+      "catalogRows": [
+        [
+          10,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "TMC",
+      "fullName": "IEEE Transactions on Mobile Computing",
+      "level": "A",
+      "kind": "journal",
+      "area": "计算机网络",
+      "catalogPage": 10,
+      "catalogRow": 2,
+      "url": "http://dblp.uni-trier.de/db/journals/tmc/",
+      "stream": "journals/tmc",
+      "id": "journals/tmc",
+      "areas": [
+        "计算机网络"
+      ],
+      "catalogRows": [
+        [
+          10,
+          2
+        ]
+      ]
+    },
+    {
+      "name": "TON",
+      "fullName": "IEEE Transactions on Networking （原IEEE/ACM Transactions on Networking）",
+      "level": "A",
+      "kind": "journal",
+      "area": "计算机网络",
+      "catalogPage": 10,
+      "catalogRow": 3,
+      "url": "http://dblp.uni-trier.de/db/journals/ton/",
+      "stream": "journals/ton",
+      "id": "journals/ton",
+      "areas": [
+        "计算机网络"
+      ],
+      "catalogRows": [
+        [
+          10,
+          3
+        ]
+      ]
+    },
+    {
+      "name": "TOIT",
+      "fullName": "ACM Transactions on Internet Technology",
+      "level": "B",
+      "kind": "journal",
+      "area": "计算机网络",
+      "catalogPage": 11,
+      "catalogRow": 1,
+      "url": "http://dblp.uni-trier.de/db/journals/toit/",
+      "stream": "journals/toit",
+      "id": "journals/toit",
+      "areas": [
+        "计算机网络"
+      ],
+      "catalogRows": [
+        [
+          11,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "TOMM",
+      "fullName": "ACM Transactions on Multimedia Computing, Communications and Applications",
+      "level": "B",
+      "kind": "journal",
+      "area": "计算机网络",
+      "catalogPage": 11,
+      "catalogRow": 2,
+      "url": "http://dblp.uni-trier.de/db/journals/tomccap/",
+      "stream": "journals/tomccap",
+      "id": "journals/tomccap",
+      "areas": [
+        "计算机网络",
+        "计算机图形学与多媒体"
+      ],
+      "catalogRows": [
+        [
+          11,
+          2
+        ],
+        [
+          45,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "TOSN",
+      "fullName": "ACM Transactions on Sensor Networks",
+      "level": "B",
+      "kind": "journal",
+      "area": "计算机网络",
+      "catalogPage": 11,
+      "catalogRow": 3,
+      "url": "http://dblp.uni-trier.de/db/journals/tosn/",
+      "stream": "journals/tosn",
+      "id": "journals/tosn",
+      "areas": [
+        "计算机网络"
+      ],
+      "catalogRows": [
+        [
+          11,
+          3
+        ]
+      ]
+    },
+    {
+      "name": "CN",
+      "fullName": "Computer Networks",
+      "level": "B",
+      "kind": "journal",
+      "area": "计算机网络",
+      "catalogPage": 11,
+      "catalogRow": 4,
+      "url": "http://dblp.uni-trier.de/db/journals/cn/",
+      "stream": "journals/cn",
+      "id": "journals/cn",
+      "areas": [
+        "计算机网络"
+      ],
+      "catalogRows": [
+        [
+          11,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "TCOM",
+      "fullName": "IEEE Transactions on Communications",
+      "level": "B",
+      "kind": "journal",
+      "area": "计算机网络",
+      "catalogPage": 11,
+      "catalogRow": 5,
+      "url": "http://dblp.uni-trier.de/db/journals/tcom/",
+      "stream": "journals/tcom",
+      "id": "journals/tcom",
+      "areas": [
+        "计算机网络"
+      ],
+      "catalogRows": [
+        [
+          11,
+          5
+        ]
+      ]
+    },
+    {
+      "name": "TWC",
+      "fullName": "IEEE Transactions on Wireless Communications",
+      "level": "B",
+      "kind": "journal",
+      "area": "计算机网络",
+      "catalogPage": 11,
+      "catalogRow": 6,
+      "url": "http://dblp.uni-trier.de/db/journals/twc/",
+      "stream": "journals/twc",
+      "id": "journals/twc",
+      "areas": [
+        "计算机网络"
+      ],
+      "catalogRows": [
+        [
+          11,
+          6
+        ]
+      ]
+    },
+    {
+      "name": "SIGCOMM",
+      "fullName": "ACM International Conference on Applications, Technologies, Architectures, and Protocols for Computer Communication",
+      "level": "A",
+      "kind": "conference",
+      "area": "计算机网络",
+      "catalogPage": 13,
+      "catalogRow": 1,
+      "url": "http://dblp.uni-trier.de/db/conf/sigcomm/index.html",
+      "stream": "conf/sigcomm",
+      "id": "conf/sigcomm",
+      "areas": [
+        "计算机网络"
+      ],
+      "catalogRows": [
+        [
+          13,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "MobiCom",
+      "fullName": "ACM International Conference on Mobile Computing and Networking",
+      "level": "A",
+      "kind": "conference",
+      "area": "计算机网络",
+      "catalogPage": 13,
+      "catalogRow": 2,
+      "url": "http://dblp.uni-trier.de/db/conf/mobicom/",
+      "stream": "conf/mobicom",
+      "id": "conf/mobicom",
+      "areas": [
+        "计算机网络"
+      ],
+      "catalogRows": [
+        [
+          13,
+          2
+        ]
+      ]
+    },
+    {
+      "name": "INFOCOM",
+      "fullName": "IEEE International Conference on Computer Communications",
+      "level": "A",
+      "kind": "conference",
+      "area": "计算机网络",
+      "catalogPage": 13,
+      "catalogRow": 3,
+      "url": "http://dblp.uni-trier.de/db/conf/infocom/",
+      "stream": "conf/infocom",
+      "id": "conf/infocom",
+      "areas": [
+        "计算机网络"
+      ],
+      "catalogRows": [
+        [
+          13,
+          3
+        ]
+      ]
+    },
+    {
+      "name": "NSDI",
+      "fullName": "Symposium on Network System Design and Implementation",
+      "level": "A",
+      "kind": "conference",
+      "area": "计算机网络",
+      "catalogPage": 13,
+      "catalogRow": 4,
+      "url": "http://dblp.uni-trier.de/db/conf/nsdi/",
+      "stream": "conf/nsdi",
+      "id": "conf/nsdi",
+      "areas": [
+        "计算机网络"
+      ],
+      "catalogRows": [
+        [
+          13,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "SenSys",
+      "fullName": "ACM Conference on Embedded Networked Sensor Systems",
+      "level": "B",
+      "kind": "conference",
+      "area": "计算机网络",
+      "catalogPage": 14,
+      "catalogRow": 1,
+      "url": "http://dblp.uni-trier.de/db/conf/sensys/",
+      "stream": "conf/sensys",
+      "id": "conf/sensys",
+      "areas": [
+        "计算机网络"
+      ],
+      "catalogRows": [
+        [
+          14,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "CoNEXT",
+      "fullName": "ACM International Conference on Emerging Networking Experiments and Technologies",
+      "level": "B",
+      "kind": "conference",
+      "area": "计算机网络",
+      "catalogPage": 14,
+      "catalogRow": 2,
+      "url": "http://dblp.uni-trier.de/db/conf/conext/",
+      "stream": "conf/conext",
+      "id": "conf/conext",
+      "areas": [
+        "计算机网络"
+      ],
+      "catalogRows": [
+        [
+          14,
+          2
+        ]
+      ]
+    },
+    {
+      "name": "SECON",
+      "fullName": "IEEE International Conference on Sensing, Communication, and Networking",
+      "level": "B",
+      "kind": "conference",
+      "area": "计算机网络",
+      "catalogPage": 14,
+      "catalogRow": 3,
+      "url": "http://dblp.uni-trier.de/db/conf/secon/",
+      "stream": "conf/secon",
+      "id": "conf/secon",
+      "areas": [
+        "计算机网络"
+      ],
+      "catalogRows": [
+        [
+          14,
+          3
+        ]
+      ]
+    },
+    {
+      "name": "IPSN",
+      "fullName": "International Conference on Information Processing in Sensor Networks",
+      "level": "B",
+      "kind": "conference",
+      "area": "计算机网络",
+      "catalogPage": 14,
+      "catalogRow": 4,
+      "url": "http://dblp.uni-trier.de/db/conf/ipsn/",
+      "stream": "conf/ipsn",
+      "id": "conf/ipsn",
+      "areas": [
+        "计算机网络"
+      ],
+      "catalogRows": [
+        [
+          14,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "MobiSys",
+      "fullName": "ACM International Conference on Mobile Systems, Applications, and Services",
+      "level": "B",
+      "kind": "conference",
+      "area": "计算机网络",
+      "catalogPage": 14,
+      "catalogRow": 5,
+      "url": "http://dblp.uni-trier.de/db/conf/mobisys/",
+      "stream": "conf/mobisys",
+      "id": "conf/mobisys",
+      "areas": [
+        "计算机网络"
+      ],
+      "catalogRows": [
+        [
+          14,
+          5
+        ]
+      ]
+    },
+    {
+      "name": "ICNP",
+      "fullName": "IEEE International Conference on Network Protocols",
+      "level": "B",
+      "kind": "conference",
+      "area": "计算机网络",
+      "catalogPage": 14,
+      "catalogRow": 6,
+      "url": "http://dblp.uni-trier.de/db/conf/icnp/",
+      "stream": "conf/icnp",
+      "id": "conf/icnp",
+      "areas": [
+        "计算机网络"
+      ],
+      "catalogRows": [
+        [
+          14,
+          6
+        ]
+      ]
+    },
+    {
+      "name": "MobiHoc",
+      "fullName": "International Symposium on Theory, Algorithmic Foundations, and Protocol Design for Mobile Networks and Mobile Computing",
+      "level": "B",
+      "kind": "conference",
+      "area": "计算机网络",
+      "catalogPage": 14,
+      "catalogRow": 7,
+      "url": "http://dblp.uni-trier.de/db/conf/mobihoc/",
+      "stream": "conf/mobihoc",
+      "id": "conf/mobihoc",
+      "areas": [
+        "计算机网络"
+      ],
+      "catalogRows": [
+        [
+          14,
+          7
+        ]
+      ]
+    },
+    {
+      "name": "NOSSDAV",
+      "fullName": "International Workshop on Network and Operating System Support for Digital Audio and Video",
+      "level": "B",
+      "kind": "conference",
+      "area": "计算机网络",
+      "catalogPage": 14,
+      "catalogRow": 8,
+      "url": "http://dblp.uni-trier.de/db/conf/nossdav/",
+      "stream": "conf/nossdav",
+      "id": "conf/nossdav",
+      "areas": [
+        "计算机网络"
+      ],
+      "catalogRows": [
+        [
+          14,
+          8
+        ]
+      ]
+    },
+    {
+      "name": "IWQoS",
+      "fullName": "IEEE/ACM International Workshop on Quality of Service",
+      "level": "B",
+      "kind": "conference",
+      "area": "计算机网络",
+      "catalogPage": 14,
+      "catalogRow": 9,
+      "url": "http://dblp.uni-trier.de/db/conf/iwqos/",
+      "stream": "conf/iwqos",
+      "id": "conf/iwqos",
+      "areas": [
+        "计算机网络"
+      ],
+      "catalogRows": [
+        [
+          14,
+          9
+        ]
+      ]
+    },
+    {
+      "name": "IMC",
+      "fullName": "ACM Internet Measurement Conference",
+      "level": "B",
+      "kind": "conference",
+      "area": "计算机网络",
+      "catalogPage": 14,
+      "catalogRow": 10,
+      "url": "http://dblp.uni-trier.de/db/conf/imc/",
+      "stream": "conf/imc",
+      "id": "conf/imc",
+      "areas": [
+        "计算机网络"
+      ],
+      "catalogRows": [
+        [
+          14,
+          10
+        ]
+      ]
+    },
+    {
+      "name": "TDSC",
+      "fullName": "IEEE Transactions on Dependable and Secure Computing",
+      "level": "A",
+      "kind": "journal",
+      "area": "网络与信息安全",
+      "catalogPage": 17,
+      "catalogRow": 1,
+      "url": "http://dblp.uni-trier.de/db/journals/tdsc/",
+      "stream": "journals/tdsc",
+      "id": "journals/tdsc",
+      "areas": [
+        "网络与信息安全"
+      ],
+      "catalogRows": [
+        [
+          17,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "TIFS",
+      "fullName": "IEEE Transactions on Information Forensics and Security",
+      "level": "A",
+      "kind": "journal",
+      "area": "网络与信息安全",
+      "catalogPage": 17,
+      "catalogRow": 2,
+      "url": "http://dblp.uni-trier.de/db/journals/tifs/",
+      "stream": "journals/tifs",
+      "id": "journals/tifs",
+      "areas": [
+        "网络与信息安全"
+      ],
+      "catalogRows": [
+        [
+          17,
+          2
+        ]
+      ]
+    },
+    {
+      "name": "Journal of Cryptology",
+      "fullName": "Journal of Cryptology",
+      "level": "A",
+      "kind": "journal",
+      "area": "网络与信息安全",
+      "catalogPage": 17,
+      "catalogRow": 3,
+      "url": "http://dblp.uni-trier.de/db/journals/joc/",
+      "stream": "journals/joc",
+      "id": "journals/joc",
+      "areas": [
+        "网络与信息安全"
+      ],
+      "catalogRows": [
+        [
+          17,
+          3
+        ]
+      ]
+    },
+    {
+      "name": "TOPS",
+      "fullName": "ACM Transactions on Privacy and Security",
+      "level": "B",
+      "kind": "journal",
+      "area": "网络与信息安全",
+      "catalogPage": 18,
+      "catalogRow": 1,
+      "url": "https://dblp.org/db/journals/tissec/index.html",
+      "stream": "journals/tissec",
+      "id": "journals/tissec",
+      "areas": [
+        "网络与信息安全"
+      ],
+      "catalogRows": [
+        [
+          18,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "Computers & Security",
+      "fullName": "Computers & Security",
+      "level": "B",
+      "kind": "journal",
+      "area": "网络与信息安全",
+      "catalogPage": 18,
+      "catalogRow": 2,
+      "url": "http://dblp.uni-trier.de/db/journals/compsec/",
+      "stream": "journals/compsec",
+      "id": "journals/compsec",
+      "areas": [
+        "网络与信息安全"
+      ],
+      "catalogRows": [
+        [
+          18,
+          2
+        ]
+      ]
+    },
+    {
+      "name": "Designs, Codes and Cryptography",
+      "fullName": "Designs, Codes and Cryptography",
+      "level": "B",
+      "kind": "journal",
+      "area": "网络与信息安全",
+      "catalogPage": 18,
+      "catalogRow": 3,
+      "url": "http://dblp.uni-trier.de/db/journals/dcc/",
+      "stream": "journals/dcc",
+      "id": "journals/dcc",
+      "areas": [
+        "网络与信息安全"
+      ],
+      "catalogRows": [
+        [
+          18,
+          3
+        ]
+      ]
+    },
+    {
+      "name": "JCS",
+      "fullName": "Journal of Computer Security",
+      "level": "B",
+      "kind": "journal",
+      "area": "网络与信息安全",
+      "catalogPage": 18,
+      "catalogRow": 4,
+      "url": "http://dblp.uni-trier.de/db/journals/jcs/",
+      "stream": "journals/jcs",
+      "id": "journals/jcs",
+      "areas": [
+        "网络与信息安全"
+      ],
+      "catalogRows": [
+        [
+          18,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Cybersecurity",
+      "fullName": "Cybersecurity",
+      "level": "B",
+      "kind": "journal",
+      "area": "网络与信息安全",
+      "catalogPage": 18,
+      "catalogRow": 5,
+      "url": "https://dblp.uni-trier.de/db/journals/cybersec/index.html",
+      "stream": "journals/cybersec",
+      "id": "journals/cybersec",
+      "areas": [
+        "网络与信息安全"
+      ],
+      "catalogRows": [
+        [
+          18,
+          5
+        ]
+      ]
+    },
+    {
+      "name": "CCS",
+      "fullName": "ACM Conference on Computer and Communications Security",
+      "level": "A",
+      "kind": "conference",
+      "area": "网络与信息安全",
+      "catalogPage": 20,
+      "catalogRow": 1,
+      "url": "http://dblp.uni-trier.de/db/conf/ccs/",
+      "stream": "conf/ccs",
+      "id": "conf/ccs",
+      "areas": [
+        "网络与信息安全"
+      ],
+      "catalogRows": [
+        [
+          20,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "EUROCRYPT",
+      "fullName": "International Conference on the Theory and Applications of Cryptographic Techniques",
+      "level": "A",
+      "kind": "conference",
+      "area": "网络与信息安全",
+      "catalogPage": 20,
+      "catalogRow": 2,
+      "url": "http://dblp.uni-trier.de/db/conf/eurocrypt/",
+      "stream": "conf/eurocrypt",
+      "id": "conf/eurocrypt",
+      "areas": [
+        "网络与信息安全"
+      ],
+      "catalogRows": [
+        [
+          20,
+          2
+        ]
+      ]
+    },
+    {
+      "name": "S&P",
+      "fullName": "IEEE Symposium on Security and Privacy",
+      "level": "A",
+      "kind": "conference",
+      "area": "网络与信息安全",
+      "catalogPage": 20,
+      "catalogRow": 3,
+      "url": "http://dblp.uni-trier.de/db/conf/sp/",
+      "stream": "conf/sp",
+      "id": "conf/sp",
+      "areas": [
+        "网络与信息安全"
+      ],
+      "catalogRows": [
+        [
+          20,
+          3
+        ]
+      ]
+    },
+    {
+      "name": "CRYPTO",
+      "fullName": "International Cryptology Conference",
+      "level": "A",
+      "kind": "conference",
+      "area": "网络与信息安全",
+      "catalogPage": 20,
+      "catalogRow": 4,
+      "url": "http://dblp.uni-trier.de/db/conf/crypto/",
+      "stream": "conf/crypto",
+      "id": "conf/crypto",
+      "areas": [
+        "网络与信息安全"
+      ],
+      "catalogRows": [
+        [
+          20,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "USENIX Security",
+      "fullName": "USENIX Security Symposium",
+      "level": "A",
+      "kind": "conference",
+      "area": "网络与信息安全",
+      "catalogPage": 20,
+      "catalogRow": 5,
+      "url": "http://dblp.uni-trier.de/db/conf/uss/",
+      "stream": "conf/uss",
+      "id": "conf/uss",
+      "areas": [
+        "网络与信息安全"
+      ],
+      "catalogRows": [
+        [
+          20,
+          5
+        ]
+      ]
+    },
+    {
+      "name": "NDSS",
+      "fullName": "Network and Distributed System Security Symposium",
+      "level": "A",
+      "kind": "conference",
+      "area": "网络与信息安全",
+      "catalogPage": 20,
+      "catalogRow": 6,
+      "url": "http://dblp.uni-trier.de/db/conf/ndss/",
+      "stream": "conf/ndss",
+      "id": "conf/ndss",
+      "areas": [
+        "网络与信息安全"
+      ],
+      "catalogRows": [
+        [
+          20,
+          6
+        ]
+      ]
+    },
+    {
+      "name": "ACSAC",
+      "fullName": "Annual Computer Security Applications Conference",
+      "level": "B",
+      "kind": "conference",
+      "area": "网络与信息安全",
+      "catalogPage": 21,
+      "catalogRow": 1,
+      "url": "https://dblp.uni-trier.de/db/conf/acsac/index.html",
+      "stream": "conf/acsac",
+      "id": "conf/acsac",
+      "areas": [
+        "网络与信息安全"
+      ],
+      "catalogRows": [
+        [
+          21,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "ASIACRYPT",
+      "fullName": "Annual International Conference on the Theory and Application of Cryptology and Information Security",
+      "level": "B",
+      "kind": "conference",
+      "area": "网络与信息安全",
+      "catalogPage": 21,
+      "catalogRow": 2,
+      "url": "https://dblp.uni-trier.de/db/conf/asiacrypt/index.html",
+      "stream": "conf/asiacrypt",
+      "id": "conf/asiacrypt",
+      "areas": [
+        "网络与信息安全"
+      ],
+      "catalogRows": [
+        [
+          21,
+          2
+        ]
+      ]
+    },
+    {
+      "name": "ESORICS",
+      "fullName": "European Symposium on Research in Computer Security",
+      "level": "B",
+      "kind": "conference",
+      "area": "网络与信息安全",
+      "catalogPage": 21,
+      "catalogRow": 3,
+      "url": "https://dblp.uni-trier.de/db/conf/esorics/index.html",
+      "stream": "conf/esorics",
+      "id": "conf/esorics",
+      "areas": [
+        "网络与信息安全"
+      ],
+      "catalogRows": [
+        [
+          21,
+          3
+        ]
+      ]
+    },
+    {
+      "name": "FSE",
+      "fullName": "Fast Software Encryption",
+      "level": "B",
+      "kind": "conference",
+      "area": "网络与信息安全",
+      "catalogPage": 21,
+      "catalogRow": 4,
+      "url": "https://dblp.uni-trier.de/db/conf/fse/index.html",
+      "stream": "conf/fse",
+      "id": "conf/fse",
+      "areas": [
+        "网络与信息安全"
+      ],
+      "catalogRows": [
+        [
+          21,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "CSFW",
+      "fullName": "IEEE Computer Security Foundations Workshop",
+      "level": "B",
+      "kind": "conference",
+      "area": "网络与信息安全",
+      "catalogPage": 21,
+      "catalogRow": 5,
+      "url": "https://dblp.uni-trier.de/db/conf/csfw/index.html",
+      "stream": "conf/csfw",
+      "id": "conf/csfw",
+      "areas": [
+        "网络与信息安全"
+      ],
+      "catalogRows": [
+        [
+          21,
+          5
+        ]
+      ]
+    },
+    {
+      "name": "SRDS",
+      "fullName": "IEEE International Symposium on Reliable Distributed Systems",
+      "level": "B",
+      "kind": "conference",
+      "area": "网络与信息安全",
+      "catalogPage": 21,
+      "catalogRow": 6,
+      "url": "https://dblp.uni-trier.de/db/conf/srds/index.html",
+      "stream": "conf/srds",
+      "id": "conf/srds",
+      "areas": [
+        "网络与信息安全"
+      ],
+      "catalogRows": [
+        [
+          21,
+          6
+        ]
+      ]
+    },
+    {
+      "name": "CHES",
+      "fullName": "International Conference on Cryptographic Hardware and Embedded Systems",
+      "level": "B",
+      "kind": "conference",
+      "area": "网络与信息安全",
+      "catalogPage": 21,
+      "catalogRow": 7,
+      "url": "https://dblp.uni-trier.de/db/conf/ches/index.html",
+      "stream": "conf/ches",
+      "id": "conf/ches",
+      "areas": [
+        "网络与信息安全"
+      ],
+      "catalogRows": [
+        [
+          21,
+          7
+        ]
+      ]
+    },
+    {
+      "name": "DSN",
+      "fullName": "International Conference on Dependable Systems and Networks",
+      "level": "B",
+      "kind": "conference",
+      "area": "网络与信息安全",
+      "catalogPage": 21,
+      "catalogRow": 8,
+      "url": "https://dblp.uni-trier.de/db/conf/dsn/index.html",
+      "stream": "conf/dsn",
+      "id": "conf/dsn",
+      "areas": [
+        "网络与信息安全"
+      ],
+      "catalogRows": [
+        [
+          21,
+          8
+        ]
+      ]
+    },
+    {
+      "name": "RAID",
+      "fullName": "International Symposium on Recent Advances in Intrusion Detection",
+      "level": "B",
+      "kind": "conference",
+      "area": "网络与信息安全",
+      "catalogPage": 21,
+      "catalogRow": 9,
+      "url": "https://dblp.uni-trier.de/db/conf/raid/index.html",
+      "stream": "conf/raid",
+      "id": "conf/raid",
+      "areas": [
+        "网络与信息安全"
+      ],
+      "catalogRows": [
+        [
+          21,
+          9
+        ]
+      ]
+    },
+    {
+      "name": "PKC",
+      "fullName": "International Workshop on Practice and Theory in Public Key Cryptography",
+      "level": "B",
+      "kind": "conference",
+      "area": "网络与信息安全",
+      "catalogPage": 21,
+      "catalogRow": 10,
+      "url": "https://dblp.uni-trier.de/db/conf/pkc/index.html",
+      "stream": "conf/pkc",
+      "id": "conf/pkc",
+      "areas": [
+        "网络与信息安全"
+      ],
+      "catalogRows": [
+        [
+          21,
+          10
+        ]
+      ]
+    },
+    {
+      "name": "TCC",
+      "fullName": "Theory of Cryptography Conference",
+      "level": "B",
+      "kind": "conference",
+      "area": "网络与信息安全",
+      "catalogPage": 21,
+      "catalogRow": 11,
+      "url": "https://dblp.uni-trier.de/db/conf/tcc/index.html",
+      "stream": "conf/tcc",
+      "id": "conf/tcc",
+      "areas": [
+        "网络与信息安全"
+      ],
+      "catalogRows": [
+        [
+          21,
+          11
+        ]
+      ]
+    },
+    {
+      "name": "TOPLAS",
+      "fullName": "ACM Transactions on Programming Languages and Systems",
+      "level": "A",
+      "kind": "journal",
+      "area": "软件工程/系统软件/程序设计语言",
+      "catalogPage": 24,
+      "catalogRow": 1,
+      "url": "http://dblp.uni-trier.de/db/journals/toplas/",
+      "stream": "journals/toplas",
+      "id": "journals/toplas",
+      "areas": [
+        "软件工程/系统软件/程序设计语言"
+      ],
+      "catalogRows": [
+        [
+          24,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "TOSEM",
+      "fullName": "ACM Transactions on Software Engineering and Methodology",
+      "level": "A",
+      "kind": "journal",
+      "area": "软件工程/系统软件/程序设计语言",
+      "catalogPage": 24,
+      "catalogRow": 2,
+      "url": "http://dblp.uni-trier.de/db/journals/tosem/",
+      "stream": "journals/tosem",
+      "id": "journals/tosem",
+      "areas": [
+        "软件工程/系统软件/程序设计语言"
+      ],
+      "catalogRows": [
+        [
+          24,
+          2
+        ]
+      ]
+    },
+    {
+      "name": "TSE",
+      "fullName": "IEEE Transactions on Software Engineering",
+      "level": "A",
+      "kind": "journal",
+      "area": "软件工程/系统软件/程序设计语言",
+      "catalogPage": 24,
+      "catalogRow": 3,
+      "url": "http://dblp.uni-trier.de/db/journals/tse/",
+      "stream": "journals/tse",
+      "id": "journals/tse",
+      "areas": [
+        "软件工程/系统软件/程序设计语言"
+      ],
+      "catalogRows": [
+        [
+          24,
+          3
+        ]
+      ]
+    },
+    {
+      "name": "TSC",
+      "fullName": "IEEE Transactions on Services Computing",
+      "level": "A",
+      "kind": "journal",
+      "area": "软件工程/系统软件/程序设计语言",
+      "catalogPage": 24,
+      "catalogRow": 4,
+      "url": "http://dblp.uni-trier.de/db/journals/tsc/",
+      "stream": "journals/tsc",
+      "id": "journals/tsc",
+      "areas": [
+        "软件工程/系统软件/程序设计语言"
+      ],
+      "catalogRows": [
+        [
+          24,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "ASE",
+      "fullName": "Automated Software Engineering",
+      "level": "B",
+      "kind": "journal",
+      "area": "软件工程/系统软件/程序设计语言",
+      "catalogPage": 25,
+      "catalogRow": 1,
+      "url": "http://dblp.uni-trier.de/db/journals/ase/",
+      "stream": "journals/ase",
+      "id": "journals/ase",
+      "areas": [
+        "软件工程/系统软件/程序设计语言"
+      ],
+      "catalogRows": [
+        [
+          25,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "ESE",
+      "fullName": "Empirical Software Engineering",
+      "level": "B",
+      "kind": "journal",
+      "area": "软件工程/系统软件/程序设计语言",
+      "catalogPage": 25,
+      "catalogRow": 2,
+      "url": "http://dblp.uni-trier.de/db/journals/ese/",
+      "stream": "journals/ese",
+      "id": "journals/ese",
+      "areas": [
+        "软件工程/系统软件/程序设计语言"
+      ],
+      "catalogRows": [
+        [
+          25,
+          2
+        ]
+      ]
+    },
+    {
+      "name": "IETS",
+      "fullName": "IET Software",
+      "level": "B",
+      "kind": "journal",
+      "area": "软件工程/系统软件/程序设计语言",
+      "catalogPage": 25,
+      "catalogRow": 3,
+      "url": "https://dblp.uni-trier.de/db/journals/iet-sen/",
+      "stream": "journals/iet-sen",
+      "id": "journals/iet-sen",
+      "areas": [
+        "软件工程/系统软件/程序设计语言"
+      ],
+      "catalogRows": [
+        [
+          25,
+          3
+        ]
+      ]
+    },
+    {
+      "name": "IST",
+      "fullName": "Information and Software Technology",
+      "level": "B",
+      "kind": "journal",
+      "area": "软件工程/系统软件/程序设计语言",
+      "catalogPage": 25,
+      "catalogRow": 4,
+      "url": "http://dblp.uni-trier.de/db/journals/infsof/index.html",
+      "stream": "journals/infsof",
+      "id": "journals/infsof",
+      "areas": [
+        "软件工程/系统软件/程序设计语言"
+      ],
+      "catalogRows": [
+        [
+          25,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "JFP",
+      "fullName": "Journal of Functional Programming",
+      "level": "B",
+      "kind": "journal",
+      "area": "软件工程/系统软件/程序设计语言",
+      "catalogPage": 25,
+      "catalogRow": 5,
+      "url": "http://dblp.uni-trier.de/db/journals/jfp/",
+      "stream": "journals/jfp",
+      "id": "journals/jfp",
+      "areas": [
+        "软件工程/系统软件/程序设计语言"
+      ],
+      "catalogRows": [
+        [
+          25,
+          5
+        ]
+      ]
+    },
+    {
+      "name": "Journal of Software: Evolution and Process",
+      "fullName": "Journal of Software: Evolution and Process",
+      "level": "B",
+      "kind": "journal",
+      "area": "软件工程/系统软件/程序设计语言",
+      "catalogPage": 25,
+      "catalogRow": 6,
+      "url": "http://dblp.uni-trier.de/db/journals/smr/",
+      "stream": "journals/smr",
+      "id": "journals/smr",
+      "areas": [
+        "软件工程/系统软件/程序设计语言"
+      ],
+      "catalogRows": [
+        [
+          25,
+          6
+        ]
+      ]
+    },
+    {
+      "name": "JSS",
+      "fullName": "Journal of Systems and Software",
+      "level": "B",
+      "kind": "journal",
+      "area": "软件工程/系统软件/程序设计语言",
+      "catalogPage": 25,
+      "catalogRow": 7,
+      "url": "http://dblp.uni-trier.de/db/journals/jss/",
+      "stream": "journals/jss",
+      "id": "journals/jss",
+      "areas": [
+        "软件工程/系统软件/程序设计语言"
+      ],
+      "catalogRows": [
+        [
+          25,
+          7
+        ]
+      ]
+    },
+    {
+      "name": "RE",
+      "fullName": "Requirements Engineering",
+      "level": "B",
+      "kind": "journal",
+      "area": "软件工程/系统软件/程序设计语言",
+      "catalogPage": 25,
+      "catalogRow": 8,
+      "url": "http://dblp.uni-trier.de/db/journals/re/",
+      "stream": "journals/re",
+      "id": "journals/re",
+      "areas": [
+        "软件工程/系统软件/程序设计语言"
+      ],
+      "catalogRows": [
+        [
+          25,
+          8
+        ]
+      ]
+    },
+    {
+      "name": "SCP",
+      "fullName": "Science of Computer Programming",
+      "level": "B",
+      "kind": "journal",
+      "area": "软件工程/系统软件/程序设计语言",
+      "catalogPage": 25,
+      "catalogRow": 9,
+      "url": "http://dblp.uni-trier.de/db/journals/scp/",
+      "stream": "journals/scp",
+      "id": "journals/scp",
+      "areas": [
+        "软件工程/系统软件/程序设计语言"
+      ],
+      "catalogRows": [
+        [
+          25,
+          9
+        ]
+      ]
+    },
+    {
+      "name": "SoSyM",
+      "fullName": "Software and Systems Modeling",
+      "level": "B",
+      "kind": "journal",
+      "area": "软件工程/系统软件/程序设计语言",
+      "catalogPage": 25,
+      "catalogRow": 10,
+      "url": "http://dblp.uni-trier.de/db/journals/sosym/",
+      "stream": "journals/sosym",
+      "id": "journals/sosym",
+      "areas": [
+        "软件工程/系统软件/程序设计语言"
+      ],
+      "catalogRows": [
+        [
+          25,
+          10
+        ]
+      ]
+    },
+    {
+      "name": "STVR",
+      "fullName": "Software Testing, Verification and Reliability",
+      "level": "B",
+      "kind": "journal",
+      "area": "软件工程/系统软件/程序设计语言",
+      "catalogPage": 25,
+      "catalogRow": 11,
+      "url": "http://dblp.uni-trier.de/db/journals/stvr/index.html",
+      "stream": "journals/stvr",
+      "id": "journals/stvr",
+      "areas": [
+        "软件工程/系统软件/程序设计语言"
+      ],
+      "catalogRows": [
+        [
+          25,
+          11
+        ]
+      ]
+    },
+    {
+      "name": "SPE",
+      "fullName": "Software: Practice and Experience",
+      "level": "B",
+      "kind": "journal",
+      "area": "软件工程/系统软件/程序设计语言",
+      "catalogPage": 25,
+      "catalogRow": 12,
+      "url": "http://dblp.uni-trier.de/db/journals/spe/",
+      "stream": "journals/spe",
+      "id": "journals/spe",
+      "areas": [
+        "软件工程/系统软件/程序设计语言"
+      ],
+      "catalogRows": [
+        [
+          25,
+          12
+        ]
+      ]
+    },
+    {
+      "name": "PLDI",
+      "fullName": "ACM SIGPLAN Conference on Programming Language Design and Implementation",
+      "level": "A",
+      "kind": "conference",
+      "area": "软件工程/系统软件/程序设计语言",
+      "catalogPage": 27,
+      "catalogRow": 1,
+      "url": "http://dblp.uni-trier.de/db/conf/pldi/",
+      "stream": "conf/pldi",
+      "id": "conf/pldi",
+      "areas": [
+        "软件工程/系统软件/程序设计语言"
+      ],
+      "catalogRows": [
+        [
+          27,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "POPL",
+      "fullName": "ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages",
+      "level": "A",
+      "kind": "conference",
+      "area": "软件工程/系统软件/程序设计语言",
+      "catalogPage": 27,
+      "catalogRow": 2,
+      "url": "http://dblp.uni-trier.de/db/conf/popl/",
+      "stream": "conf/popl",
+      "id": "conf/popl",
+      "areas": [
+        "软件工程/系统软件/程序设计语言"
+      ],
+      "catalogRows": [
+        [
+          27,
+          2
+        ]
+      ]
+    },
+    {
+      "name": "FSE",
+      "fullName": "ACM International Conference on the Foundations of Software Engineering",
+      "level": "A",
+      "kind": "conference",
+      "area": "软件工程/系统软件/程序设计语言",
+      "catalogPage": 27,
+      "catalogRow": 3,
+      "url": "http://dblp.uni-trier.de/db/conf/sigsoft/",
+      "stream": "conf/sigsoft",
+      "id": "conf/sigsoft",
+      "areas": [
+        "软件工程/系统软件/程序设计语言"
+      ],
+      "catalogRows": [
+        [
+          27,
+          3
+        ]
+      ]
+    },
+    {
+      "name": "SOSP",
+      "fullName": "ACM Symposium on Operating Systems Principles",
+      "level": "A",
+      "kind": "conference",
+      "area": "软件工程/系统软件/程序设计语言",
+      "catalogPage": 27,
+      "catalogRow": 4,
+      "url": "http://dblp.uni-trier.de/db/conf/sosp/",
+      "stream": "conf/sosp",
+      "id": "conf/sosp",
+      "areas": [
+        "软件工程/系统软件/程序设计语言"
+      ],
+      "catalogRows": [
+        [
+          27,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "OOPSLA",
+      "fullName": "Conference on Object-Oriented Programming Systems, Languages, and Applications",
+      "level": "A",
+      "kind": "conference",
+      "area": "软件工程/系统软件/程序设计语言",
+      "catalogPage": 27,
+      "catalogRow": 5,
+      "url": "http://dblp.uni-trier.de/db/conf/oopsla/",
+      "stream": "conf/oopsla",
+      "id": "conf/oopsla",
+      "areas": [
+        "软件工程/系统软件/程序设计语言"
+      ],
+      "catalogRows": [
+        [
+          27,
+          5
+        ]
+      ]
+    },
+    {
+      "name": "ASE",
+      "fullName": "International Conference on Automated Software Engineering",
+      "level": "A",
+      "kind": "conference",
+      "area": "软件工程/系统软件/程序设计语言",
+      "catalogPage": 27,
+      "catalogRow": 6,
+      "url": "http://dblp.uni-trier.de/db/conf/kbse/",
+      "stream": "conf/kbse",
+      "id": "conf/kbse",
+      "areas": [
+        "软件工程/系统软件/程序设计语言"
+      ],
+      "catalogRows": [
+        [
+          27,
+          6
+        ]
+      ]
+    },
+    {
+      "name": "ICSE",
+      "fullName": "International Conference on Software Engineering",
+      "level": "A",
+      "kind": "conference",
+      "area": "软件工程/系统软件/程序设计语言",
+      "catalogPage": 27,
+      "catalogRow": 7,
+      "url": "http://dblp.uni-trier.de/db/conf/icse/",
+      "stream": "conf/icse",
+      "id": "conf/icse",
+      "areas": [
+        "软件工程/系统软件/程序设计语言"
+      ],
+      "catalogRows": [
+        [
+          27,
+          7
+        ]
+      ]
+    },
+    {
+      "name": "ISSTA",
+      "fullName": "International Symposium on Software Testing and Analysis",
+      "level": "A",
+      "kind": "conference",
+      "area": "软件工程/系统软件/程序设计语言",
+      "catalogPage": 27,
+      "catalogRow": 8,
+      "url": "http://dblp.uni-trier.de/db/conf/issta/",
+      "stream": "conf/issta",
+      "id": "conf/issta",
+      "areas": [
+        "软件工程/系统软件/程序设计语言"
+      ],
+      "catalogRows": [
+        [
+          27,
+          8
+        ]
+      ]
+    },
+    {
+      "name": "OSDI",
+      "fullName": "USENIX Symposium on Operating Systems Design and Implementation",
+      "level": "A",
+      "kind": "conference",
+      "area": "软件工程/系统软件/程序设计语言",
+      "catalogPage": 27,
+      "catalogRow": 9,
+      "url": "http://dblp.uni-trier.de/db/conf/osdi/",
+      "stream": "conf/osdi",
+      "id": "conf/osdi",
+      "areas": [
+        "软件工程/系统软件/程序设计语言"
+      ],
+      "catalogRows": [
+        [
+          27,
+          9
+        ]
+      ]
+    },
+    {
+      "name": "FM",
+      "fullName": "International Symposium on Formal Methods",
+      "level": "A",
+      "kind": "conference",
+      "area": "软件工程/系统软件/程序设计语言",
+      "catalogPage": 27,
+      "catalogRow": 10,
+      "url": "http://dblp.uni-trier.de/db/conf/fm/",
+      "stream": "conf/fm",
+      "id": "conf/fm",
+      "areas": [
+        "软件工程/系统软件/程序设计语言"
+      ],
+      "catalogRows": [
+        [
+          27,
+          10
+        ]
+      ]
+    },
+    {
+      "name": "ECOOP",
+      "fullName": "European Conference on Object-Oriented Programming",
+      "level": "B",
+      "kind": "conference",
+      "area": "软件工程/系统软件/程序设计语言",
+      "catalogPage": 28,
+      "catalogRow": 1,
+      "url": "http://dblp.uni-trier.de/db/conf/ecoop/",
+      "stream": "conf/ecoop",
+      "id": "conf/ecoop",
+      "areas": [
+        "软件工程/系统软件/程序设计语言"
+      ],
+      "catalogRows": [
+        [
+          28,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "ETAPS",
+      "fullName": "European Joint Conferences on Theory and Practice of Software",
+      "level": "B",
+      "kind": "conference",
+      "area": "软件工程/系统软件/程序设计语言",
+      "catalogPage": 28,
+      "catalogRow": 2,
+      "url": "http://dblp.uni-trier.de/db/conf/etaps/",
+      "stream": "conf/etaps",
+      "id": "conf/etaps",
+      "areas": [
+        "软件工程/系统软件/程序设计语言"
+      ],
+      "catalogRows": [
+        [
+          28,
+          2
+        ]
+      ]
+    },
+    {
+      "name": "ICPC",
+      "fullName": "IEEE International Conference on Program Comprehension",
+      "level": "B",
+      "kind": "conference",
+      "area": "软件工程/系统软件/程序设计语言",
+      "catalogPage": 28,
+      "catalogRow": 3,
+      "url": "http://dblp.uni-trier.de/db/conf/iwpc/",
+      "stream": "conf/iwpc",
+      "id": "conf/iwpc",
+      "areas": [
+        "软件工程/系统软件/程序设计语言"
+      ],
+      "catalogRows": [
+        [
+          28,
+          3
+        ]
+      ]
+    },
+    {
+      "name": "RE",
+      "fullName": "IEEE International Requirements Engineering Conference",
+      "level": "B",
+      "kind": "conference",
+      "area": "软件工程/系统软件/程序设计语言",
+      "catalogPage": 28,
+      "catalogRow": 4,
+      "url": "http://dblp.uni-trier.de/db/conf/re/",
+      "stream": "conf/re",
+      "id": "conf/re",
+      "areas": [
+        "软件工程/系统软件/程序设计语言"
+      ],
+      "catalogRows": [
+        [
+          28,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "CAiSE",
+      "fullName": "International Conference on Advanced Information Systems Engineering",
+      "level": "B",
+      "kind": "conference",
+      "area": "软件工程/系统软件/程序设计语言",
+      "catalogPage": 28,
+      "catalogRow": 5,
+      "url": "http://dblp.uni-trier.de/db/conf/caise/",
+      "stream": "conf/caise",
+      "id": "conf/caise",
+      "areas": [
+        "软件工程/系统软件/程序设计语言"
+      ],
+      "catalogRows": [
+        [
+          28,
+          5
+        ]
+      ]
+    },
+    {
+      "name": "ICFP",
+      "fullName": "ACM SIGPLAN International Conference on Function Programming",
+      "level": "B",
+      "kind": "conference",
+      "area": "软件工程/系统软件/程序设计语言",
+      "catalogPage": 28,
+      "catalogRow": 6,
+      "url": "http://dblp.uni-trier.de/db/conf/icfp/",
+      "stream": "conf/icfp",
+      "id": "conf/icfp",
+      "areas": [
+        "软件工程/系统软件/程序设计语言"
+      ],
+      "catalogRows": [
+        [
+          28,
+          6
+        ]
+      ]
+    },
+    {
+      "name": "LCTES",
+      "fullName": "ACM SIGPLAN/SIGBED International Conference on Languages, Compilers and Tools for Embedded Systems",
+      "level": "B",
+      "kind": "conference",
+      "area": "软件工程/系统软件/程序设计语言",
+      "catalogPage": 28,
+      "catalogRow": 7,
+      "url": "http://dblp.uni-trier.de/db/conf/lctrts/",
+      "stream": "conf/lctrts",
+      "id": "conf/lctrts",
+      "areas": [
+        "软件工程/系统软件/程序设计语言"
+      ],
+      "catalogRows": [
+        [
+          28,
+          7
+        ]
+      ]
+    },
+    {
+      "name": "MoDELS",
+      "fullName": "ACM/IEEE International Conference on Model Driven EngineeringLanguages and Systems",
+      "level": "B",
+      "kind": "conference",
+      "area": "软件工程/系统软件/程序设计语言",
+      "catalogPage": 28,
+      "catalogRow": 8,
+      "url": "http://dblp.uni-trier.de/db/conf/models/",
+      "stream": "conf/models",
+      "id": "conf/models",
+      "areas": [
+        "软件工程/系统软件/程序设计语言"
+      ],
+      "catalogRows": [
+        [
+          28,
+          8
+        ]
+      ]
+    },
+    {
+      "name": "CP",
+      "fullName": "International Conference on Principles and Practice of Constraint Programming",
+      "level": "B",
+      "kind": "conference",
+      "area": "软件工程/系统软件/程序设计语言",
+      "catalogPage": 28,
+      "catalogRow": 9,
+      "url": "http://dblp.uni-trier.de/db/conf/cp/",
+      "stream": "conf/cp",
+      "id": "conf/cp",
+      "areas": [
+        "软件工程/系统软件/程序设计语言"
+      ],
+      "catalogRows": [
+        [
+          28,
+          9
+        ]
+      ]
+    },
+    {
+      "name": "ICSOC",
+      "fullName": "International Conference on Service Oriented Computing",
+      "level": "B",
+      "kind": "conference",
+      "area": "软件工程/系统软件/程序设计语言",
+      "catalogPage": 28,
+      "catalogRow": 10,
+      "url": "http://dblp.uni-trier.de/db/conf/icsoc/",
+      "stream": "conf/icsoc",
+      "id": "conf/icsoc",
+      "areas": [
+        "软件工程/系统软件/程序设计语言"
+      ],
+      "catalogRows": [
+        [
+          28,
+          10
+        ]
+      ]
+    },
+    {
+      "name": "SANER",
+      "fullName": "IEEE International Conference on Software Analysis, Evolution, and Reengineering",
+      "level": "B",
+      "kind": "conference",
+      "area": "软件工程/系统软件/程序设计语言",
+      "catalogPage": 29,
+      "catalogRow": 11,
+      "url": "http://dblp.uni-trier.de/db/conf/wcre/",
+      "stream": "conf/wcre",
+      "id": "conf/wcre",
+      "areas": [
+        "软件工程/系统软件/程序设计语言"
+      ],
+      "catalogRows": [
+        [
+          29,
+          11
+        ]
+      ]
+    },
+    {
+      "name": "ICSME",
+      "fullName": "International Conference on Software Maintenance and Evolution",
+      "level": "B",
+      "kind": "conference",
+      "area": "软件工程/系统软件/程序设计语言",
+      "catalogPage": 29,
+      "catalogRow": 12,
+      "url": "http://dblp.uni-trier.de/db/conf/icsm/",
+      "stream": "conf/icsm",
+      "id": "conf/icsm",
+      "areas": [
+        "软件工程/系统软件/程序设计语言"
+      ],
+      "catalogRows": [
+        [
+          29,
+          12
+        ]
+      ]
+    },
+    {
+      "name": "VMCAI",
+      "fullName": "International Conference on Verification, Model Checking and Abstract Interpretation",
+      "level": "B",
+      "kind": "conference",
+      "area": "软件工程/系统软件/程序设计语言",
+      "catalogPage": 29,
+      "catalogRow": 13,
+      "url": "http://dblp.uni-trier.de/db/conf/vmcai/",
+      "stream": "conf/vmcai",
+      "id": "conf/vmcai",
+      "areas": [
+        "软件工程/系统软件/程序设计语言"
+      ],
+      "catalogRows": [
+        [
+          29,
+          13
+        ]
+      ]
+    },
+    {
+      "name": "ICWS",
+      "fullName": "IEEE International Conference on Web Services",
+      "level": "B",
+      "kind": "conference",
+      "area": "软件工程/系统软件/程序设计语言",
+      "catalogPage": 29,
+      "catalogRow": 14,
+      "url": "http://dblp.uni-trier.de/db/conf/icws/",
+      "stream": "conf/icws",
+      "id": "conf/icws",
+      "areas": [
+        "软件工程/系统软件/程序设计语言"
+      ],
+      "catalogRows": [
+        [
+          29,
+          14
+        ]
+      ]
+    },
+    {
+      "name": "Middleware",
+      "fullName": "International Middleware Conference",
+      "level": "B",
+      "kind": "conference",
+      "area": "软件工程/系统软件/程序设计语言",
+      "catalogPage": 29,
+      "catalogRow": 15,
+      "url": "http://dblp.uni-trier.de/db/conf/middleware/",
+      "stream": "conf/middleware",
+      "id": "conf/middleware",
+      "areas": [
+        "软件工程/系统软件/程序设计语言"
+      ],
+      "catalogRows": [
+        [
+          29,
+          15
+        ]
+      ]
+    },
+    {
+      "name": "SAS",
+      "fullName": "International Static Analysis Symposium",
+      "level": "B",
+      "kind": "conference",
+      "area": "软件工程/系统软件/程序设计语言",
+      "catalogPage": 29,
+      "catalogRow": 16,
+      "url": "http://dblp.uni-trier.de/db/conf/sas/",
+      "stream": "conf/sas",
+      "id": "conf/sas",
+      "areas": [
+        "软件工程/系统软件/程序设计语言"
+      ],
+      "catalogRows": [
+        [
+          29,
+          16
+        ]
+      ]
+    },
+    {
+      "name": "ESEM",
+      "fullName": "International Symposium on Empirical Software Engineering and Measurement",
+      "level": "B",
+      "kind": "conference",
+      "area": "软件工程/系统软件/程序设计语言",
+      "catalogPage": 29,
+      "catalogRow": 17,
+      "url": "http://dblp.uni-trier.de/db/conf/esem/",
+      "stream": "conf/esem",
+      "id": "conf/esem",
+      "areas": [
+        "软件工程/系统软件/程序设计语言"
+      ],
+      "catalogRows": [
+        [
+          29,
+          17
+        ]
+      ]
+    },
+    {
+      "name": "ISSRE",
+      "fullName": "IEEE International Symposium on Software Reliability Engineering",
+      "level": "B",
+      "kind": "conference",
+      "area": "软件工程/系统软件/程序设计语言",
+      "catalogPage": 29,
+      "catalogRow": 18,
+      "url": "http://dblp.uni-trier.de/db/conf/issre/",
+      "stream": "conf/issre",
+      "id": "conf/issre",
+      "areas": [
+        "软件工程/系统软件/程序设计语言"
+      ],
+      "catalogRows": [
+        [
+          29,
+          18
+        ]
+      ]
+    },
+    {
+      "name": "HotOS",
+      "fullName": "USENIX Workshop on Hot Topics in Operating Systems",
+      "level": "B",
+      "kind": "conference",
+      "area": "软件工程/系统软件/程序设计语言",
+      "catalogPage": 29,
+      "catalogRow": 19,
+      "url": "http://dblp.uni-trier.de/db/conf/hotos/",
+      "stream": "conf/hotos",
+      "id": "conf/hotos",
+      "areas": [
+        "软件工程/系统软件/程序设计语言"
+      ],
+      "catalogRows": [
+        [
+          29,
+          19
+        ]
+      ]
+    },
+    {
+      "name": "CC",
+      "fullName": "International Conference on Compiler Construction",
+      "level": "B",
+      "kind": "conference",
+      "area": "软件工程/系统软件/程序设计语言",
+      "catalogPage": 29,
+      "catalogRow": 20,
+      "url": "https://dblp.uni-trier.de/db/conf/cc/index.html",
+      "stream": "conf/cc",
+      "id": "conf/cc",
+      "areas": [
+        "软件工程/系统软件/程序设计语言"
+      ],
+      "catalogRows": [
+        [
+          29,
+          20
+        ]
+      ]
+    },
+    {
+      "name": "TODS",
+      "fullName": "ACM Transactions on Database Systems",
+      "level": "A",
+      "kind": "journal",
+      "area": "数据库/数据挖掘/内容检索",
+      "catalogPage": 32,
+      "catalogRow": 1,
+      "url": "http://dblp.uni-trier.de/db/journals/tods/",
+      "stream": "journals/tods",
+      "id": "journals/tods",
+      "areas": [
+        "数据库/数据挖掘/内容检索"
+      ],
+      "catalogRows": [
+        [
+          32,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "TOIS",
+      "fullName": "ACM Transactions on Information Systems",
+      "level": "A",
+      "kind": "journal",
+      "area": "数据库/数据挖掘/内容检索",
+      "catalogPage": 32,
+      "catalogRow": 2,
+      "url": "http://dblp.uni-trier.de/db/journals/tois/",
+      "stream": "journals/tois",
+      "id": "journals/tois",
+      "areas": [
+        "数据库/数据挖掘/内容检索"
+      ],
+      "catalogRows": [
+        [
+          32,
+          2
+        ]
+      ]
+    },
+    {
+      "name": "TKDE",
+      "fullName": "IEEE Transactions on Knowledge and Data Engineering",
+      "level": "A",
+      "kind": "journal",
+      "area": "数据库/数据挖掘/内容检索",
+      "catalogPage": 32,
+      "catalogRow": 3,
+      "url": "http://dblp.uni-trier.de/db/journals/tkde/",
+      "stream": "journals/tkde",
+      "id": "journals/tkde",
+      "areas": [
+        "数据库/数据挖掘/内容检索"
+      ],
+      "catalogRows": [
+        [
+          32,
+          3
+        ]
+      ]
+    },
+    {
+      "name": "VLDBJ",
+      "fullName": "The VLDB Journal",
+      "level": "A",
+      "kind": "journal",
+      "area": "数据库/数据挖掘/内容检索",
+      "catalogPage": 32,
+      "catalogRow": 4,
+      "url": "http://dblp.uni-trier.de/db/journals/vldb/",
+      "stream": "journals/vldb",
+      "id": "journals/vldb",
+      "areas": [
+        "数据库/数据挖掘/内容检索"
+      ],
+      "catalogRows": [
+        [
+          32,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "TKDD",
+      "fullName": "ACM Transactions on Knowledge Discovery from Data",
+      "level": "B",
+      "kind": "journal",
+      "area": "数据库/数据挖掘/内容检索",
+      "catalogPage": 33,
+      "catalogRow": 1,
+      "url": "http://dblp.uni-trier.de/db/journals/tkdd/",
+      "stream": "journals/tkdd",
+      "id": "journals/tkdd",
+      "areas": [
+        "数据库/数据挖掘/内容检索"
+      ],
+      "catalogRows": [
+        [
+          33,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "TWEB",
+      "fullName": "ACM Transactions on the Web",
+      "level": "B",
+      "kind": "journal",
+      "area": "数据库/数据挖掘/内容检索",
+      "catalogPage": 33,
+      "catalogRow": 2,
+      "url": "http://dblp.uni-trier.de/db/journals/tweb/",
+      "stream": "journals/tweb",
+      "id": "journals/tweb",
+      "areas": [
+        "数据库/数据挖掘/内容检索"
+      ],
+      "catalogRows": [
+        [
+          33,
+          2
+        ]
+      ]
+    },
+    {
+      "name": "AEI",
+      "fullName": "Advanced Engineering Informatics",
+      "level": "B",
+      "kind": "journal",
+      "area": "数据库/数据挖掘/内容检索",
+      "catalogPage": 33,
+      "catalogRow": 3,
+      "url": "http://dblp.uni-trier.de/db/journals/aei/",
+      "stream": "journals/aei",
+      "id": "journals/aei",
+      "areas": [
+        "数据库/数据挖掘/内容检索"
+      ],
+      "catalogRows": [
+        [
+          33,
+          3
+        ]
+      ]
+    },
+    {
+      "name": "DKE",
+      "fullName": "Data & Knowledge Engineering",
+      "level": "B",
+      "kind": "journal",
+      "area": "数据库/数据挖掘/内容检索",
+      "catalogPage": 33,
+      "catalogRow": 4,
+      "url": "http://dblp.uni-trier.de/db/journals/dke/",
+      "stream": "journals/dke",
+      "id": "journals/dke",
+      "areas": [
+        "数据库/数据挖掘/内容检索",
+        "人工智能"
+      ],
+      "catalogRows": [
+        [
+          33,
+          4
+        ],
+        [
+          52,
+          5
+        ]
+      ]
+    },
+    {
+      "name": "DMKD",
+      "fullName": "Data Mining and Knowledge Discovery",
+      "level": "B",
+      "kind": "journal",
+      "area": "数据库/数据挖掘/内容检索",
+      "catalogPage": 33,
+      "catalogRow": 5,
+      "url": "http://dblp.uni-trier.de/db/journals/datamine/",
+      "stream": "journals/datamine",
+      "id": "journals/datamine",
+      "areas": [
+        "数据库/数据挖掘/内容检索"
+      ],
+      "catalogRows": [
+        [
+          33,
+          5
+        ]
+      ]
+    },
+    {
+      "name": "EJIS",
+      "fullName": "European Journal of Information Systems",
+      "level": "B",
+      "kind": "journal",
+      "area": "数据库/数据挖掘/内容检索",
+      "catalogPage": 33,
+      "catalogRow": 6,
+      "url": "http://dblp.uni-trier.de/db/journals/ejis/",
+      "stream": "journals/ejis",
+      "id": "journals/ejis",
+      "areas": [
+        "数据库/数据挖掘/内容检索"
+      ],
+      "catalogRows": [
+        [
+          33,
+          6
+        ]
+      ]
+    },
+    {
+      "name": "GeoInformatica",
+      "fullName": "GeoInformatica",
+      "level": "B",
+      "kind": "journal",
+      "area": "数据库/数据挖掘/内容检索",
+      "catalogPage": 33,
+      "catalogRow": 7,
+      "url": "http://dblp.uni-trier.de/db/journals/geoinformatica/",
+      "stream": "journals/geoinformatica",
+      "id": "journals/geoinformatica",
+      "areas": [
+        "数据库/数据挖掘/内容检索"
+      ],
+      "catalogRows": [
+        [
+          33,
+          7
+        ]
+      ]
+    },
+    {
+      "name": "IPM",
+      "fullName": "Information Processing and Management",
+      "level": "B",
+      "kind": "journal",
+      "area": "数据库/数据挖掘/内容检索",
+      "catalogPage": 33,
+      "catalogRow": 8,
+      "url": "http://dblp.uni-trier.de/db/journals/ipm/",
+      "stream": "journals/ipm",
+      "id": "journals/ipm",
+      "areas": [
+        "数据库/数据挖掘/内容检索"
+      ],
+      "catalogRows": [
+        [
+          33,
+          8
+        ]
+      ]
+    },
+    {
+      "name": "Information Sciences",
+      "fullName": "Information Sciences",
+      "level": "B",
+      "kind": "journal",
+      "area": "数据库/数据挖掘/内容检索",
+      "catalogPage": 33,
+      "catalogRow": 9,
+      "url": "http://dblp.uni-trier.de/db/journals/isci/",
+      "stream": "journals/isci",
+      "id": "journals/isci",
+      "areas": [
+        "数据库/数据挖掘/内容检索"
+      ],
+      "catalogRows": [
+        [
+          33,
+          9
+        ]
+      ]
+    },
+    {
+      "name": "IS",
+      "fullName": "Information Systems",
+      "level": "B",
+      "kind": "journal",
+      "area": "数据库/数据挖掘/内容检索",
+      "catalogPage": 33,
+      "catalogRow": 10,
+      "url": "http://dblp.uni-trier.de/db/journals/is/",
+      "stream": "journals/is",
+      "id": "journals/is",
+      "areas": [
+        "数据库/数据挖掘/内容检索"
+      ],
+      "catalogRows": [
+        [
+          33,
+          10
+        ]
+      ]
+    },
+    {
+      "name": "JASIST",
+      "fullName": "Journal of the Association for Information Science and Technology",
+      "level": "B",
+      "kind": "journal",
+      "area": "数据库/数据挖掘/内容检索",
+      "catalogPage": 33,
+      "catalogRow": 11,
+      "url": "http://dblp.uni-trier.de/db/journals/jasis/",
+      "stream": "journals/jasis",
+      "id": "journals/jasis",
+      "areas": [
+        "数据库/数据挖掘/内容检索"
+      ],
+      "catalogRows": [
+        [
+          33,
+          11
+        ]
+      ]
+    },
+    {
+      "name": "JWS",
+      "fullName": "Journal of Web Semantics",
+      "level": "B",
+      "kind": "journal",
+      "area": "数据库/数据挖掘/内容检索",
+      "catalogPage": 33,
+      "catalogRow": 12,
+      "url": "http://dblp.uni-trier.de/db/journals/ws/",
+      "stream": "journals/ws",
+      "id": "journals/ws",
+      "areas": [
+        "数据库/数据挖掘/内容检索"
+      ],
+      "catalogRows": [
+        [
+          33,
+          12
+        ]
+      ]
+    },
+    {
+      "name": "KAIS",
+      "fullName": "Knowledge and Information Systems",
+      "level": "B",
+      "kind": "journal",
+      "area": "数据库/数据挖掘/内容检索",
+      "catalogPage": 33,
+      "catalogRow": 13,
+      "url": "http://dblp.uni-trier.de/db/journals/kais/",
+      "stream": "journals/kais",
+      "id": "journals/kais",
+      "areas": [
+        "数据库/数据挖掘/内容检索"
+      ],
+      "catalogRows": [
+        [
+          33,
+          13
+        ]
+      ]
+    },
+    {
+      "name": "DSE",
+      "fullName": "Data Science and Engineering",
+      "level": "B",
+      "kind": "journal",
+      "area": "数据库/数据挖掘/内容检索",
+      "catalogPage": 33,
+      "catalogRow": 14,
+      "url": "https://dblp.org/db/journals/dase/index.html",
+      "stream": "journals/dase",
+      "id": "journals/dase",
+      "areas": [
+        "数据库/数据挖掘/内容检索"
+      ],
+      "catalogRows": [
+        [
+          33,
+          14
+        ]
+      ]
+    },
+    {
+      "name": "SIGMOD",
+      "fullName": "ACM SIGMOD Conference",
+      "level": "A",
+      "kind": "conference",
+      "area": "数据库/数据挖掘/内容检索",
+      "catalogPage": 35,
+      "catalogRow": 1,
+      "url": "http://dblp.uni-trier.de/db/conf/sigmod/",
+      "stream": "conf/sigmod",
+      "id": "conf/sigmod",
+      "areas": [
+        "数据库/数据挖掘/内容检索"
+      ],
+      "catalogRows": [
+        [
+          35,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "SIGKDD",
+      "fullName": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining",
+      "level": "A",
+      "kind": "conference",
+      "area": "数据库/数据挖掘/内容检索",
+      "catalogPage": 35,
+      "catalogRow": 2,
+      "url": "http://dblp.uni-trier.de/db/conf/kdd/",
+      "stream": "conf/kdd",
+      "id": "conf/kdd",
+      "areas": [
+        "数据库/数据挖掘/内容检索"
+      ],
+      "catalogRows": [
+        [
+          35,
+          2
+        ]
+      ]
+    },
+    {
+      "name": "ICDE",
+      "fullName": "IEEE International Conference on Data Engineering",
+      "level": "A",
+      "kind": "conference",
+      "area": "数据库/数据挖掘/内容检索",
+      "catalogPage": 35,
+      "catalogRow": 3,
+      "url": "http://dblp.uni-trier.de/db/conf/icde/",
+      "stream": "conf/icde",
+      "id": "conf/icde",
+      "areas": [
+        "数据库/数据挖掘/内容检索"
+      ],
+      "catalogRows": [
+        [
+          35,
+          3
+        ]
+      ]
+    },
+    {
+      "name": "SIGIR",
+      "fullName": "International ACM SIGIR Conference on Research and Development in Information Retrieval",
+      "level": "A",
+      "kind": "conference",
+      "area": "数据库/数据挖掘/内容检索",
+      "catalogPage": 35,
+      "catalogRow": 4,
+      "url": "http://dblp.uni-trier.de/db/conf/sigir/",
+      "stream": "conf/sigir",
+      "id": "conf/sigir",
+      "areas": [
+        "数据库/数据挖掘/内容检索"
+      ],
+      "catalogRows": [
+        [
+          35,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "VLDB",
+      "fullName": "International Conference on Very Large Data Bases",
+      "level": "A",
+      "kind": "conference",
+      "area": "数据库/数据挖掘/内容检索",
+      "catalogPage": 35,
+      "catalogRow": 5,
+      "url": "http://dblp.uni-trier.de/db/conf/vldb/",
+      "stream": "conf/vldb",
+      "id": "conf/vldb",
+      "areas": [
+        "数据库/数据挖掘/内容检索"
+      ],
+      "catalogRows": [
+        [
+          35,
+          5
+        ]
+      ]
+    },
+    {
+      "name": "CIKM",
+      "fullName": "ACM International Conference on Information and Knowledge Management",
+      "level": "B",
+      "kind": "conference",
+      "area": "数据库/数据挖掘/内容检索",
+      "catalogPage": 36,
+      "catalogRow": 1,
+      "url": "http://dblp.uni-trier.de/db/conf/cikm/",
+      "stream": "conf/cikm",
+      "id": "conf/cikm",
+      "areas": [
+        "数据库/数据挖掘/内容检索"
+      ],
+      "catalogRows": [
+        [
+          36,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "WSDM",
+      "fullName": "ACM International Conference on Web Search and Data Mining",
+      "level": "B",
+      "kind": "conference",
+      "area": "数据库/数据挖掘/内容检索",
+      "catalogPage": 36,
+      "catalogRow": 2,
+      "url": "http://dblp.uni-trier.de/db/conf/wsdm/",
+      "stream": "conf/wsdm",
+      "id": "conf/wsdm",
+      "areas": [
+        "数据库/数据挖掘/内容检索"
+      ],
+      "catalogRows": [
+        [
+          36,
+          2
+        ]
+      ]
+    },
+    {
+      "name": "PODS",
+      "fullName": "ACM SIGMOD-SIGACT-SIGAI Symposium on Principles of Database Systems",
+      "level": "B",
+      "kind": "conference",
+      "area": "数据库/数据挖掘/内容检索",
+      "catalogPage": 36,
+      "catalogRow": 3,
+      "url": "http://dblp.uni-trier.de/db/conf/pods/",
+      "stream": "conf/pods",
+      "id": "conf/pods",
+      "areas": [
+        "数据库/数据挖掘/内容检索"
+      ],
+      "catalogRows": [
+        [
+          36,
+          3
+        ]
+      ]
+    },
+    {
+      "name": "DASFAA",
+      "fullName": "International Conference on Database Systems for Advanced Applications",
+      "level": "B",
+      "kind": "conference",
+      "area": "数据库/数据挖掘/内容检索",
+      "catalogPage": 36,
+      "catalogRow": 4,
+      "url": "http://dblp.uni-trier.de/db/conf/dasfaa/",
+      "stream": "conf/dasfaa",
+      "id": "conf/dasfaa",
+      "areas": [
+        "数据库/数据挖掘/内容检索"
+      ],
+      "catalogRows": [
+        [
+          36,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "ECML-PKDD",
+      "fullName": "European Conference on Machine Learning and Principles and Practice of Knowledge Discovery in Databases",
+      "level": "B",
+      "kind": "conference",
+      "area": "数据库/数据挖掘/内容检索",
+      "catalogPage": 36,
+      "catalogRow": 5,
+      "url": "http://dblp.uni-trier.de/db/conf/ecml/http://dblp.uni-trier.de/db/conf/pkdd/",
+      "stream": "conf/ecml",
+      "id": "conf/ecml",
+      "areas": [
+        "数据库/数据挖掘/内容检索"
+      ],
+      "catalogRows": [
+        [
+          36,
+          5
+        ]
+      ]
+    },
+    {
+      "name": "ISWC",
+      "fullName": "IEEE International Semantic Web Conference",
+      "level": "B",
+      "kind": "conference",
+      "area": "数据库/数据挖掘/内容检索",
+      "catalogPage": 36,
+      "catalogRow": 6,
+      "url": "http://dblp.uni-trier.de/db/conf/semweb/",
+      "stream": "conf/semweb",
+      "id": "conf/semweb",
+      "areas": [
+        "数据库/数据挖掘/内容检索"
+      ],
+      "catalogRows": [
+        [
+          36,
+          6
+        ]
+      ]
+    },
+    {
+      "name": "ICDM",
+      "fullName": "IEEE International Conference on Data Mining",
+      "level": "B",
+      "kind": "conference",
+      "area": "数据库/数据挖掘/内容检索",
+      "catalogPage": 36,
+      "catalogRow": 7,
+      "url": "http://dblp.uni-trier.de/db/conf/icdm/",
+      "stream": "conf/icdm",
+      "id": "conf/icdm",
+      "areas": [
+        "数据库/数据挖掘/内容检索"
+      ],
+      "catalogRows": [
+        [
+          36,
+          7
+        ]
+      ]
+    },
+    {
+      "name": "ICDT",
+      "fullName": "International Conference on Database Theory",
+      "level": "B",
+      "kind": "conference",
+      "area": "数据库/数据挖掘/内容检索",
+      "catalogPage": 36,
+      "catalogRow": 8,
+      "url": "http://dblp.uni-trier.de/db/conf/icdt/",
+      "stream": "conf/icdt",
+      "id": "conf/icdt",
+      "areas": [
+        "数据库/数据挖掘/内容检索"
+      ],
+      "catalogRows": [
+        [
+          36,
+          8
+        ]
+      ]
+    },
+    {
+      "name": "EDBT",
+      "fullName": "International Conference on Extending Database Technology",
+      "level": "B",
+      "kind": "conference",
+      "area": "数据库/数据挖掘/内容检索",
+      "catalogPage": 36,
+      "catalogRow": 9,
+      "url": "http://dblp.uni-trier.de/db/conf/edbt/",
+      "stream": "conf/edbt",
+      "id": "conf/edbt",
+      "areas": [
+        "数据库/数据挖掘/内容检索"
+      ],
+      "catalogRows": [
+        [
+          36,
+          9
+        ]
+      ]
+    },
+    {
+      "name": "CIDR",
+      "fullName": "Conference on Innovative Data Systems Research",
+      "level": "B",
+      "kind": "conference",
+      "area": "数据库/数据挖掘/内容检索",
+      "catalogPage": 36,
+      "catalogRow": 10,
+      "url": "http://dblp.uni-trier.de/db/conf/cidr/",
+      "stream": "conf/cidr",
+      "id": "conf/cidr",
+      "areas": [
+        "数据库/数据挖掘/内容检索"
+      ],
+      "catalogRows": [
+        [
+          36,
+          10
+        ]
+      ]
+    },
+    {
+      "name": "SDM",
+      "fullName": "SIAM International Conference on Data Mining",
+      "level": "B",
+      "kind": "conference",
+      "area": "数据库/数据挖掘/内容检索",
+      "catalogPage": 36,
+      "catalogRow": 11,
+      "url": "http://dblp.uni-trier.de/db/conf/sdm/",
+      "stream": "conf/sdm",
+      "id": "conf/sdm",
+      "areas": [
+        "数据库/数据挖掘/内容检索"
+      ],
+      "catalogRows": [
+        [
+          36,
+          11
+        ]
+      ]
+    },
+    {
+      "name": "RecSys",
+      "fullName": "ACM Conference on Recommender Systems",
+      "level": "B",
+      "kind": "conference",
+      "area": "数据库/数据挖掘/内容检索",
+      "catalogPage": 36,
+      "catalogRow": 12,
+      "url": "https://dblp.org/db/conf/recsys/index.html",
+      "stream": "conf/recsys",
+      "id": "conf/recsys",
+      "areas": [
+        "数据库/数据挖掘/内容检索"
+      ],
+      "catalogRows": [
+        [
+          36,
+          12
+        ]
+      ]
+    },
+    {
+      "name": "WISE",
+      "fullName": "Web Information Systems Engineering Conference",
+      "level": "B",
+      "kind": "conference",
+      "area": "数据库/数据挖掘/内容检索",
+      "catalogPage": 36,
+      "catalogRow": 13,
+      "url": "http://dblp.uni-trier.de/db/conf/wise/",
+      "stream": "conf/wise",
+      "id": "conf/wise",
+      "areas": [
+        "数据库/数据挖掘/内容检索"
+      ],
+      "catalogRows": [
+        [
+          36,
+          13
+        ]
+      ]
+    },
+    {
+      "name": "TIT",
+      "fullName": "IEEE Transactions on Information Theory",
+      "level": "A",
+      "kind": "journal",
+      "area": "计算机科学理论",
+      "catalogPage": 38,
+      "catalogRow": 1,
+      "url": "http://dblp.uni-trier.de/db/journals/tit/",
+      "stream": "journals/tit",
+      "id": "journals/tit",
+      "areas": [
+        "计算机科学理论"
+      ],
+      "catalogRows": [
+        [
+          38,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "IANDC",
+      "fullName": "Information and Computation",
+      "level": "A",
+      "kind": "journal",
+      "area": "计算机科学理论",
+      "catalogPage": 38,
+      "catalogRow": 2,
+      "url": "http://dblp.uni-trier.de/db/journals/iandc/",
+      "stream": "journals/iandc",
+      "id": "journals/iandc",
+      "areas": [
+        "计算机科学理论"
+      ],
+      "catalogRows": [
+        [
+          38,
+          2
+        ]
+      ]
+    },
+    {
+      "name": "SICOMP",
+      "fullName": "SIAM Journal on Computing",
+      "level": "A",
+      "kind": "journal",
+      "area": "计算机科学理论",
+      "catalogPage": 38,
+      "catalogRow": 3,
+      "url": "http://dblp.uni-trier.de/db/journals/siamcomp/",
+      "stream": "journals/siamcomp",
+      "id": "journals/siamcomp",
+      "areas": [
+        "计算机科学理论"
+      ],
+      "catalogRows": [
+        [
+          38,
+          3
+        ]
+      ]
+    },
+    {
+      "name": "TALG",
+      "fullName": "ACM Transactions on Algorithms",
+      "level": "B",
+      "kind": "journal",
+      "area": "计算机科学理论",
+      "catalogPage": 39,
+      "catalogRow": 1,
+      "url": "http://dblp.uni-trier.de/db/journals/talg/",
+      "stream": "journals/talg",
+      "id": "journals/talg",
+      "areas": [
+        "计算机科学理论"
+      ],
+      "catalogRows": [
+        [
+          39,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "TOCL",
+      "fullName": "ACM Transactions on Computational Logic",
+      "level": "B",
+      "kind": "journal",
+      "area": "计算机科学理论",
+      "catalogPage": 39,
+      "catalogRow": 2,
+      "url": "http://dblp.uni-trier.de/db/journals/tocl/",
+      "stream": "journals/tocl",
+      "id": "journals/tocl",
+      "areas": [
+        "计算机科学理论"
+      ],
+      "catalogRows": [
+        [
+          39,
+          2
+        ]
+      ]
+    },
+    {
+      "name": "TOMS",
+      "fullName": "ACM Transactions on Mathematical Software",
+      "level": "B",
+      "kind": "journal",
+      "area": "计算机科学理论",
+      "catalogPage": 39,
+      "catalogRow": 3,
+      "url": "http://dblp.uni-trier.de/db/journals/toms/",
+      "stream": "journals/toms",
+      "id": "journals/toms",
+      "areas": [
+        "计算机科学理论"
+      ],
+      "catalogRows": [
+        [
+          39,
+          3
+        ]
+      ]
+    },
+    {
+      "name": "Algorithmica",
+      "fullName": "Algorithmica",
+      "level": "B",
+      "kind": "journal",
+      "area": "计算机科学理论",
+      "catalogPage": 39,
+      "catalogRow": 4,
+      "url": "http://dblp.uni-trier.de/db/journals/algorithmica/",
+      "stream": "journals/algorithmica",
+      "id": "journals/algorithmica",
+      "areas": [
+        "计算机科学理论"
+      ],
+      "catalogRows": [
+        [
+          39,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "CC",
+      "fullName": "Computational Complexity",
+      "level": "B",
+      "kind": "journal",
+      "area": "计算机科学理论",
+      "catalogPage": 39,
+      "catalogRow": 5,
+      "url": "http://dblp.uni-trier.de/db/journals/cc/",
+      "stream": "journals/cc",
+      "id": "journals/cc",
+      "areas": [
+        "计算机科学理论"
+      ],
+      "catalogRows": [
+        [
+          39,
+          5
+        ]
+      ]
+    },
+    {
+      "name": "FAC",
+      "fullName": "Formal Aspects of Computing",
+      "level": "B",
+      "kind": "journal",
+      "area": "计算机科学理论",
+      "catalogPage": 39,
+      "catalogRow": 6,
+      "url": "http://dblp.uni-trier.de/db/journals/fac/",
+      "stream": "journals/fac",
+      "id": "journals/fac",
+      "areas": [
+        "计算机科学理论"
+      ],
+      "catalogRows": [
+        [
+          39,
+          6
+        ]
+      ]
+    },
+    {
+      "name": "FMSD",
+      "fullName": "Formal Methods in System Design",
+      "level": "B",
+      "kind": "journal",
+      "area": "计算机科学理论",
+      "catalogPage": 39,
+      "catalogRow": 7,
+      "url": "http://dblp.uni-trier.de/db/journals/fmsd/",
+      "stream": "journals/fmsd",
+      "id": "journals/fmsd",
+      "areas": [
+        "计算机科学理论"
+      ],
+      "catalogRows": [
+        [
+          39,
+          7
+        ]
+      ]
+    },
+    {
+      "name": "INFORMS",
+      "fullName": "INFORMS Journal on Computing",
+      "level": "B",
+      "kind": "journal",
+      "area": "计算机科学理论",
+      "catalogPage": 39,
+      "catalogRow": 8,
+      "url": "http://dblp.uni-trier.de/db/journals/informs/",
+      "stream": "journals/informs",
+      "id": "journals/informs",
+      "areas": [
+        "计算机科学理论"
+      ],
+      "catalogRows": [
+        [
+          39,
+          8
+        ]
+      ]
+    },
+    {
+      "name": "JCSS",
+      "fullName": "Journal of Computer and System Sciences",
+      "level": "B",
+      "kind": "journal",
+      "area": "计算机科学理论",
+      "catalogPage": 39,
+      "catalogRow": 9,
+      "url": "http://dblp.uni-trier.de/db/journals/jcss/",
+      "stream": "journals/jcss",
+      "id": "journals/jcss",
+      "areas": [
+        "计算机科学理论"
+      ],
+      "catalogRows": [
+        [
+          39,
+          9
+        ]
+      ]
+    },
+    {
+      "name": "JGO",
+      "fullName": "Journal of Global Optimization",
+      "level": "B",
+      "kind": "journal",
+      "area": "计算机科学理论",
+      "catalogPage": 39,
+      "catalogRow": 10,
+      "url": "http://dblp.uni-trier.de/db/journals/jgo/",
+      "stream": "journals/jgo",
+      "id": "journals/jgo",
+      "areas": [
+        "计算机科学理论"
+      ],
+      "catalogRows": [
+        [
+          39,
+          10
+        ]
+      ]
+    },
+    {
+      "name": "JSC",
+      "fullName": "Journal of Symbolic Computation",
+      "level": "B",
+      "kind": "journal",
+      "area": "计算机科学理论",
+      "catalogPage": 39,
+      "catalogRow": 11,
+      "url": "http://dblp.uni-trier.de/db/journals/jsc/",
+      "stream": "journals/jsc",
+      "id": "journals/jsc",
+      "areas": [
+        "计算机科学理论"
+      ],
+      "catalogRows": [
+        [
+          39,
+          11
+        ]
+      ]
+    },
+    {
+      "name": "MSCS",
+      "fullName": "Mathematical Structures in Computer Science",
+      "level": "B",
+      "kind": "journal",
+      "area": "计算机科学理论",
+      "catalogPage": 39,
+      "catalogRow": 12,
+      "url": "http://dblp.uni-trier.de/db/journals/mscs/",
+      "stream": "journals/mscs",
+      "id": "journals/mscs",
+      "areas": [
+        "计算机科学理论"
+      ],
+      "catalogRows": [
+        [
+          39,
+          12
+        ]
+      ]
+    },
+    {
+      "name": "TCS",
+      "fullName": "Theoretical Computer Science",
+      "level": "B",
+      "kind": "journal",
+      "area": "计算机科学理论",
+      "catalogPage": 39,
+      "catalogRow": 13,
+      "url": "http://dblp.uni-trier.de/db/journals/tcs/",
+      "stream": "journals/tcs",
+      "id": "journals/tcs",
+      "areas": [
+        "计算机科学理论"
+      ],
+      "catalogRows": [
+        [
+          39,
+          13
+        ]
+      ]
+    },
+    {
+      "name": "STOC",
+      "fullName": "ACM Symposium on the Theory of Computing",
+      "level": "A",
+      "kind": "conference",
+      "area": "计算机科学理论",
+      "catalogPage": 41,
+      "catalogRow": 1,
+      "url": "http://dblp.uni-trier.de/db/conf/stoc/",
+      "stream": "conf/stoc",
+      "id": "conf/stoc",
+      "areas": [
+        "计算机科学理论"
+      ],
+      "catalogRows": [
+        [
+          41,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "SODA",
+      "fullName": "ACM-SIAM Symposium on Discrete Algorithms",
+      "level": "A",
+      "kind": "conference",
+      "area": "计算机科学理论",
+      "catalogPage": 41,
+      "catalogRow": 2,
+      "url": "http://dblp.uni-trier.de/db/conf/soda/",
+      "stream": "conf/soda",
+      "id": "conf/soda",
+      "areas": [
+        "计算机科学理论"
+      ],
+      "catalogRows": [
+        [
+          41,
+          2
+        ]
+      ]
+    },
+    {
+      "name": "CAV",
+      "fullName": "International Conference on Computer Aided Verification",
+      "level": "A",
+      "kind": "conference",
+      "area": "计算机科学理论",
+      "catalogPage": 41,
+      "catalogRow": 3,
+      "url": "http://dblp.uni-trier.de/db/conf/cav/",
+      "stream": "conf/cav",
+      "id": "conf/cav",
+      "areas": [
+        "计算机科学理论"
+      ],
+      "catalogRows": [
+        [
+          41,
+          3
+        ]
+      ]
+    },
+    {
+      "name": "FOCS",
+      "fullName": "IEEE Annual Symposium on Foundations of Computer Science",
+      "level": "A",
+      "kind": "conference",
+      "area": "计算机科学理论",
+      "catalogPage": 41,
+      "catalogRow": 4,
+      "url": "http://dblp.uni-trier.de/db/conf/focs/",
+      "stream": "conf/focs",
+      "id": "conf/focs",
+      "areas": [
+        "计算机科学理论"
+      ],
+      "catalogRows": [
+        [
+          41,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "LICS",
+      "fullName": "ACM/IEEE Symposium on Logic in Computer Science",
+      "level": "A",
+      "kind": "conference",
+      "area": "计算机科学理论",
+      "catalogPage": 41,
+      "catalogRow": 5,
+      "url": "http://dblp.uni-trier.de/db/conf/lics/",
+      "stream": "conf/lics",
+      "id": "conf/lics",
+      "areas": [
+        "计算机科学理论"
+      ],
+      "catalogRows": [
+        [
+          41,
+          5
+        ]
+      ]
+    },
+    {
+      "name": "SoCG",
+      "fullName": "International Symposium on Computational Geometry",
+      "level": "B",
+      "kind": "conference",
+      "area": "计算机科学理论",
+      "catalogPage": 42,
+      "catalogRow": 1,
+      "url": "https://dblp.uni-trier.de/db/conf/compgeom/index.html",
+      "stream": "conf/compgeom",
+      "id": "conf/compgeom",
+      "areas": [
+        "计算机科学理论"
+      ],
+      "catalogRows": [
+        [
+          42,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "ESA",
+      "fullName": "European Symposium on Algorithms",
+      "level": "B",
+      "kind": "conference",
+      "area": "计算机科学理论",
+      "catalogPage": 42,
+      "catalogRow": 2,
+      "url": "http://dblp.uni-trier.de/db/conf/esa/",
+      "stream": "conf/esa",
+      "id": "conf/esa",
+      "areas": [
+        "计算机科学理论"
+      ],
+      "catalogRows": [
+        [
+          42,
+          2
+        ]
+      ]
+    },
+    {
+      "name": "CCC",
+      "fullName": "Conference on Computational Complexity",
+      "level": "B",
+      "kind": "conference",
+      "area": "计算机科学理论",
+      "catalogPage": 42,
+      "catalogRow": 3,
+      "url": "http://dblp.uni-trier.de/db/conf/coco/",
+      "stream": "conf/coco",
+      "id": "conf/coco",
+      "areas": [
+        "计算机科学理论"
+      ],
+      "catalogRows": [
+        [
+          42,
+          3
+        ]
+      ]
+    },
+    {
+      "name": "ICALP",
+      "fullName": "International Colloquium on Automata, Languages and Programming",
+      "level": "B",
+      "kind": "conference",
+      "area": "计算机科学理论",
+      "catalogPage": 42,
+      "catalogRow": 4,
+      "url": "http://dblp.uni-trier.de/db/conf/icalp/",
+      "stream": "conf/icalp",
+      "id": "conf/icalp",
+      "areas": [
+        "计算机科学理论"
+      ],
+      "catalogRows": [
+        [
+          42,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "CADE",
+      "fullName": "Conference on Automated Deduction",
+      "level": "B",
+      "kind": "conference",
+      "area": "计算机科学理论",
+      "catalogPage": 42,
+      "catalogRow": 5,
+      "url": "http://dblp.uni-trier.de/db/conf/cade/",
+      "stream": "conf/cade",
+      "id": "conf/cade",
+      "areas": [
+        "计算机科学理论"
+      ],
+      "catalogRows": [
+        [
+          42,
+          5
+        ]
+      ]
+    },
+    {
+      "name": "CONCUR",
+      "fullName": "International Conference on Concurrency Theory",
+      "level": "B",
+      "kind": "conference",
+      "area": "计算机科学理论",
+      "catalogPage": 42,
+      "catalogRow": 6,
+      "url": "http://dblp.uni-trier.de/db/conf/concur/",
+      "stream": "conf/concur",
+      "id": "conf/concur",
+      "areas": [
+        "计算机科学理论"
+      ],
+      "catalogRows": [
+        [
+          42,
+          6
+        ]
+      ]
+    },
+    {
+      "name": "HSCC",
+      "fullName": "International Conference on Hybrid Systems: Computation and Control",
+      "level": "B",
+      "kind": "conference",
+      "area": "计算机科学理论",
+      "catalogPage": 42,
+      "catalogRow": 7,
+      "url": "http://dblp.uni-trier.de/db/conf/hybrid/",
+      "stream": "conf/hybrid",
+      "id": "conf/hybrid",
+      "areas": [
+        "计算机科学理论"
+      ],
+      "catalogRows": [
+        [
+          42,
+          7
+        ]
+      ]
+    },
+    {
+      "name": "SAT",
+      "fullName": "International Conference on Theory and Applications of Satisfiability Testing",
+      "level": "B",
+      "kind": "conference",
+      "area": "计算机科学理论",
+      "catalogPage": 42,
+      "catalogRow": 8,
+      "url": "http://dblp.uni-trier.de/db/conf/sat/",
+      "stream": "conf/sat",
+      "id": "conf/sat",
+      "areas": [
+        "计算机科学理论"
+      ],
+      "catalogRows": [
+        [
+          42,
+          8
+        ]
+      ]
+    },
+    {
+      "name": "COCOON",
+      "fullName": "International Computing and Combinatorics Conference",
+      "level": "B",
+      "kind": "conference",
+      "area": "计算机科学理论",
+      "catalogPage": 42,
+      "catalogRow": 9,
+      "url": "https://dblp.org/db/conf/cocoon/index.html",
+      "stream": "conf/cocoon",
+      "id": "conf/cocoon",
+      "areas": [
+        "计算机科学理论"
+      ],
+      "catalogRows": [
+        [
+          42,
+          9
+        ]
+      ]
+    },
+    {
+      "name": "FMCAD",
+      "fullName": "Formal Methods in Computer-Aided Design",
+      "level": "B",
+      "kind": "conference",
+      "area": "计算机科学理论",
+      "catalogPage": 42,
+      "catalogRow": 10,
+      "url": "http://dblp.uni-trier.de/db/conf/fmcad/",
+      "stream": "conf/fmcad",
+      "id": "conf/fmcad",
+      "areas": [
+        "计算机科学理论"
+      ],
+      "catalogRows": [
+        [
+          42,
+          10
+        ]
+      ]
+    },
+    {
+      "name": "TOG",
+      "fullName": "ACM Transactions on Graphics",
+      "level": "A",
+      "kind": "journal",
+      "area": "计算机图形学与多媒体",
+      "catalogPage": 44,
+      "catalogRow": 1,
+      "url": "http://dblp.uni-trier.de/db/journals/tog/",
+      "stream": "journals/tog",
+      "id": "journals/tog",
+      "areas": [
+        "计算机图形学与多媒体"
+      ],
+      "catalogRows": [
+        [
+          44,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "TIP",
+      "fullName": "IEEE Transactions on Image Processing",
+      "level": "A",
+      "kind": "journal",
+      "area": "计算机图形学与多媒体",
+      "catalogPage": 44,
+      "catalogRow": 2,
+      "url": "http://dblp.uni-trier.de/db/journals/tip/",
+      "stream": "journals/tip",
+      "id": "journals/tip",
+      "areas": [
+        "计算机图形学与多媒体"
+      ],
+      "catalogRows": [
+        [
+          44,
+          2
+        ]
+      ]
+    },
+    {
+      "name": "TVCG",
+      "fullName": "IEEE Transactions on Visualization and Computer Graphics",
+      "level": "A",
+      "kind": "journal",
+      "area": "计算机图形学与多媒体",
+      "catalogPage": 44,
+      "catalogRow": 3,
+      "url": "http://dblp.uni-trier.de/db/journals/tvcg/",
+      "stream": "journals/tvcg",
+      "id": "journals/tvcg",
+      "areas": [
+        "计算机图形学与多媒体"
+      ],
+      "catalogRows": [
+        [
+          44,
+          3
+        ]
+      ]
+    },
+    {
+      "name": "TMM",
+      "fullName": "IEEE Transactions on Multimedia",
+      "level": "A",
+      "kind": "journal",
+      "area": "计算机图形学与多媒体",
+      "catalogPage": 44,
+      "catalogRow": 4,
+      "url": "http://dblp.uni-trier.de/db/journals/tmm/",
+      "stream": "journals/tmm",
+      "id": "journals/tmm",
+      "areas": [
+        "计算机图形学与多媒体"
+      ],
+      "catalogRows": [
+        [
+          44,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "CAGD",
+      "fullName": "Computer Aided Geometric Design",
+      "level": "B",
+      "kind": "journal",
+      "area": "计算机图形学与多媒体",
+      "catalogPage": 45,
+      "catalogRow": 2,
+      "url": "http://dblp.uni-trier.de/db/journals/cagd/",
+      "stream": "journals/cagd",
+      "id": "journals/cagd",
+      "areas": [
+        "计算机图形学与多媒体"
+      ],
+      "catalogRows": [
+        [
+          45,
+          2
+        ]
+      ]
+    },
+    {
+      "name": "CGF",
+      "fullName": "Computer Graphics Forum",
+      "level": "B",
+      "kind": "journal",
+      "area": "计算机图形学与多媒体",
+      "catalogPage": 45,
+      "catalogRow": 3,
+      "url": "http://dblp.uni-trier.de/db/journals/cgf/",
+      "stream": "journals/cgf",
+      "id": "journals/cgf",
+      "areas": [
+        "计算机图形学与多媒体"
+      ],
+      "catalogRows": [
+        [
+          45,
+          3
+        ]
+      ]
+    },
+    {
+      "name": "CAD",
+      "fullName": "Computer-Aided Design",
+      "level": "B",
+      "kind": "journal",
+      "area": "计算机图形学与多媒体",
+      "catalogPage": 45,
+      "catalogRow": 4,
+      "url": "http://dblp.uni-trier.de/db/journals/cad/",
+      "stream": "journals/cad",
+      "id": "journals/cad",
+      "areas": [
+        "计算机图形学与多媒体"
+      ],
+      "catalogRows": [
+        [
+          45,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "TCSVT",
+      "fullName": "IEEE Transactions on Circuits and Systems for Video Technology",
+      "level": "B",
+      "kind": "journal",
+      "area": "计算机图形学与多媒体",
+      "catalogPage": 45,
+      "catalogRow": 5,
+      "url": "http://dblp.uni-trier.de/db/journals/tcsv/",
+      "stream": "journals/tcsv",
+      "id": "journals/tcsv",
+      "areas": [
+        "计算机图形学与多媒体"
+      ],
+      "catalogRows": [
+        [
+          45,
+          5
+        ]
+      ]
+    },
+    {
+      "name": "JASA",
+      "fullName": "The Journal of the Acoustical Society of America",
+      "level": "B",
+      "kind": "journal",
+      "area": "计算机图形学与多媒体",
+      "catalogPage": 45,
+      "catalogRow": 6,
+      "url": "http://scitation.aip.org/content/asa/journal/jasa",
+      "stream": null,
+      "id": "catalog/jasa",
+      "areas": [
+        "计算机图形学与多媒体"
+      ],
+      "catalogRows": [
+        [
+          45,
+          6
+        ]
+      ]
+    },
+    {
+      "name": "SIIMS",
+      "fullName": "SIAM Journal on Imaging Sciences",
+      "level": "B",
+      "kind": "journal",
+      "area": "计算机图形学与多媒体",
+      "catalogPage": 45,
+      "catalogRow": 7,
+      "url": "http://dblp.uni-trier.de/db/journals/siamis/",
+      "stream": "journals/siamis",
+      "id": "journals/siamis",
+      "areas": [
+        "计算机图形学与多媒体"
+      ],
+      "catalogRows": [
+        [
+          45,
+          7
+        ]
+      ]
+    },
+    {
+      "name": "SPECOM",
+      "fullName": "Speech Communication",
+      "level": "B",
+      "kind": "journal",
+      "area": "计算机图形学与多媒体",
+      "catalogPage": 45,
+      "catalogRow": 8,
+      "url": "http://dblp.uni-trier.de/db/journals/speech/",
+      "stream": "journals/speech",
+      "id": "journals/speech",
+      "areas": [
+        "计算机图形学与多媒体"
+      ],
+      "catalogRows": [
+        [
+          45,
+          8
+        ]
+      ]
+    },
+    {
+      "name": "CVMJ",
+      "fullName": "Computational Visual Media",
+      "level": "B",
+      "kind": "journal",
+      "area": "计算机图形学与多媒体",
+      "catalogPage": 45,
+      "catalogRow": 9,
+      "url": "https://dblp.org/db/journals/cvm/index.html",
+      "stream": "journals/cvm",
+      "id": "journals/cvm",
+      "areas": [
+        "计算机图形学与多媒体"
+      ],
+      "catalogRows": [
+        [
+          45,
+          9
+        ]
+      ]
+    },
+    {
+      "name": "ACM MM",
+      "fullName": "ACM International Conference on Multimedia",
+      "level": "A",
+      "kind": "conference",
+      "area": "计算机图形学与多媒体",
+      "catalogPage": 47,
+      "catalogRow": 1,
+      "url": "http://dblp.uni-trier.de/db/conf/mm/",
+      "stream": "conf/mm",
+      "id": "conf/mm",
+      "areas": [
+        "计算机图形学与多媒体"
+      ],
+      "catalogRows": [
+        [
+          47,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "SIGGRAPH",
+      "fullName": "ACM Special Interest Group on Computer Graphics",
+      "level": "A",
+      "kind": "conference",
+      "area": "计算机图形学与多媒体",
+      "catalogPage": 47,
+      "catalogRow": 2,
+      "url": "http://dblp.uni-trier.de/db/conf/siggraph/index.html",
+      "stream": "conf/siggraph",
+      "id": "conf/siggraph",
+      "areas": [
+        "计算机图形学与多媒体"
+      ],
+      "catalogRows": [
+        [
+          47,
+          2
+        ]
+      ]
+    },
+    {
+      "name": "VR",
+      "fullName": "IEEE Conference on Virtual Reality and 3D User Interfaces （原IEEE Virtual Reality）",
+      "level": "A",
+      "kind": "conference",
+      "area": "计算机图形学与多媒体",
+      "catalogPage": 47,
+      "catalogRow": 3,
+      "url": "http://dblp.uni-trier.de/db/conf/vr/",
+      "stream": "conf/vr",
+      "id": "conf/vr",
+      "areas": [
+        "计算机图形学与多媒体"
+      ],
+      "catalogRows": [
+        [
+          47,
+          3
+        ]
+      ]
+    },
+    {
+      "name": "IEEE VIS",
+      "fullName": "IEEE Visualization Conference",
+      "level": "A",
+      "kind": "conference",
+      "area": "计算机图形学与多媒体",
+      "catalogPage": 47,
+      "catalogRow": 4,
+      "url": "http://dblp.uni-trier.de/db/conf/visualization/index.html",
+      "stream": "conf/visualization",
+      "id": "conf/visualization",
+      "areas": [
+        "计算机图形学与多媒体"
+      ],
+      "catalogRows": [
+        [
+          47,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "ICMR",
+      "fullName": "ACM SIGMM International Conference on Multimedia Retrieval",
+      "level": "B",
+      "kind": "conference",
+      "area": "计算机图形学与多媒体",
+      "catalogPage": 48,
+      "catalogRow": 1,
+      "url": "http://dblp.uni-trier.de/db/conf/mir/",
+      "stream": "conf/mir",
+      "id": "conf/mir",
+      "areas": [
+        "计算机图形学与多媒体"
+      ],
+      "catalogRows": [
+        [
+          48,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "I3D",
+      "fullName": "ACM SIGGRAPH Symposium on Interactive 3D Graphics and Games",
+      "level": "B",
+      "kind": "conference",
+      "area": "计算机图形学与多媒体",
+      "catalogPage": 48,
+      "catalogRow": 2,
+      "url": "http://dblp.uni-trier.de/db/conf/si3d/",
+      "stream": "conf/si3d",
+      "id": "conf/si3d",
+      "areas": [
+        "计算机图形学与多媒体"
+      ],
+      "catalogRows": [
+        [
+          48,
+          2
+        ]
+      ]
+    },
+    {
+      "name": "SCA",
+      "fullName": "ACM SIGGRAPH/Eurographics Symposium on Computer Animation",
+      "level": "B",
+      "kind": "conference",
+      "area": "计算机图形学与多媒体",
+      "catalogPage": 48,
+      "catalogRow": 3,
+      "url": "http://dblp.uni-trier.de/db/conf/sca/index.html",
+      "stream": "conf/sca",
+      "id": "conf/sca",
+      "areas": [
+        "计算机图形学与多媒体"
+      ],
+      "catalogRows": [
+        [
+          48,
+          3
+        ]
+      ]
+    },
+    {
+      "name": "DCC",
+      "fullName": "Data Compression Conference",
+      "level": "B",
+      "kind": "conference",
+      "area": "计算机图形学与多媒体",
+      "catalogPage": 48,
+      "catalogRow": 4,
+      "url": "http://dblp.uni-trier.de/db/conf/dcc/",
+      "stream": "conf/dcc",
+      "id": "conf/dcc",
+      "areas": [
+        "计算机图形学与多媒体"
+      ],
+      "catalogRows": [
+        [
+          48,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Eurographics",
+      "fullName": "Annual Conference of the European Association for Computer Graphics",
+      "level": "B",
+      "kind": "conference",
+      "area": "计算机图形学与多媒体",
+      "catalogPage": 48,
+      "catalogRow": 5,
+      "url": "http://dblp.uni-trier.de/db/conf/eurographics/",
+      "stream": "conf/eurographics",
+      "id": "conf/eurographics",
+      "areas": [
+        "计算机图形学与多媒体"
+      ],
+      "catalogRows": [
+        [
+          48,
+          5
+        ]
+      ]
+    },
+    {
+      "name": "EuroVis",
+      "fullName": "Eurographics Conference on Visualization",
+      "level": "B",
+      "kind": "conference",
+      "area": "计算机图形学与多媒体",
+      "catalogPage": 48,
+      "catalogRow": 6,
+      "url": "http://dblp.uni-trier.de/db/conf/vissym/",
+      "stream": "conf/vissym",
+      "id": "conf/vissym",
+      "areas": [
+        "计算机图形学与多媒体"
+      ],
+      "catalogRows": [
+        [
+          48,
+          6
+        ]
+      ]
+    },
+    {
+      "name": "SGP",
+      "fullName": "Eurographics Symposium on Geometry Processing",
+      "level": "B",
+      "kind": "conference",
+      "area": "计算机图形学与多媒体",
+      "catalogPage": 48,
+      "catalogRow": 7,
+      "url": "http://dblp.uni-trier.de/db/conf/sgp/",
+      "stream": "conf/sgp",
+      "id": "conf/sgp",
+      "areas": [
+        "计算机图形学与多媒体"
+      ],
+      "catalogRows": [
+        [
+          48,
+          7
+        ]
+      ]
+    },
+    {
+      "name": "EGSR",
+      "fullName": "Eurographics Symposium on Rendering",
+      "level": "B",
+      "kind": "conference",
+      "area": "计算机图形学与多媒体",
+      "catalogPage": 48,
+      "catalogRow": 8,
+      "url": "http://dblp.uni-trier.de/db/conf/rt/",
+      "stream": "conf/rt",
+      "id": "conf/rt",
+      "areas": [
+        "计算机图形学与多媒体"
+      ],
+      "catalogRows": [
+        [
+          48,
+          8
+        ]
+      ]
+    },
+    {
+      "name": "ICASSP",
+      "fullName": "IEEE International Conference on Acoustics, Speech and Signal Processing",
+      "level": "B",
+      "kind": "conference",
+      "area": "计算机图形学与多媒体",
+      "catalogPage": 48,
+      "catalogRow": 9,
+      "url": "http://dblp.uni-trier.de/db/conf/icassp/",
+      "stream": "conf/icassp",
+      "id": "conf/icassp",
+      "areas": [
+        "计算机图形学与多媒体"
+      ],
+      "catalogRows": [
+        [
+          48,
+          9
+        ]
+      ]
+    },
+    {
+      "name": "ICME",
+      "fullName": "IEEE International Conference on Multimedia & Expo",
+      "level": "B",
+      "kind": "conference",
+      "area": "计算机图形学与多媒体",
+      "catalogPage": 48,
+      "catalogRow": 10,
+      "url": "http://dblp.uni-trier.de/db/conf/icmcs/",
+      "stream": "conf/icmcs",
+      "id": "conf/icmcs",
+      "areas": [
+        "计算机图形学与多媒体"
+      ],
+      "catalogRows": [
+        [
+          48,
+          10
+        ]
+      ]
+    },
+    {
+      "name": "ISMAR",
+      "fullName": "International Symposium on Mixed and Augmented Reality",
+      "level": "B",
+      "kind": "conference",
+      "area": "计算机图形学与多媒体",
+      "catalogPage": 48,
+      "catalogRow": 11,
+      "url": "http://dblp.uni-trier.de/db/conf/ismar/",
+      "stream": "conf/ismar",
+      "id": "conf/ismar",
+      "areas": [
+        "计算机图形学与多媒体"
+      ],
+      "catalogRows": [
+        [
+          48,
+          11
+        ]
+      ]
+    },
+    {
+      "name": "PG",
+      "fullName": "Pacific Conference onComputer Graphics and Applications",
+      "level": "B",
+      "kind": "conference",
+      "area": "计算机图形学与多媒体",
+      "catalogPage": 48,
+      "catalogRow": 12,
+      "url": "http://dblp.uni-trier.de/db/conf/pg/index.html",
+      "stream": "conf/pg",
+      "id": "conf/pg",
+      "areas": [
+        "计算机图形学与多媒体"
+      ],
+      "catalogRows": [
+        [
+          48,
+          12
+        ]
+      ]
+    },
+    {
+      "name": "SPM",
+      "fullName": "Symposium on Solid and Physical Modeling",
+      "level": "B",
+      "kind": "conference",
+      "area": "计算机图形学与多媒体",
+      "catalogPage": 48,
+      "catalogRow": 13,
+      "url": "http://dblp.uni-trier.de/db/conf/sma/",
+      "stream": "conf/sma",
+      "id": "conf/sma",
+      "areas": [
+        "计算机图形学与多媒体"
+      ],
+      "catalogRows": [
+        [
+          48,
+          13
+        ]
+      ]
+    },
+    {
+      "name": "INTERSPEECH",
+      "fullName": "Conference of the International Speech Communication Association",
+      "level": "B",
+      "kind": "conference",
+      "area": "计算机图形学与多媒体",
+      "catalogPage": 48,
+      "catalogRow": 14,
+      "url": "http://dblp.uni-trier.de/db/conf/interspeech/index.html",
+      "stream": "conf/interspeech",
+      "id": "conf/interspeech",
+      "areas": [
+        "计算机图形学与多媒体"
+      ],
+      "catalogRows": [
+        [
+          48,
+          14
+        ]
+      ]
+    },
+    {
+      "name": "AI",
+      "fullName": "Artificial Intelligence",
+      "level": "A",
+      "kind": "journal",
+      "area": "人工智能",
+      "catalogPage": 51,
+      "catalogRow": 1,
+      "url": "http://dblp.uni-trier.de/db/journals/ai/",
+      "stream": "journals/ai",
+      "id": "journals/ai",
+      "areas": [
+        "人工智能"
+      ],
+      "catalogRows": [
+        [
+          51,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "TPAMI",
+      "fullName": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "level": "A",
+      "kind": "journal",
+      "area": "人工智能",
+      "catalogPage": 51,
+      "catalogRow": 2,
+      "url": "http://dblp.uni-trier.de/db/journals/pami/",
+      "stream": "journals/pami",
+      "id": "journals/pami",
+      "areas": [
+        "人工智能"
+      ],
+      "catalogRows": [
+        [
+          51,
+          2
+        ]
+      ]
+    },
+    {
+      "name": "IJCV",
+      "fullName": "International Journal of Computer Vision",
+      "level": "A",
+      "kind": "journal",
+      "area": "人工智能",
+      "catalogPage": 51,
+      "catalogRow": 3,
+      "url": "http://dblp.uni-trier.de/db/journals/ijcv/",
+      "stream": "journals/ijcv",
+      "id": "journals/ijcv",
+      "areas": [
+        "人工智能"
+      ],
+      "catalogRows": [
+        [
+          51,
+          3
+        ]
+      ]
+    },
+    {
+      "name": "JMLR",
+      "fullName": "Journal of Machine Learning Research",
+      "level": "A",
+      "kind": "journal",
+      "area": "人工智能",
+      "catalogPage": 51,
+      "catalogRow": 4,
+      "url": "http://dblp.uni-trier.de/db/journals/jmlr/",
+      "stream": "journals/jmlr",
+      "id": "journals/jmlr",
+      "areas": [
+        "人工智能"
+      ],
+      "catalogRows": [
+        [
+          51,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "TAP",
+      "fullName": "ACM Transactions on Applied Perception",
+      "level": "B",
+      "kind": "journal",
+      "area": "人工智能",
+      "catalogPage": 52,
+      "catalogRow": 1,
+      "url": "http://dblp.uni-trier.de/db/journals/tap/",
+      "stream": "journals/tap",
+      "id": "journals/tap",
+      "areas": [
+        "人工智能"
+      ],
+      "catalogRows": [
+        [
+          52,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "AAMAS",
+      "fullName": "Autonomous Agents and Multi-Agent Systems",
+      "level": "B",
+      "kind": "journal",
+      "area": "人工智能",
+      "catalogPage": 52,
+      "catalogRow": 2,
+      "url": "http://dblp.uni-trier.de/db/journals/aamas/",
+      "stream": "journals/aamas",
+      "id": "journals/aamas",
+      "areas": [
+        "人工智能"
+      ],
+      "catalogRows": [
+        [
+          52,
+          2
+        ]
+      ]
+    },
+    {
+      "name": "Computational Linguistics",
+      "fullName": "Computational Linguistics",
+      "level": "B",
+      "kind": "journal",
+      "area": "人工智能",
+      "catalogPage": 52,
+      "catalogRow": 3,
+      "url": "http://dblp.uni-trier.de/db/journals/coling/",
+      "stream": "journals/coling",
+      "id": "journals/coling",
+      "areas": [
+        "人工智能"
+      ],
+      "catalogRows": [
+        [
+          52,
+          3
+        ]
+      ]
+    },
+    {
+      "name": "CVIU",
+      "fullName": "Computer Vision and Image Understanding",
+      "level": "B",
+      "kind": "journal",
+      "area": "人工智能",
+      "catalogPage": 52,
+      "catalogRow": 4,
+      "url": "http://dblp.uni-trier.de/db/journals/cviu/",
+      "stream": "journals/cviu",
+      "id": "journals/cviu",
+      "areas": [
+        "人工智能"
+      ],
+      "catalogRows": [
+        [
+          52,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Evolutionary Computation",
+      "fullName": "Evolutionary Computation",
+      "level": "B",
+      "kind": "journal",
+      "area": "人工智能",
+      "catalogPage": 52,
+      "catalogRow": 6,
+      "url": "http://dblp.uni-trier.de/db/journals/ec/",
+      "stream": "journals/ec",
+      "id": "journals/ec",
+      "areas": [
+        "人工智能"
+      ],
+      "catalogRows": [
+        [
+          52,
+          6
+        ]
+      ]
+    },
+    {
+      "name": "TAC",
+      "fullName": "IEEE Transactions on Affective Computing",
+      "level": "B",
+      "kind": "journal",
+      "area": "人工智能",
+      "catalogPage": 52,
+      "catalogRow": 7,
+      "url": "http://dblp.uni-trier.de/db/journals/taffco/",
+      "stream": "journals/taffco",
+      "id": "journals/taffco",
+      "areas": [
+        "人工智能"
+      ],
+      "catalogRows": [
+        [
+          52,
+          7
+        ]
+      ]
+    },
+    {
+      "name": "TASLP",
+      "fullName": "IEEE Transactions on Audio, Speech and Language Processing （原IEEE/ACM Transactions on Audio, Speech and Language Processing）",
+      "level": "B",
+      "kind": "journal",
+      "area": "人工智能",
+      "catalogPage": 52,
+      "catalogRow": 8,
+      "url": "http://dblp.uni-trier.de/db/journals/taslp/",
+      "stream": "journals/taslp",
+      "id": "journals/taslp",
+      "areas": [
+        "人工智能"
+      ],
+      "catalogRows": [
+        [
+          52,
+          8
+        ]
+      ]
+    },
+    {
+      "name": "IEEE Transactions on Cybernetics",
+      "fullName": "IEEE Transactions on Cybernetics",
+      "level": "B",
+      "kind": "journal",
+      "area": "人工智能",
+      "catalogPage": 52,
+      "catalogRow": 9,
+      "url": "http://dblp.uni-trier.de/db/journals/tcyb/",
+      "stream": "journals/tcyb",
+      "id": "journals/tcyb",
+      "areas": [
+        "人工智能"
+      ],
+      "catalogRows": [
+        [
+          52,
+          9
+        ]
+      ]
+    },
+    {
+      "name": "TEC",
+      "fullName": "IEEE Transactions on Evolutionary Computation",
+      "level": "B",
+      "kind": "journal",
+      "area": "人工智能",
+      "catalogPage": 52,
+      "catalogRow": 10,
+      "url": "http://dblp.uni-trier.de/db/journals/tec/",
+      "stream": "journals/tec",
+      "id": "journals/tec",
+      "areas": [
+        "人工智能"
+      ],
+      "catalogRows": [
+        [
+          52,
+          10
+        ]
+      ]
+    },
+    {
+      "name": "TFS",
+      "fullName": "IEEE Transactions on Fuzzy Systems",
+      "level": "B",
+      "kind": "journal",
+      "area": "人工智能",
+      "catalogPage": 52,
+      "catalogRow": 11,
+      "url": "http://dblp.uni-trier.de/db/journals/tfs/",
+      "stream": "journals/tfs",
+      "id": "journals/tfs",
+      "areas": [
+        "人工智能"
+      ],
+      "catalogRows": [
+        [
+          52,
+          11
+        ]
+      ]
+    },
+    {
+      "name": "TNNLS",
+      "fullName": "IEEE Transactions on Neural Networks and learning systems",
+      "level": "B",
+      "kind": "journal",
+      "area": "人工智能",
+      "catalogPage": 52,
+      "catalogRow": 12,
+      "url": "http://dblp.uni-trier.de/db/journals/tnn/",
+      "stream": "journals/tnn",
+      "id": "journals/tnn",
+      "areas": [
+        "人工智能"
+      ],
+      "catalogRows": [
+        [
+          52,
+          12
+        ]
+      ]
+    },
+    {
+      "name": "IJAR",
+      "fullName": "International Journal of Approximate Reasoning",
+      "level": "B",
+      "kind": "journal",
+      "area": "人工智能",
+      "catalogPage": 52,
+      "catalogRow": 13,
+      "url": "http://dblp.uni-trier.de/db/journals/ijar/",
+      "stream": "journals/ijar",
+      "id": "journals/ijar",
+      "areas": [
+        "人工智能"
+      ],
+      "catalogRows": [
+        [
+          52,
+          13
+        ]
+      ]
+    },
+    {
+      "name": "JAIR",
+      "fullName": "Journal of Artificial Intelligence Research",
+      "level": "B",
+      "kind": "journal",
+      "area": "人工智能",
+      "catalogPage": 53,
+      "catalogRow": 14,
+      "url": "http://dblp.uni-trier.de/db/journals/jair/index.html",
+      "stream": "journals/jair",
+      "id": "journals/jair",
+      "areas": [
+        "人工智能"
+      ],
+      "catalogRows": [
+        [
+          53,
+          14
+        ]
+      ]
+    },
+    {
+      "name": "Journal of Automated Reasoning",
+      "fullName": "Journal of Automated Reasoning",
+      "level": "B",
+      "kind": "journal",
+      "area": "人工智能",
+      "catalogPage": 53,
+      "catalogRow": 15,
+      "url": "http://dblp.uni-trier.de/db/journals/jar/",
+      "stream": "journals/jar",
+      "id": "journals/jar",
+      "areas": [
+        "人工智能"
+      ],
+      "catalogRows": [
+        [
+          53,
+          15
+        ]
+      ]
+    },
+    {
+      "name": "JSLHR",
+      "fullName": "Journal of Speech, Language, and Hearing Research",
+      "level": "B",
+      "kind": "journal",
+      "area": "人工智能",
+      "catalogPage": 53,
+      "catalogRow": 16,
+      "url": "http://jslhr.pubs.asha.org/",
+      "stream": null,
+      "id": "catalog/jslhr",
+      "areas": [
+        "人工智能"
+      ],
+      "catalogRows": [
+        [
+          53,
+          16
+        ]
+      ]
+    },
+    {
+      "name": "Machine Learning",
+      "fullName": "Machine Learning",
+      "level": "B",
+      "kind": "journal",
+      "area": "人工智能",
+      "catalogPage": 53,
+      "catalogRow": 17,
+      "url": "http://dblp.uni-trier.de/db/journals/ml/",
+      "stream": "journals/ml",
+      "id": "journals/ml",
+      "areas": [
+        "人工智能"
+      ],
+      "catalogRows": [
+        [
+          53,
+          17
+        ]
+      ]
+    },
+    {
+      "name": "Neural Computation",
+      "fullName": "Neural Computation",
+      "level": "B",
+      "kind": "journal",
+      "area": "人工智能",
+      "catalogPage": 53,
+      "catalogRow": 18,
+      "url": "http://dblp.uni-trier.de/db/journals/neco/",
+      "stream": "journals/neco",
+      "id": "journals/neco",
+      "areas": [
+        "人工智能"
+      ],
+      "catalogRows": [
+        [
+          53,
+          18
+        ]
+      ]
+    },
+    {
+      "name": "Neural Networks",
+      "fullName": "Neural Networks",
+      "level": "B",
+      "kind": "journal",
+      "area": "人工智能",
+      "catalogPage": 53,
+      "catalogRow": 19,
+      "url": "http://dblp.uni-trier.de/db/journals/nn/",
+      "stream": "journals/nn",
+      "id": "journals/nn",
+      "areas": [
+        "人工智能"
+      ],
+      "catalogRows": [
+        [
+          53,
+          19
+        ]
+      ]
+    },
+    {
+      "name": "PR",
+      "fullName": "Pattern Recognition",
+      "level": "B",
+      "kind": "journal",
+      "area": "人工智能",
+      "catalogPage": 53,
+      "catalogRow": 20,
+      "url": "http://dblp.uni-trier.de/db/conf/par/",
+      "stream": "journals/pr",
+      "id": "journals/pr",
+      "areas": [
+        "人工智能"
+      ],
+      "catalogRows": [
+        [
+          53,
+          20
+        ]
+      ]
+    },
+    {
+      "name": "TACL",
+      "fullName": "Transactions of the Association for Computational Linguistics",
+      "level": "B",
+      "kind": "journal",
+      "area": "人工智能",
+      "catalogPage": 53,
+      "catalogRow": 21,
+      "url": "https://dblp.org/db/journals/tacl/index.html",
+      "stream": "journals/tacl",
+      "id": "journals/tacl",
+      "areas": [
+        "人工智能"
+      ],
+      "catalogRows": [
+        [
+          53,
+          21
+        ]
+      ]
+    },
+    {
+      "name": "AAAI",
+      "fullName": "AAAI Conference on Artificial Intelligence",
+      "level": "A",
+      "kind": "conference",
+      "area": "人工智能",
+      "catalogPage": 57,
+      "catalogRow": 1,
+      "url": "http://dblp.uni-trier.de/db/conf/aaai/",
+      "stream": "conf/aaai",
+      "id": "conf/aaai",
+      "areas": [
+        "人工智能"
+      ],
+      "catalogRows": [
+        [
+          57,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "NeurIPS",
+      "fullName": "Conference on Neural Information Processing Systems",
+      "level": "A",
+      "kind": "conference",
+      "area": "人工智能",
+      "catalogPage": 57,
+      "catalogRow": 2,
+      "url": "http://dblp.uni-trier.de/db/conf/nips/",
+      "stream": "conf/nips",
+      "id": "conf/nips",
+      "areas": [
+        "人工智能"
+      ],
+      "catalogRows": [
+        [
+          57,
+          2
+        ]
+      ]
+    },
+    {
+      "name": "ACL",
+      "fullName": "Annual Meeting of the Association for Computational Linguistics",
+      "level": "A",
+      "kind": "conference",
+      "area": "人工智能",
+      "catalogPage": 57,
+      "catalogRow": 3,
+      "url": "http://dblp.uni-trier.de/db/conf/acl/",
+      "stream": "conf/acl",
+      "id": "conf/acl",
+      "areas": [
+        "人工智能"
+      ],
+      "catalogRows": [
+        [
+          57,
+          3
+        ]
+      ]
+    },
+    {
+      "name": "CVPR",
+      "fullName": "IEEE/CVF Computer Vision and Pattern Recognition Conference",
+      "level": "A",
+      "kind": "conference",
+      "area": "人工智能",
+      "catalogPage": 57,
+      "catalogRow": 4,
+      "url": "http://dblp.uni-trier.de/db/conf/cvpr/",
+      "stream": "conf/cvpr",
+      "id": "conf/cvpr",
+      "areas": [
+        "人工智能"
+      ],
+      "catalogRows": [
+        [
+          57,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "ICCV",
+      "fullName": "International Conference on Computer Vision",
+      "level": "A",
+      "kind": "conference",
+      "area": "人工智能",
+      "catalogPage": 57,
+      "catalogRow": 5,
+      "url": "http://dblp.uni-trier.de/db/conf/iccv/",
+      "stream": "conf/iccv",
+      "id": "conf/iccv",
+      "areas": [
+        "人工智能"
+      ],
+      "catalogRows": [
+        [
+          57,
+          5
+        ]
+      ]
+    },
+    {
+      "name": "ICML",
+      "fullName": "International Conference on Machine Learning",
+      "level": "A",
+      "kind": "conference",
+      "area": "人工智能",
+      "catalogPage": 57,
+      "catalogRow": 6,
+      "url": "http://dblp.uni-trier.de/db/conf/icml/",
+      "stream": "conf/icml",
+      "id": "conf/icml",
+      "areas": [
+        "人工智能"
+      ],
+      "catalogRows": [
+        [
+          57,
+          6
+        ]
+      ]
+    },
+    {
+      "name": "ICLR",
+      "fullName": "International Conference on Learning Representations",
+      "level": "A",
+      "kind": "conference",
+      "area": "人工智能",
+      "catalogPage": 57,
+      "catalogRow": 7,
+      "url": "https://dblp.uni-trier.de/db/conf/iclr/index.html",
+      "stream": "conf/iclr",
+      "id": "conf/iclr",
+      "areas": [
+        "人工智能"
+      ],
+      "catalogRows": [
+        [
+          57,
+          7
+        ]
+      ]
+    },
+    {
+      "name": "COLT",
+      "fullName": "Annual Conference on Computational Learning Theory",
+      "level": "B",
+      "kind": "conference",
+      "area": "人工智能",
+      "catalogPage": 58,
+      "catalogRow": 1,
+      "url": "http://dblp.uni-trier.de/db/conf/colt/",
+      "stream": "conf/colt",
+      "id": "conf/colt",
+      "areas": [
+        "人工智能"
+      ],
+      "catalogRows": [
+        [
+          58,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "EMNLP",
+      "fullName": "Conference on Empirical Methods in Natural Language Processing",
+      "level": "B",
+      "kind": "conference",
+      "area": "人工智能",
+      "catalogPage": 58,
+      "catalogRow": 2,
+      "url": "http://dblp.uni-trier.de/db/conf/emnlp/",
+      "stream": "conf/emnlp",
+      "id": "conf/emnlp",
+      "areas": [
+        "人工智能"
+      ],
+      "catalogRows": [
+        [
+          58,
+          2
+        ]
+      ]
+    },
+    {
+      "name": "ECAI",
+      "fullName": "European Conference on Artificial Intelligence",
+      "level": "B",
+      "kind": "conference",
+      "area": "人工智能",
+      "catalogPage": 58,
+      "catalogRow": 3,
+      "url": "http://dblp.uni-trier.de/db/conf/ecai/",
+      "stream": "conf/ecai",
+      "id": "conf/ecai",
+      "areas": [
+        "人工智能"
+      ],
+      "catalogRows": [
+        [
+          58,
+          3
+        ]
+      ]
+    },
+    {
+      "name": "ECCV",
+      "fullName": "European Conference on Computer Vision",
+      "level": "B",
+      "kind": "conference",
+      "area": "人工智能",
+      "catalogPage": 58,
+      "catalogRow": 4,
+      "url": "http://dblp.uni-trier.de/db/conf/eccv/",
+      "stream": "conf/eccv",
+      "id": "conf/eccv",
+      "areas": [
+        "人工智能"
+      ],
+      "catalogRows": [
+        [
+          58,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "ICRA",
+      "fullName": "IEEE International Conference on Robotics and Automation",
+      "level": "B",
+      "kind": "conference",
+      "area": "人工智能",
+      "catalogPage": 58,
+      "catalogRow": 5,
+      "url": "http://dblp.uni-trier.de/db/conf/icra/",
+      "stream": "conf/icra",
+      "id": "conf/icra",
+      "areas": [
+        "人工智能"
+      ],
+      "catalogRows": [
+        [
+          58,
+          5
+        ]
+      ]
+    },
+    {
+      "name": "ICAPS",
+      "fullName": "International Conference on Automated Planning and Scheduling",
+      "level": "B",
+      "kind": "conference",
+      "area": "人工智能",
+      "catalogPage": 58,
+      "catalogRow": 6,
+      "url": "https://dblp.uni-trier.de/db/conf/icaps/index.html",
+      "stream": "conf/icaps",
+      "id": "conf/icaps",
+      "areas": [
+        "人工智能"
+      ],
+      "catalogRows": [
+        [
+          58,
+          6
+        ]
+      ]
+    },
+    {
+      "name": "ICCBR",
+      "fullName": "International Conference on Case-Based Reasoning",
+      "level": "B",
+      "kind": "conference",
+      "area": "人工智能",
+      "catalogPage": 58,
+      "catalogRow": 7,
+      "url": "http://dblp.uni-trier.de/db/conf/iccbr/",
+      "stream": "conf/iccbr",
+      "id": "conf/iccbr",
+      "areas": [
+        "人工智能"
+      ],
+      "catalogRows": [
+        [
+          58,
+          7
+        ]
+      ]
+    },
+    {
+      "name": "COLING",
+      "fullName": "International Conference on Computational Linguistics",
+      "level": "B",
+      "kind": "conference",
+      "area": "人工智能",
+      "catalogPage": 58,
+      "catalogRow": 8,
+      "url": "http://dblp.uni-trier.de/db/conf/coling/",
+      "stream": "conf/coling",
+      "id": "conf/coling",
+      "areas": [
+        "人工智能"
+      ],
+      "catalogRows": [
+        [
+          58,
+          8
+        ]
+      ]
+    },
+    {
+      "name": "KR",
+      "fullName": "International Conference on Principles of Knowledge Representation and Reasoning",
+      "level": "B",
+      "kind": "conference",
+      "area": "人工智能",
+      "catalogPage": 58,
+      "catalogRow": 9,
+      "url": "http://dblp.uni-trier.de/db/conf/kr/",
+      "stream": "conf/kr",
+      "id": "conf/kr",
+      "areas": [
+        "人工智能"
+      ],
+      "catalogRows": [
+        [
+          58,
+          9
+        ]
+      ]
+    },
+    {
+      "name": "UAI",
+      "fullName": "Conference on Uncertainty in Artificial Intelligence",
+      "level": "B",
+      "kind": "conference",
+      "area": "人工智能",
+      "catalogPage": 58,
+      "catalogRow": 10,
+      "url": "http://dblp.uni-trier.de/db/conf/uai/",
+      "stream": "conf/uai",
+      "id": "conf/uai",
+      "areas": [
+        "人工智能"
+      ],
+      "catalogRows": [
+        [
+          58,
+          10
+        ]
+      ]
+    },
+    {
+      "name": "AAMAS",
+      "fullName": "International Joint Conference on Autonomous Agents and Multi-agent Systems",
+      "level": "B",
+      "kind": "conference",
+      "area": "人工智能",
+      "catalogPage": 58,
+      "catalogRow": 11,
+      "url": "https://dblp.uni-trier.de/db/conf/ifaamas/index.html",
+      "stream": "conf/ifaamas",
+      "id": "conf/ifaamas",
+      "areas": [
+        "人工智能"
+      ],
+      "catalogRows": [
+        [
+          58,
+          11
+        ]
+      ]
+    },
+    {
+      "name": "PPSN",
+      "fullName": "Parallel Problem Solving from Nature",
+      "level": "B",
+      "kind": "conference",
+      "area": "人工智能",
+      "catalogPage": 58,
+      "catalogRow": 12,
+      "url": "http://dblp.uni-trier.de/db/conf/ppsn/",
+      "stream": "conf/ppsn",
+      "id": "conf/ppsn",
+      "areas": [
+        "人工智能"
+      ],
+      "catalogRows": [
+        [
+          58,
+          12
+        ]
+      ]
+    },
+    {
+      "name": "NAACL",
+      "fullName": "North American Chapter of the Association for Computational Linguistics",
+      "level": "B",
+      "kind": "conference",
+      "area": "人工智能",
+      "catalogPage": 58,
+      "catalogRow": 13,
+      "url": "http://dblp.uni-trier.de/db/conf/naacl/",
+      "stream": "conf/naacl",
+      "id": "conf/naacl",
+      "areas": [
+        "人工智能"
+      ],
+      "catalogRows": [
+        [
+          58,
+          13
+        ]
+      ]
+    },
+    {
+      "name": "IJCAI",
+      "fullName": "International Joint Conference on Artificial Intelligence",
+      "level": "B",
+      "kind": "conference",
+      "area": "人工智能",
+      "catalogPage": 58,
+      "catalogRow": 14,
+      "url": "http://dblp.uni-trier.de/db/conf/ijcai/",
+      "stream": "conf/ijcai",
+      "id": "conf/ijcai",
+      "areas": [
+        "人工智能"
+      ],
+      "catalogRows": [
+        [
+          58,
+          14
+        ]
+      ]
+    },
+    {
+      "name": "TOCHI",
+      "fullName": "ACM Transactions on Computer-Human Interaction",
+      "level": "A",
+      "kind": "journal",
+      "area": "人机交互与普适计算",
+      "catalogPage": 61,
+      "catalogRow": 1,
+      "url": "http://dblp.uni-trier.de/db/journals/tochi/",
+      "stream": "journals/tochi",
+      "id": "journals/tochi",
+      "areas": [
+        "人机交互与普适计算"
+      ],
+      "catalogRows": [
+        [
+          61,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "IJHCS",
+      "fullName": "International Journal of Human-Computer Studies",
+      "level": "A",
+      "kind": "journal",
+      "area": "人机交互与普适计算",
+      "catalogPage": 61,
+      "catalogRow": 2,
+      "url": "http://dblp.uni-trier.de/db/journals/ijmms/",
+      "stream": "journals/ijmms",
+      "id": "journals/ijmms",
+      "areas": [
+        "人机交互与普适计算"
+      ],
+      "catalogRows": [
+        [
+          61,
+          2
+        ]
+      ]
+    },
+    {
+      "name": "CSCW",
+      "fullName": "Computer Supported Cooperative Work",
+      "level": "B",
+      "kind": "journal",
+      "area": "人机交互与普适计算",
+      "catalogPage": 62,
+      "catalogRow": 1,
+      "url": "http://dblp.uni-trier.de/db/journals/cscw/",
+      "stream": "journals/cscw",
+      "id": "journals/cscw",
+      "areas": [
+        "人机交互与普适计算"
+      ],
+      "catalogRows": [
+        [
+          62,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "HCI",
+      "fullName": "Human-Computer Interaction",
+      "level": "B",
+      "kind": "journal",
+      "area": "人机交互与普适计算",
+      "catalogPage": 62,
+      "catalogRow": 2,
+      "url": "http://dblp.uni-trier.de/db/journals/hhci/",
+      "stream": "journals/hhci",
+      "id": "journals/hhci",
+      "areas": [
+        "人机交互与普适计算"
+      ],
+      "catalogRows": [
+        [
+          62,
+          2
+        ]
+      ]
+    },
+    {
+      "name": "IEEE Transactions on Human-Machine Systems",
+      "fullName": "IEEE Transactions on Human-Machine Systems",
+      "level": "B",
+      "kind": "journal",
+      "area": "人机交互与普适计算",
+      "catalogPage": 62,
+      "catalogRow": 3,
+      "url": "http://dblp.uni-trier.de/db/journals/thms/",
+      "stream": "journals/thms",
+      "id": "journals/thms",
+      "areas": [
+        "人机交互与普适计算"
+      ],
+      "catalogRows": [
+        [
+          62,
+          3
+        ]
+      ]
+    },
+    {
+      "name": "IWC",
+      "fullName": "Interacting with Computers",
+      "level": "B",
+      "kind": "journal",
+      "area": "人机交互与普适计算",
+      "catalogPage": 62,
+      "catalogRow": 4,
+      "url": "http://dblp.uni-trier.de/db/journals/iwc/",
+      "stream": "journals/iwc",
+      "id": "journals/iwc",
+      "areas": [
+        "人机交互与普适计算"
+      ],
+      "catalogRows": [
+        [
+          62,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "IJHCI",
+      "fullName": "International Journal of Human-Computer Interaction",
+      "level": "B",
+      "kind": "journal",
+      "area": "人机交互与普适计算",
+      "catalogPage": 62,
+      "catalogRow": 5,
+      "url": "http://dblp.uni-trier.de/db/journals/ijhci/",
+      "stream": "journals/ijhci",
+      "id": "journals/ijhci",
+      "areas": [
+        "人机交互与普适计算"
+      ],
+      "catalogRows": [
+        [
+          62,
+          5
+        ]
+      ]
+    },
+    {
+      "name": "UMUAI",
+      "fullName": "User Modeling and User-Adapted Interaction",
+      "level": "B",
+      "kind": "journal",
+      "area": "人机交互与普适计算",
+      "catalogPage": 62,
+      "catalogRow": 6,
+      "url": "http://dblp.uni-trier.de/db/journals/umuai/",
+      "stream": "journals/umuai",
+      "id": "journals/umuai",
+      "areas": [
+        "人机交互与普适计算"
+      ],
+      "catalogRows": [
+        [
+          62,
+          6
+        ]
+      ]
+    },
+    {
+      "name": "TSMC",
+      "fullName": "IEEE Transactions on Systems, Man,and Cybernetics: Systems",
+      "level": "B",
+      "kind": "journal",
+      "area": "人机交互与普适计算",
+      "catalogPage": 62,
+      "catalogRow": 7,
+      "url": "https://dblp.org/db/journals/tsmc/tsmc12.html",
+      "stream": "journals/tsmc",
+      "id": "journals/tsmc",
+      "areas": [
+        "人机交互与普适计算"
+      ],
+      "catalogRows": [
+        [
+          62,
+          7
+        ]
+      ]
+    },
+    {
+      "name": "CCF TPCI",
+      "fullName": "CCF Transactions on Pervasive Computing and Interaction",
+      "level": "B",
+      "kind": "journal",
+      "area": "人机交互与普适计算",
+      "catalogPage": 62,
+      "catalogRow": 8,
+      "url": "https://dblp.uni-trier.de/db/journals/ccftpci/index.html",
+      "stream": "journals/ccftpci",
+      "id": "journals/ccftpci",
+      "areas": [
+        "人机交互与普适计算"
+      ],
+      "catalogRows": [
+        [
+          62,
+          8
+        ]
+      ]
+    },
+    {
+      "name": "CSCW",
+      "fullName": "ACM Conference On Computer-Supported Cooperative Work And Social Computing",
+      "level": "A",
+      "kind": "conference",
+      "area": "人机交互与普适计算",
+      "catalogPage": 64,
+      "catalogRow": 1,
+      "url": "http://dblp.uni-trier.de/db/conf/cscw",
+      "stream": "conf/cscw",
+      "id": "conf/cscw",
+      "areas": [
+        "人机交互与普适计算"
+      ],
+      "catalogRows": [
+        [
+          64,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "CHI",
+      "fullName": "ACM Conference on Human Factors in Computing Systems",
+      "level": "A",
+      "kind": "conference",
+      "area": "人机交互与普适计算",
+      "catalogPage": 64,
+      "catalogRow": 2,
+      "url": "http://dblp.uni-trier.de/db/conf/chi",
+      "stream": "conf/chi",
+      "id": "conf/chi",
+      "areas": [
+        "人机交互与普适计算"
+      ],
+      "catalogRows": [
+        [
+          64,
+          2
+        ]
+      ]
+    },
+    {
+      "name": "UbiComp",
+      "fullName": "ACM international joint conference on Pervasive and Ubiquitous Computing",
+      "level": "A",
+      "kind": "conference",
+      "area": "人机交互与普适计算",
+      "catalogPage": 64,
+      "catalogRow": 3,
+      "url": "https://dblp.uni-trier.de/db/conf/huc/",
+      "stream": "conf/huc",
+      "id": "conf/huc",
+      "areas": [
+        "人机交互与普适计算"
+      ],
+      "catalogRows": [
+        [
+          64,
+          3
+        ]
+      ]
+    },
+    {
+      "name": "UIST",
+      "fullName": "ACM Symposium on User Interface Software and Technology",
+      "level": "A",
+      "kind": "conference",
+      "area": "人机交互与普适计算",
+      "catalogPage": 64,
+      "catalogRow": 4,
+      "url": "http://dblp.uni-trier.de/db/conf/uist/",
+      "stream": "conf/uist",
+      "id": "conf/uist",
+      "areas": [
+        "人机交互与普适计算"
+      ],
+      "catalogRows": [
+        [
+          64,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "GROUP",
+      "fullName": "ACM International Conference on Supporting Group Work",
+      "level": "B",
+      "kind": "conference",
+      "area": "人机交互与普适计算",
+      "catalogPage": 65,
+      "catalogRow": 1,
+      "url": "http://dblp.uni-trier.de/db/conf/group/",
+      "stream": "conf/group",
+      "id": "conf/group",
+      "areas": [
+        "人机交互与普适计算"
+      ],
+      "catalogRows": [
+        [
+          65,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "IUI",
+      "fullName": "ACM International Conference on Intelligent User Interfaces",
+      "level": "B",
+      "kind": "conference",
+      "area": "人机交互与普适计算",
+      "catalogPage": 65,
+      "catalogRow": 2,
+      "url": "http://dblp.uni-trier.de/db/conf/iui/",
+      "stream": "conf/iui",
+      "id": "conf/iui",
+      "areas": [
+        "人机交互与普适计算"
+      ],
+      "catalogRows": [
+        [
+          65,
+          2
+        ]
+      ]
+    },
+    {
+      "name": "ISS",
+      "fullName": "ACM International Conference on Interactive Surfaces and Spaces",
+      "level": "B",
+      "kind": "conference",
+      "area": "人机交互与普适计算",
+      "catalogPage": 65,
+      "catalogRow": 3,
+      "url": "http://dblp.uni-trier.de/db/conf/tabletop/",
+      "stream": "conf/tabletop",
+      "id": "conf/tabletop",
+      "areas": [
+        "人机交互与普适计算"
+      ],
+      "catalogRows": [
+        [
+          65,
+          3
+        ]
+      ]
+    },
+    {
+      "name": "ECSCW",
+      "fullName": "European Conference on Computer Supported Cooperative Work",
+      "level": "B",
+      "kind": "conference",
+      "area": "人机交互与普适计算",
+      "catalogPage": 65,
+      "catalogRow": 4,
+      "url": "http://dblp.uni-trier.de/db/conf/ecscw/",
+      "stream": "conf/ecscw",
+      "id": "conf/ecscw",
+      "areas": [
+        "人机交互与普适计算"
+      ],
+      "catalogRows": [
+        [
+          65,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "PERCOM",
+      "fullName": "IEEE International Conference on Pervasive Computing and Communications",
+      "level": "B",
+      "kind": "conference",
+      "area": "人机交互与普适计算",
+      "catalogPage": 65,
+      "catalogRow": 5,
+      "url": "http://dblp.uni-trier.de/db/conf/percom/",
+      "stream": "conf/percom",
+      "id": "conf/percom",
+      "areas": [
+        "人机交互与普适计算"
+      ],
+      "catalogRows": [
+        [
+          65,
+          5
+        ]
+      ]
+    },
+    {
+      "name": "MobileHCI",
+      "fullName": "ACM International Conference on Mobile Human- Computer Interaction",
+      "level": "B",
+      "kind": "conference",
+      "area": "人机交互与普适计算",
+      "catalogPage": 65,
+      "catalogRow": 6,
+      "url": "http://dblp.uni-trier.de/db/conf/mhci/",
+      "stream": "conf/mhci",
+      "id": "conf/mhci",
+      "areas": [
+        "人机交互与普适计算"
+      ],
+      "catalogRows": [
+        [
+          65,
+          6
+        ]
+      ]
+    },
+    {
+      "name": "ICWSM",
+      "fullName": "The International AAAI Conference on Web and Social Media",
+      "level": "B",
+      "kind": "conference",
+      "area": "人机交互与普适计算",
+      "catalogPage": 65,
+      "catalogRow": 7,
+      "url": "https://dblp.org/db/conf/icwsm/index.html",
+      "stream": "conf/icwsm",
+      "id": "conf/icwsm",
+      "areas": [
+        "人机交互与普适计算"
+      ],
+      "catalogRows": [
+        [
+          65,
+          7
+        ]
+      ]
+    },
+    {
+      "name": "JACM",
+      "fullName": "Journal of the ACM",
+      "level": "A",
+      "kind": "journal",
+      "area": "交叉/综合/新兴",
+      "catalogPage": 67,
+      "catalogRow": 1,
+      "url": "http://dblp.uni-trier.de/db/journals/jacm/",
+      "stream": "journals/jacm",
+      "id": "journals/jacm",
+      "areas": [
+        "交叉/综合/新兴"
+      ],
+      "catalogRows": [
+        [
+          67,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "Proc. IEEE",
+      "fullName": "Proceedings of the IEEE",
+      "level": "A",
+      "kind": "journal",
+      "area": "交叉/综合/新兴",
+      "catalogPage": 67,
+      "catalogRow": 2,
+      "url": "http://dblp.uni-trier.de/db/journals/pieee/",
+      "stream": "journals/pieee",
+      "id": "journals/pieee",
+      "areas": [
+        "交叉/综合/新兴"
+      ],
+      "catalogRows": [
+        [
+          67,
+          2
+        ]
+      ]
+    },
+    {
+      "name": "SCIS",
+      "fullName": "Science China Information Sciences",
+      "level": "A",
+      "kind": "journal",
+      "area": "交叉/综合/新兴",
+      "catalogPage": 67,
+      "catalogRow": 3,
+      "url": "http://dblp.uni-trier.de/db/journals/chinaf/",
+      "stream": "journals/chinaf",
+      "id": "journals/chinaf",
+      "areas": [
+        "交叉/综合/新兴"
+      ],
+      "catalogRows": [
+        [
+          67,
+          3
+        ]
+      ]
+    },
+    {
+      "name": "Bioinformatics",
+      "fullName": "Bioinformatics",
+      "level": "A",
+      "kind": "journal",
+      "area": "交叉/综合/新兴",
+      "catalogPage": 67,
+      "catalogRow": 4,
+      "url": "http://dblp.uni-trier.de/db/journals/bioinformatics/",
+      "stream": "journals/bioinformatics",
+      "id": "journals/bioinformatics",
+      "areas": [
+        "交叉/综合/新兴"
+      ],
+      "catalogRows": [
+        [
+          67,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Briefings in Bioinformatics",
+      "fullName": "Briefings in Bioinformatics",
+      "level": "B",
+      "kind": "journal",
+      "area": "交叉/综合/新兴",
+      "catalogPage": 68,
+      "catalogRow": 1,
+      "url": "http://dblp.uni-trier.de/db/journals/bib/",
+      "stream": "journals/bib",
+      "id": "journals/bib",
+      "areas": [
+        "交叉/综合/新兴"
+      ],
+      "catalogRows": [
+        [
+          68,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "Cognition",
+      "fullName": "Cognition",
+      "level": "B",
+      "kind": "journal",
+      "area": "交叉/综合/新兴",
+      "catalogPage": 68,
+      "catalogRow": 2,
+      "url": "http://www.journals.elsevier.com/cognition/",
+      "stream": null,
+      "id": "catalog/cognition",
+      "areas": [
+        "交叉/综合/新兴"
+      ],
+      "catalogRows": [
+        [
+          68,
+          2
+        ]
+      ]
+    },
+    {
+      "name": "TASAE",
+      "fullName": "IEEE Transactions on Automation Science and Engineering",
+      "level": "B",
+      "kind": "journal",
+      "area": "交叉/综合/新兴",
+      "catalogPage": 68,
+      "catalogRow": 3,
+      "url": "http://dblp.uni-trier.de/db/journals/tase/",
+      "stream": "journals/tase",
+      "id": "journals/tase",
+      "areas": [
+        "交叉/综合/新兴"
+      ],
+      "catalogRows": [
+        [
+          68,
+          3
+        ]
+      ]
+    },
+    {
+      "name": "TGARS",
+      "fullName": "IEEE Transactions on Geoscience and Remote Sensing",
+      "level": "B",
+      "kind": "journal",
+      "area": "交叉/综合/新兴",
+      "catalogPage": 68,
+      "catalogRow": 4,
+      "url": "http://dblp.uni-trier.de/db/journals/tgrs/",
+      "stream": "journals/tgrs",
+      "id": "journals/tgrs",
+      "areas": [
+        "交叉/综合/新兴"
+      ],
+      "catalogRows": [
+        [
+          68,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "TITS",
+      "fullName": "IEEE Transactions on Intelligent Transportation Systems",
+      "level": "B",
+      "kind": "journal",
+      "area": "交叉/综合/新兴",
+      "catalogPage": 68,
+      "catalogRow": 5,
+      "url": "http://dblp.uni-trier.de/db/journals/tits/",
+      "stream": "journals/tits",
+      "id": "journals/tits",
+      "areas": [
+        "交叉/综合/新兴"
+      ],
+      "catalogRows": [
+        [
+          68,
+          5
+        ]
+      ]
+    },
+    {
+      "name": "TMI",
+      "fullName": "IEEE Transactions on Medical Imaging",
+      "level": "B",
+      "kind": "journal",
+      "area": "交叉/综合/新兴",
+      "catalogPage": 68,
+      "catalogRow": 6,
+      "url": "http://dblp.uni-trier.de/db/journals/tmi/",
+      "stream": "journals/tmi",
+      "id": "journals/tmi",
+      "areas": [
+        "交叉/综合/新兴"
+      ],
+      "catalogRows": [
+        [
+          68,
+          6
+        ]
+      ]
+    },
+    {
+      "name": "TR",
+      "fullName": "IEEE Transactions on Robotics",
+      "level": "B",
+      "kind": "journal",
+      "area": "交叉/综合/新兴",
+      "catalogPage": 68,
+      "catalogRow": 7,
+      "url": "http://dblp.uni-trier.de/db/journals/trob/",
+      "stream": "journals/trob",
+      "id": "journals/trob",
+      "areas": [
+        "交叉/综合/新兴"
+      ],
+      "catalogRows": [
+        [
+          68,
+          7
+        ]
+      ]
+    },
+    {
+      "name": "TCBB",
+      "fullName": "IEEE/ACM Transactions on Computational Biology and Bioinformatics",
+      "level": "B",
+      "kind": "journal",
+      "area": "交叉/综合/新兴",
+      "catalogPage": 68,
+      "catalogRow": 8,
+      "url": "http://dblp.uni-trier.de/db/journals/tcbb/",
+      "stream": "journals/tcbb",
+      "id": "journals/tcbb",
+      "areas": [
+        "交叉/综合/新兴"
+      ],
+      "catalogRows": [
+        [
+          68,
+          8
+        ]
+      ]
+    },
+    {
+      "name": "JCST",
+      "fullName": "Journal of Computer Science and Technology",
+      "level": "B",
+      "kind": "journal",
+      "area": "交叉/综合/新兴",
+      "catalogPage": 68,
+      "catalogRow": 9,
+      "url": "http://dblp.uni-trier.de/db/journals/jcst/",
+      "stream": "journals/jcst",
+      "id": "journals/jcst",
+      "areas": [
+        "交叉/综合/新兴"
+      ],
+      "catalogRows": [
+        [
+          68,
+          9
+        ]
+      ]
+    },
+    {
+      "name": "JAMIA",
+      "fullName": "Journal of the American Medical Informatics Association",
+      "level": "B",
+      "kind": "journal",
+      "area": "交叉/综合/新兴",
+      "catalogPage": 68,
+      "catalogRow": 10,
+      "url": "http://dblp.uni-trier.de/db/journals/jamia/",
+      "stream": "journals/jamia",
+      "id": "journals/jamia",
+      "areas": [
+        "交叉/综合/新兴"
+      ],
+      "catalogRows": [
+        [
+          68,
+          10
+        ]
+      ]
+    },
+    {
+      "name": "PLOS Computational Biology",
+      "fullName": "PLOS Computational Biology",
+      "level": "B",
+      "kind": "journal",
+      "area": "交叉/综合/新兴",
+      "catalogPage": 68,
+      "catalogRow": 11,
+      "url": "http://dblp.uni-trier.de/db/journals/ploscb/",
+      "stream": "journals/ploscb",
+      "id": "journals/ploscb",
+      "areas": [
+        "交叉/综合/新兴"
+      ],
+      "catalogRows": [
+        [
+          68,
+          11
+        ]
+      ]
+    },
+    {
+      "name": "The Computer Journal",
+      "fullName": "The Computer Journal",
+      "level": "B",
+      "kind": "journal",
+      "area": "交叉/综合/新兴",
+      "catalogPage": 68,
+      "catalogRow": 12,
+      "url": "http://dblp.uni-trier.de/db/journals/cj/",
+      "stream": "journals/cj",
+      "id": "journals/cj",
+      "areas": [
+        "交叉/综合/新兴"
+      ],
+      "catalogRows": [
+        [
+          68,
+          12
+        ]
+      ]
+    },
+    {
+      "name": "WWW",
+      "fullName": "World Wide Web",
+      "level": "B",
+      "kind": "journal",
+      "area": "交叉/综合/新兴",
+      "catalogPage": 68,
+      "catalogRow": 13,
+      "url": "https://dblp.org/db/journals/www/index.html",
+      "stream": "journals/www",
+      "id": "journals/www",
+      "areas": [
+        "交叉/综合/新兴"
+      ],
+      "catalogRows": [
+        [
+          68,
+          13
+        ]
+      ]
+    },
+    {
+      "name": "FCS",
+      "fullName": "Frontiers of Computer Science",
+      "level": "B",
+      "kind": "journal",
+      "area": "交叉/综合/新兴",
+      "catalogPage": 68,
+      "catalogRow": 14,
+      "url": "http://dblp.uni-trier.de/db/journals/fcsc/",
+      "stream": "journals/fcsc",
+      "id": "journals/fcsc",
+      "areas": [
+        "交叉/综合/新兴"
+      ],
+      "catalogRows": [
+        [
+          68,
+          14
+        ]
+      ]
+    },
+    {
+      "name": "BCRA",
+      "fullName": "Blockchain: Research and Applications",
+      "level": "B",
+      "kind": "journal",
+      "area": "交叉/综合/新兴",
+      "catalogPage": 68,
+      "catalogRow": 15,
+      "url": "https://dblp.uni-trier.de/search?q=BCRA",
+      "stream": "journals/bcra",
+      "id": "journals/bcra",
+      "areas": [
+        "交叉/综合/新兴"
+      ],
+      "catalogRows": [
+        [
+          68,
+          15
+        ]
+      ]
+    },
+    {
+      "name": "WWW",
+      "fullName": "The Web Conference （原International World Wide Web Conference）",
+      "level": "A",
+      "kind": "conference",
+      "area": "交叉/综合/新兴",
+      "catalogPage": 70,
+      "catalogRow": 1,
+      "url": "http://dblp.uni-trier.de/db/conf/www/",
+      "stream": "conf/www",
+      "id": "conf/www",
+      "areas": [
+        "交叉/综合/新兴"
+      ],
+      "catalogRows": [
+        [
+          70,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "RTSS",
+      "fullName": "IEEE Real-Time Systems Symposium",
+      "level": "A",
+      "kind": "conference",
+      "area": "交叉/综合/新兴",
+      "catalogPage": 70,
+      "catalogRow": 2,
+      "url": "http://dblp.uni-trier.de/db/conf/rtss/",
+      "stream": "conf/rtss",
+      "id": "conf/rtss",
+      "areas": [
+        "交叉/综合/新兴"
+      ],
+      "catalogRows": [
+        [
+          70,
+          2
+        ]
+      ]
+    },
+    {
+      "name": "CogSci",
+      "fullName": "Annual Meeting of the Cognitive Science Society",
+      "level": "B",
+      "kind": "conference",
+      "area": "交叉/综合/新兴",
+      "catalogPage": 71,
+      "catalogRow": 1,
+      "url": "https://dblp.uni-trier.de/db/conf/cogsci/",
+      "stream": "conf/cogsci",
+      "id": "conf/cogsci",
+      "areas": [
+        "交叉/综合/新兴"
+      ],
+      "catalogRows": [
+        [
+          71,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "BIBM",
+      "fullName": "IEEE International Conference on Bioinformatics and Biomedicine",
+      "level": "B",
+      "kind": "conference",
+      "area": "交叉/综合/新兴",
+      "catalogPage": 71,
+      "catalogRow": 2,
+      "url": "http://dblp.uni-trier.de/db/conf/bibm/",
+      "stream": "conf/bibm",
+      "id": "conf/bibm",
+      "areas": [
+        "交叉/综合/新兴"
+      ],
+      "catalogRows": [
+        [
+          71,
+          2
+        ]
+      ]
+    },
+    {
+      "name": "EMSOFT",
+      "fullName": "International Conference on Embedded Software",
+      "level": "B",
+      "kind": "conference",
+      "area": "交叉/综合/新兴",
+      "catalogPage": 71,
+      "catalogRow": 3,
+      "url": "http://dblp.uni-trier.de/db/conf/emsoft/",
+      "stream": "conf/emsoft",
+      "id": "conf/emsoft",
+      "areas": [
+        "交叉/综合/新兴"
+      ],
+      "catalogRows": [
+        [
+          71,
+          3
+        ]
+      ]
+    },
+    {
+      "name": "ISMB",
+      "fullName": "International conference on Intelligent Systems for Molecular Biology",
+      "level": "B",
+      "kind": "conference",
+      "area": "交叉/综合/新兴",
+      "catalogPage": 71,
+      "catalogRow": 4,
+      "url": "https://dblp.org/db/conf/ismb/index.html",
+      "stream": "conf/ismb",
+      "id": "conf/ismb",
+      "areas": [
+        "交叉/综合/新兴"
+      ],
+      "catalogRows": [
+        [
+          71,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "RECOMB",
+      "fullName": "Annual International Conference on Research in Computational Molecular Biology",
+      "level": "B",
+      "kind": "conference",
+      "area": "交叉/综合/新兴",
+      "catalogPage": 71,
+      "catalogRow": 5,
+      "url": "http://dblp.uni-trier.de/db/conf/recomb/",
+      "stream": "conf/recomb",
+      "id": "conf/recomb",
+      "areas": [
+        "交叉/综合/新兴"
+      ],
+      "catalogRows": [
+        [
+          71,
+          5
+        ]
+      ]
+    },
+    {
+      "name": "MICCAI",
+      "fullName": "International Conference on Medical Image Computing and Computer-Assisted Intervention",
+      "level": "B",
+      "kind": "conference",
+      "area": "交叉/综合/新兴",
+      "catalogPage": 71,
+      "catalogRow": 6,
+      "url": "https://dblp.org/db/conf/miccai/index.html",
+      "stream": "conf/miccai",
+      "id": "conf/miccai",
+      "areas": [
+        "交叉/综合/新兴"
+      ],
+      "catalogRows": [
+        [
+          71,
+          6
+        ]
+      ]
+    },
+    {
+      "name": "WINE",
+      "fullName": "Conference on Web and Internet Economics",
+      "level": "B",
+      "kind": "conference",
+      "area": "交叉/综合/新兴",
+      "catalogPage": 71,
+      "catalogRow": 7,
+      "url": "https://dblp.org/db/conf/wine/index.html",
+      "stream": "conf/wine",
+      "id": "conf/wine",
+      "areas": [
+        "交叉/综合/新兴"
+      ],
+      "catalogRows": [
+        [
+          71,
+          7
+        ]
+      ]
+    },
+    {
+      "id": "conf/isscc",
+      "name": "ISSCC",
+      "fullName": "IEEE International Solid-State Circuits Conference",
+      "kind": "conference",
+      "area": "电子与芯片",
+      "level": "补充",
+      "stream": "conf/isscc",
+      "url": "https://www.isscc.org/"
+    },
+    {
+      "id": "journals/jssc",
+      "name": "JSSC",
+      "fullName": "IEEE Journal of Solid-State Circuits",
+      "kind": "journal",
+      "area": "电子与芯片",
+      "level": "补充",
+      "stream": "journals/jssc",
+      "url": "https://sscs.ieee.org/publications/ieee-journal-of-solid-state-circuits-jssc/"
+    },
+    {
+      "id": "openalex/S4210239724",
+      "name": "Nature Electronics",
+      "fullName": "Nature Electronics",
+      "kind": "journal",
+      "area": "电子与芯片",
+      "level": "补充",
+      "stream": null,
+      "url": "https://www.nature.com/natelectron/"
+    },
+    {
+      "id": "special/iedm-dtco",
+      "name": "IEDM · DTCO",
+      "fullName": "IEEE International Electron Devices Meeting",
+      "kind": "conference",
+      "area": "设计与工艺协同优化",
+      "level": "补充",
+      "dtcoOnly": true,
+      "stream": null,
+      "url": "https://ieee-iedm.org/"
+    },
+    {
+      "id": "special/vlsi-dtco",
+      "name": "VLSI Symposium · DTCO",
+      "fullName": "IEEE Symposium on VLSI Technology and Circuits",
+      "kind": "conference",
+      "area": "设计与工艺协同优化",
+      "level": "补充",
+      "dtcoOnly": true,
+      "stream": null,
+      "url": "https://www.vlsisymposium.org/"
+    }
+  ]
+}

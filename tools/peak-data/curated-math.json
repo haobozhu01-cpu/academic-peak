@@ -1,0 +1,88 @@
+[
+  {
+    "title": "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness",
+    "year": 2022,
+    "venue": "NeurIPS",
+    "key": "conf/nips/DaoFERR22",
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2022/hash/67d57c32e20fd0a7a302cb81d36e40d5-Abstract.html",
+    "evidenceUrl": "https://proceedings.neurips.cc/paper_files/paper/2022/file/67d57c32e20fd0a7a302cb81d36e40d5-Paper-Conference.pdf",
+    "axes": [
+      "axis-6",
+      "axis-2",
+      "axis-5"
+    ],
+    "why": "把注意力矩阵乘法分块，在 GPU 片上 SRAM 内完成归一化，减少与高带宽显存之间的数据搬运。论文分析了访存复杂度，并在序列长度 1024 的 GPT-2 训练设置中报告约 3 倍加速。",
+    "evidenceType": "复杂度分析与训练实测",
+    "doi": "10.52202/068431-1189"
+  },
+  {
+    "title": "Learning Fast Algorithms for Linear Transforms Using Butterfly Factorizations",
+    "year": 2019,
+    "venue": "ICML",
+    "key": "conf/icml/DaoGERR19",
+    "url": "https://proceedings.mlr.press/v97/dao19a.html",
+    "evidenceUrl": "https://proceedings.mlr.press/v97/dao19a/dao19a.pdf",
+    "axes": [
+      "axis-6",
+      "axis-8",
+      "axis-5"
+    ],
+    "why": "把线性变换写成一串稀疏蝶形矩阵的乘积。在作者测试的最高 1024 维上，学习得到的计算能以机器精度重现 Cooley–Tukey 快速傅里叶变换，运算量为 O(N log N)。",
+    "evidenceType": "矩阵构造与数值精度实验"
+  },
+  {
+    "title": "Fast and Accurate Least-Mean-Squares Solvers",
+    "year": 2019,
+    "venue": "NeurIPS",
+    "key": "conf/nips/MaaloufJF19",
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2019/hash/475fbefa9ebfba9233364533aafd02a3-Abstract.html",
+    "evidenceUrl": "https://neurips.cc/Conferences/2019/Awards",
+    "axes": [
+      "axis-6",
+      "axis-7"
+    ],
+    "why": "用 Carathéodory 定理从矩阵行的外积中选取加权子集，精确保留 Gram 矩阵，从而在压缩后的数据上求解最小二乘问题。获 NeurIPS 2019 杰出论文荣誉提名。",
+    "evidenceType": "数学构造与会议荣誉提名"
+  },
+  {
+    "title": "Scalable Global Optimization via Local Bayesian Optimization",
+    "year": 2019,
+    "venue": "NeurIPS",
+    "key": "conf/nips/ErikssonPGTP19",
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2019/hash/6c990b7aca7bc7058f5e98ea909e924b-Abstract.html",
+    "evidenceUrl": "https://proceedings.neurips.cc/paper_files/paper/2019/file/6c990b7aca7bc7058f5e98ea909e924b-Paper.pdf#page=7",
+    "axes": [
+      "axis-7"
+    ],
+    "why": "在局部信赖域内用高斯过程拟合代价高昂的黑盒目标，按观察结果调整搜索范围。论文图 4 比较了 200 维 Ackley 函数上的方法，在一万次评估预算内，TuRBO-1 得到了所列方法中最低的目标值。",
+    "evidenceType": "受控黑盒优化基准"
+  },
+  {
+    "title": "Denoising Diffusion Probabilistic Models",
+    "year": 2020,
+    "venue": "NeurIPS",
+    "key": "conf/nips/HoJA20",
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2020/hash/4c5bcfec8584af0d967f1ab10179ca4b-Abstract.html",
+    "evidenceUrl": "https://proceedings.neurips.cc/paper_files/paper/2020/file/4c5bcfec8584af0d967f1ab10179ca4b-Paper.pdf",
+    "axes": [
+      "axis-7",
+      "axis-5"
+    ],
+    "why": "把逐步加噪表示为马尔可夫链，用神经网络学习反向去噪，并把训练目标与去噪得分匹配联系起来。作者在 CIFAR-10 无条件图像生成实验中报告 FID 为 3.17。",
+    "evidenceType": "概率建模与生成基准"
+  },
+  {
+    "title": "Neural Ordinary Differential Equations",
+    "year": 2018,
+    "venue": "NeurIPS",
+    "key": "conf/nips/ChenRBD18",
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2018/hash/69386f6bb1dfed68692a24c8686939b9-Abstract.html",
+    "evidenceUrl": "https://neurips.cc/Conferences/2018/Awards",
+    "axes": [
+      "axis-8",
+      "axis-5"
+    ],
+    "why": "用神经网络表示隐藏状态的时间导数，再由常微分方程求解器得到输出。伴随方程计算训练梯度，无需保存前向求解的每个中间状态。获 NeurIPS 2018 最佳论文奖。",
+    "evidenceType": "微分方程方法与会议最佳论文奖"
+  }
+]

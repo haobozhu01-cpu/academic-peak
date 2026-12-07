@@ -1,0 +1,47 @@
+# Academic Peak · 研究论文书目
+
+[在线检索论文](https://haobozhu01-cpu.github.io/academic-peak/) · [读取最新数据清单](https://raw.githubusercontent.com/haobozhu01-cpu/academic-peak/main/data/manifest.json) · [查看每周更新记录](https://github.com/haobozhu01-cpu/academic-peak/actions/workflows/weekly.yml)
+
+选择年份即可在线检索题名、作者或刊会。每条书目保留原始来源链接，可展开查看结构化记录。其他网站可以嵌入静态网页，也可以直接读取公开 JSON。当前阶段发布论文和证据，学者评分方法待定。
+
+## 数据范围
+
+数据涵盖近十个自然年，截至日期和各年份篇数见最新清单。来源包括 CCF 第七版中的 A、B 类刊会，以及 ISSCC、JSSC 和 Nature Electronics。IEEE VLSI Symposium 与 IEDM 单列 DTCO 专项，须由原论文题名或可定位的摘要提供明确的协同设计证据，同时能对应正式技术场次。TVLSI 期刊有独立来源标识。最新一期中少量目录来源没有符合条件的书目，混合会议卷存在稿型不详的情况，当年出版物也有索引时差。[目录](data/sources.json) · [实际覆盖和逐来源篇数](data/coverage.json)
+
+Oral、Spotlight 来自 ICLR 2024 和 NeurIPS 2023 官方录用决定，逐届范围和轨道载于覆盖说明。奖项记录另包含所列 DAC、ISSCC、VLSI 届次的指定奖项。同篇论文可同时有报告及奖项记录。未标注的论文表示尚无本库已核实的标签。精选条目附逐篇中文说明及依据。[官方认定覆盖范围](data/recognition-coverage.json) · [逐篇认定](data/recognition.json) · [精选论文](data/curated.json)
+
+## 从子网站读取
+
+清单中的相对路径均从本仓库根目录解析。每个年度文件为 UTF-8 JSON Lines，经 gzip 压缩，总条数、字节数与 SHA-256 可用于验证。单条记录有 key、year、title、venue、authors、url 以及来源提供的 DOI。作者按原顺序列出，可提供 DBLP PID、ORCID 或 OpenAlex ID，无可核验标识时保留原署名。需要可重复结果时，可把以下地址中的 main 替换为所需提交的 SHA。
+
+```js
+const root = 'https://raw.githubusercontent.com/haobozhu01-cpu/academic-peak/main/';
+const response = await fetch(new URL('data/manifest.json', root));
+if (!response.ok) throw new Error('书目清单读取失败');
+const manifest = await response.json();
+const latest = manifest.files.at(-1);
+const latestYearURL = new URL(latest.path, root);
+```
+
+```html
+<iframe src="https://haobozhu01-cpu.github.io/academic-peak/"
+        title="研究论文书目" loading="lazy"
+        style="width:100%;height:85vh;border:0"></iframe>
+```
+
+另附与本期作者 ID 对应的公开机构资料，数据来自 DBLP 标注的现任主机构。机构资料可用于研究地域口径，存在缺失和更新时差。按刊会统计时，同一论文可能关联多个来源，全库按作品去重。论文全文和第三方摘要可通过原始出版链接查看。[DBLP 元数据说明](https://dblp.org/db/about/copyright.html) · [Crossref 元数据说明](https://www.crossref.org/documentation/retrieve-metadata/)
+
+## 周更与复现
+
+GitHub Actions 计划在每周日 03:00（UTC+8）启动，实际完成时间取决于上游与 GitHub 排队。刷新成功且校验通过后提交新的数据，失败时保留上期。每次提交保留可按版本读取的历史记录。当前的年份窗口随年滚动，已核实的会议荣誉按注明的届次重建。
+
+使用 Python 3.12，在仓库根目录运行：
+
+```sh
+python -m pip install -r requirements.txt
+python tools/peak-data/fetch.py
+python tools/peak-data/affiliations.py data/peak-source
+python tools/peak-data/recognition.py --works data/peak-source/works.jsonl.gz
+python tools/peak-data/export_corpus.py
+python tools/peak-data/verify_export.py data
+```

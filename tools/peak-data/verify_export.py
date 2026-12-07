@@ -1,0 +1,68 @@
+"""Check the public dataset independently of the ingestion cache."""
+import gzip
+import hashlib
+import json
+import sys
+from collections import Counter
+from pathlib import Path
+from urllib.parse import urlsplit
+
+
+def load(path):
+    return json.loads(path.read_text(encoding='utf8'))
+
+
+def check(ok, message):
+    if not ok:
+        raise ValueError(message)
+
+
+def verify(data):
+    manifest = load(data/'manifest.json')
+    files = manifest['files']
+    root = data.parent
+    check([f['year'] for f in files] == list(range(manifest['firstYear'], manifest['lastYear']+1)), 'Missing year')
+    counts, keys, dois = Counter(), set(), set()
+    for shard in files:
+        path = root/shard['path']
+        check(path.stat().st_size == shard['bytes'] and hashlib.sha256(path.read_bytes()).hexdigest() == shard['sha256'], path)
+        last_key = None
+        count = 0
+        with gzip.open(path,'rt',encoding='utf8') as stream:
+            for line in stream:
+                work = json.loads(line)
+                key = work['key']
+                check(last_key is None or last_key < key, f'Unsorted or duplicate key {key}')
+                check(key not in keys and work['year'] == shard['year'] and work['title'].strip(), key)
+                check('abstract' not in work and 'rating' not in work, key)
+                check(isinstance(work['authors'], list), key)
+                keys.add(key)
+                if work.get('doi'):
+                    doi = work['doi'].casefold()
+                    check(doi not in dois, doi)
+                    dois.add(doi)
+                for v in work.get('listedVenues', [work['venue']]):
+                    counts[v] += 1
+                count += 1
+                last_key = key
+        check(count == shard['count'], path)
+    report = load(root/manifest['coveragePath'])
+    check(len(keys) == manifest['total'] == report['records'], 'Total mismatch')
+    check(len(counts) == manifest['venuesWithRecords'], 'Venue count mismatch')
+    for venue in report['venues']:
+        check(counts[venue['id']] == venue['count'], f"Venue coverage mismatch {venue['id']}")
+    evidence = load(root/manifest['recognitionPath'])
+    check(Counter(r['label'] for r in evidence) == manifest['recognitionCounts'], 'Recognition count mismatch')
+    curated = load(root/manifest['curatedPath'])
+    check(len(curated) == manifest['curatedCount'], 'Curated count mismatch')
+    for item in evidence + curated:
+        check(urlsplit(item['url']).scheme == 'https', item['title'])
+        check(item['inCorpus'] == (item.get('corpusKey') in keys), item['title'])
+    with gzip.open(root/manifest['affiliationsPath'],'rt') as stream:
+        count = sum(1 for line in stream if json.loads(line)['url'].startswith('https://'))
+    check(count == manifest['affiliationCount'], 'Affiliation count mismatch')
+    print(f"{len(keys):,} works, {len(files)} years, {len(counts)} observed venues, {len(evidence)} recognition records, {len(curated)} curated papers, {count:,} affiliations verified.")
+
+
+if __name__ == '__main__':
+    verify(Path(sys.argv[1]) if len(sys.argv) > 1 else Path('data'))
