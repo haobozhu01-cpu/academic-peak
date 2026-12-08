@@ -34,9 +34,11 @@
 
 ## 数据范围
 
-数据涵盖近十个自然年，截至日期和各年份篇数见最新清单。来源包括 CCF 第七版中的 A、B 类刊会，以及 ISSCC、JSSC 和 Nature Electronics。IEEE VLSI Symposium 与 IEDM 单列 DTCO 专项，须由原论文题名或可定位的摘要提供明确的协同设计证据，同时能对应正式技术场次。TVLSI 期刊有独立来源标识。最新一期中少量目录来源没有符合条件的书目，混合会议卷存在稿型不详的情况，当年出版物也有索引时差。[目录](data/sources.json) · [实际覆盖和逐来源篇数](data/coverage.json)
+数据涵盖近十个自然年，截至日期和各年份篇数见最新清单。来源包括 CCF 第七版中的 A、B 类刊会，以及 ISSCC、JSSC、Nature Electronics 和 MLSys。IEEE VLSI Symposium 与 IEDM 单列 DTCO 专项，须由原论文题名或可定位的摘要提供明确的协同设计证据，同时能对应正式技术场次。TVLSI 期刊有独立来源标识。最新一期中少量目录来源没有符合条件的书目，混合会议卷存在稿型不详的情况，当年出版物也有索引时差。[目录](data/sources.json) · [实际覆盖和逐来源篇数](data/coverage.json)
 
-Oral、Spotlight 来自 ICLR 2024 和 NeurIPS 2023 官方录用决定，逐届范围和轨道载于覆盖说明。奖项记录另包含所列 DAC、ISSCC、VLSI 届次的指定奖项。同篇论文可同时有报告及奖项记录。未标注的论文表示尚无本库已核实的标签。精选条目附逐篇中文说明及依据。[官方认定覆盖范围](data/recognition-coverage.json) · [逐篇认定](data/recognition.json) · [精选论文](data/curated.json)
+Oral、Spotlight 来自 ICLR 2024 和 NeurIPS 2023 官方录用决定，逐届范围和轨道载于覆盖说明。奖项记录另包含所列 DAC、ISSCC、VLSI 和 MLSys 届次的指定奖项。同篇论文可同时有报告及奖项记录。未标注的论文表示尚无本库已核实的标签。精选条目附逐篇中文说明及依据。[官方认定覆盖范围](data/recognition-coverage.json) · [逐篇认定](data/recognition.json) · [精选论文](data/curated.json)
+
+MLSys 按补充旗舰刊会计入。每周重新检查主办方的正式论文集目录，逐篇保留作者署名与出版页。2018 年 SysML 为非存档会议，正式卷从 2019 年起。所有正式论文进入书目；进入研究方向榜还需满足该方向的题名、官方摘要或逐篇核实规则。最佳论文、优秀论文和荣誉提名分别显示主办方的奖项原名。各届奖项的公布方式不同，新届次经官方来源逐篇核实并登记后，随周更发布。奖项可在书目里检索，评分继续使用本页的 Elo 和历史高引规则。[MLSys 正式论文集](https://proceedings.mlsys.org/) · [检索 AWQ 的奖项](https://haobozhu01-cpu.github.io/academic-peak/bibliography.html?award=AWQ#recognition) · [跨学者覆盖核查记录](audits/2026-12-08.md)
 
 ## 从子网站读取
 

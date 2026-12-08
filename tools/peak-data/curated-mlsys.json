@@ -1,0 +1,321 @@
+[
+  {
+    "key": "conf/mlsys/0002TTYCWXDG024",
+    "title": "AWQ: Activation-aware Weight Quantization for On-Device LLM Compression and Acceleration",
+    "year": 2024,
+    "venue": "MLSys",
+    "url": "https://proceedings.mlsys.org/paper_files/paper/2024/hash/42a452cbafa9dd64e9ba4aa95cc1ef21-Abstract-Conference.html",
+    "evidenceUrl": "https://proceedings.mlsys.org/paper_files/paper/2024/hash/42a452cbafa9dd64e9ba4aa95cc1ef21-Abstract-Conference.html",
+    "axes": [
+      "ai-arch-opt"
+    ],
+    "topics": [
+      "ai-arch-opt.low-precision"
+    ],
+    "why": "AWQ 依据激活幅度识别影响量化误差的权重通道，为低比特权重量化选取缩放系数，并在移动和桌面 GPU 上验证推理实现。",
+    "evidenceType": "MLSys 正式论文"
+  },
+  {
+    "key": "conf/mlsys/IbrahimALPI24",
+    "title": "JIT-Q: Just-in-time Quantization with Processing-In-Memory for Efficient ML Training",
+    "year": 2024,
+    "venue": "MLSys",
+    "url": "https://proceedings.mlsys.org/paper_files/paper/2024/hash/136b9a13861308c8948cd308ccd02658-Abstract-Conference.html",
+    "evidenceUrl": "https://proceedings.mlsys.org/paper_files/paper/2024/hash/136b9a13861308c8948cd308ccd02658-Abstract-Conference.html",
+    "axes": [
+      "ai-arch-opt",
+      "ai-codesign"
+    ],
+    "topics": [
+      "ai-arch-opt.low-precision",
+      "ai-codesign.quantization",
+      "ai-codesign.pim"
+    ],
+    "why": "JIT-Q 保留高精度权重，把训练时即时生成低精度权重的计算放到存内处理单元，与 GPU 计算并行。",
+    "evidenceType": "MLSys 正式论文"
+  },
+  {
+    "key": "conf/mlsys/Chen0WZCK24",
+    "title": "Punica: Multi-Tenant LoRA Serving",
+    "year": 2024,
+    "venue": "MLSys",
+    "url": "https://proceedings.mlsys.org/paper_files/paper/2024/hash/054de805fcceb78a201f5e9d53c85908-Abstract-Conference.html",
+    "evidenceUrl": "https://proceedings.mlsys.org/paper_files/paper/2024/hash/054de805fcceb78a201f5e9d53c85908-Abstract-Conference.html",
+    "axes": [
+      "ai-arch-opt"
+    ],
+    "topics": [
+      "ai-arch-opt.inference-serving",
+      "ai-arch-opt.kernels"
+    ],
+    "why": "Punica 用 CUDA 内核合并多个 LoRA 适配器的请求，共享同一份基础权重，并在 GPU 集群上调度这些请求。",
+    "evidenceType": "MLSys 正式论文"
+  },
+  {
+    "key": "conf/mlsys/ZhaoLZYC0CK0K24",
+    "title": "Atom: Low-Bit Quantization for Efficient and Accurate LLM Serving",
+    "year": 2024,
+    "venue": "MLSys",
+    "url": "https://proceedings.mlsys.org/paper_files/paper/2024/hash/5edb57c05c81d04beb716ef1d542fe9e-Abstract-Conference.html",
+    "evidenceUrl": "https://proceedings.mlsys.org/paper_files/paper/2024/hash/5edb57c05c81d04beb716ef1d542fe9e-Abstract-Conference.html",
+    "axes": [
+      "ai-arch-opt"
+    ],
+    "topics": [
+      "ai-arch-opt.low-precision",
+      "ai-arch-opt.inference-serving"
+    ],
+    "why": "Atom 针对 GPU 的 4 位整数运算设计权重和激活量化方法，并实测批量推理时的吞吐和时延。",
+    "evidenceType": "MLSys 正式论文"
+  },
+  {
+    "key": "conf/mlsys/Fegade0GM24",
+    "title": "ACROBAT: Optimizing Auto-batching of Dynamic Deep Learning at Compile Time",
+    "year": 2024,
+    "venue": "MLSys",
+    "url": "https://proceedings.mlsys.org/paper_files/paper/2024/hash/096b1019463f34eb241e87cfce8dfe16-Abstract-Conference.html",
+    "evidenceUrl": "https://proceedings.mlsys.org/paper_files/paper/2024/hash/096b1019463f34eb241e87cfce8dfe16-Abstract-Conference.html",
+    "axes": [
+      "ai-arch-opt"
+    ],
+    "topics": [
+      "ai-arch-opt.hardware-aware-search",
+      "ai-arch-opt.kernels"
+    ],
+    "why": "ACRoBat 结合静态与动态编译优化，为带控制流的深度学习运算自动组批并生成张量代码。",
+    "evidenceType": "MLSys 正式论文"
+  },
+  {
+    "key": "conf/mlsys/00010LLZW0KGKC25",
+    "title": "FlashInfer: Efficient and Customizable Attention Engine for LLM Inference Serving",
+    "year": 2025,
+    "venue": "MLSys",
+    "url": "https://proceedings.mlsys.org/paper_files/paper/2025/hash/dbf02b21d77409a2db30e56866a8ab3a-Abstract-Conference.html",
+    "evidenceUrl": "https://proceedings.mlsys.org/paper_files/paper/2025/hash/dbf02b21d77409a2db30e56866a8ab3a-Abstract-Conference.html",
+    "axes": [
+      "ai-arch-opt"
+    ],
+    "topics": [
+      "ai-arch-opt.attention-io",
+      "ai-arch-opt.kernels",
+      "ai-arch-opt.inference-serving"
+    ],
+    "why": "FlashInfer 为不同的 KV 缓存布局和推理负载生成注意力内核，在 GPU 上评估解码和长上下文推理的延迟。",
+    "evidenceType": "MLSys 正式论文"
+  },
+  {
+    "key": "conf/mlsys/Tian0L0024",
+    "title": "DiffusionPipe: Training Large Diffusion Models with Efficient Pipelines",
+    "year": 2024,
+    "venue": "MLSys",
+    "url": "https://proceedings.mlsys.org/paper_files/paper/2024/hash/45c1f6a8cbf2da59ebf2c802b4f742cd-Abstract-Conference.html",
+    "evidenceUrl": "https://proceedings.mlsys.org/paper_files/paper/2024/hash/45c1f6a8cbf2da59ebf2c802b4f742cd-Abstract-Conference.html",
+    "axes": [
+      "ai-arch-opt"
+    ],
+    "topics": [
+      "ai-arch-opt.parallel-training"
+    ],
+    "why": "DiffusionPipe 联合求解扩散模型的流水线分段和调度，把冻结编码器的计算填入流水线空闲时段，以提高训练吞吐。",
+    "evidenceType": "MLSys 正式论文"
+  },
+  {
+    "key": "conf/mlsys/DuLWJ0ZW00024",
+    "title": "SiDA: Sparsity-Inspired Data-Aware Serving for Efficient and Scalable  Large Mixture-of-Experts Models",
+    "year": 2024,
+    "venue": "MLSys",
+    "url": "https://proceedings.mlsys.org/paper_files/paper/2024/hash/698cfaf72a208aef2e78bcac55b74328-Abstract-Conference.html",
+    "evidenceUrl": "https://proceedings.mlsys.org/paper_files/paper/2024/hash/698cfaf72a208aef2e78bcac55b74328-Abstract-Conference.html",
+    "axes": [
+      "ai-arch-opt"
+    ],
+    "topics": [
+      "ai-arch-opt.sparse-mapping",
+      "ai-arch-opt.inference-serving"
+    ],
+    "why": "SiDA 利用混合专家模型在推理时只激活部分专家的特点，协调使用主存与 GPU 显存，实测吞吐、延迟与显存开销。",
+    "evidenceType": "MLSys 正式论文"
+  },
+  {
+    "key": "conf/mlsys/0002L0XV24",
+    "title": "Does Compressing Activations Help Model Parallel Training?",
+    "year": 2024,
+    "venue": "MLSys",
+    "url": "https://proceedings.mlsys.org/paper_files/paper/2024/hash/71381211d0abef73ed1887b83c4547b1-Abstract-Conference.html",
+    "evidenceUrl": "https://proceedings.mlsys.org/paper_files/paper/2024/hash/71381211d0abef73ed1887b83c4547b1-Abstract-Conference.html",
+    "axes": [
+      "ai-arch-opt"
+    ],
+    "topics": [
+      "ai-arch-opt.communication",
+      "ai-arch-opt.parallel-training"
+    ],
+    "why": "作者在 Megatron-LM 上比较模型并行训练时跨 GPU 传输激活值的压缩方法，并建立成本模型评估不同集群规模下的收益。",
+    "evidenceType": "MLSys 正式论文"
+  },
+  {
+    "key": "conf/mlsys/0007CLHLYCZZK0S24",
+    "title": "SLoRA: Scalable Serving of Thousands of LoRA Adapters",
+    "year": 2024,
+    "venue": "MLSys",
+    "url": "https://proceedings.mlsys.org/paper_files/paper/2024/hash/906419cd502575b617cc489a1a696a67-Abstract-Conference.html",
+    "evidenceUrl": "https://proceedings.mlsys.org/paper_files/paper/2024/hash/906419cd502575b617cc489a1a696a67-Abstract-Conference.html",
+    "axes": [
+      "ai-arch-opt"
+    ],
+    "topics": [
+      "ai-arch-opt.kernels",
+      "ai-arch-opt.inference-serving",
+      "ai-arch-opt.attention-io"
+    ],
+    "why": "SLoRA 将多套 LoRA 适配器放在主存，按请求装入 GPU。它用统一分页管理适配器和 KV 缓存，并用 CUDA 内核执行批量推理。",
+    "evidenceType": "MLSys 正式论文"
+  },
+  {
+    "key": "conf/mlsys/GimCLSK024",
+    "title": "Prompt Cache: Modular Attention Reuse for Low-Latency Inference",
+    "year": 2024,
+    "venue": "MLSys",
+    "url": "https://proceedings.mlsys.org/paper_files/paper/2024/hash/a66caa1703fe34705a4368c3014c1966-Abstract-Conference.html",
+    "evidenceUrl": "https://proceedings.mlsys.org/paper_files/paper/2024/hash/a66caa1703fe34705a4368c3014c1966-Abstract-Conference.html",
+    "axes": [
+      "ai-arch-opt"
+    ],
+    "topics": [
+      "ai-arch-opt.attention-io",
+      "ai-arch-opt.inference-serving"
+    ],
+    "why": "Prompt Cache 在推理服务器上预计算可复用提示片段的注意力状态。作者在 GPU 和 CPU 上比较复用前后的首个 token 延迟。",
+    "evidenceType": "MLSys 正式论文"
+  },
+  {
+    "key": "conf/mlsys/FrantarA24",
+    "title": "QMoE: Sub-1-Bit Compression of Trillion Parameter Models",
+    "year": 2024,
+    "venue": "MLSys",
+    "url": "https://proceedings.mlsys.org/paper_files/paper/2024/hash/c74b624843218d9b6713fcf299d6d5e4-Abstract-Conference.html",
+    "evidenceUrl": "https://proceedings.mlsys.org/paper_files/paper/2024/hash/c74b624843218d9b6713fcf299d6d5e4-Abstract-Conference.html",
+    "axes": [
+      "ai-arch-opt"
+    ],
+    "topics": [
+      "ai-arch-opt.low-precision",
+      "ai-arch-opt.kernels"
+    ],
+    "why": "QMoE 将混合专家模型的权重压到平均每参数不足一位，为其编码格式设计 GPU 解码内核，并测量端到端推理开销。",
+    "evidenceType": "MLSys 正式论文"
+  },
+  {
+    "key": "conf/mlsys/0001FZHBZJWYLC025",
+    "title": "TileLink: Generating Efficient Compute-Communication Overlapping Kernels using Tile-Centric Primitives",
+    "year": 2025,
+    "venue": "MLSys",
+    "url": "https://proceedings.mlsys.org/paper_files/paper/2025/hash/c6ee784cbe46d854843e4c883a3321ef-Abstract-Conference.html",
+    "evidenceUrl": "https://proceedings.mlsys.org/paper_files/paper/2025/hash/c6ee784cbe46d854843e4c883a3321ef-Abstract-Conference.html",
+    "axes": [
+      "ai-arch-opt"
+    ],
+    "topics": [
+      "ai-arch-opt.kernels",
+      "ai-arch-opt.communication"
+    ],
+    "why": "TileLink 按数据分块描述计算与通信，把原语编译为底层指令，生成二者重叠执行的 GPU 内核。",
+    "evidenceType": "MLSys 正式论文"
+  },
+  {
+    "key": "mlsys/2026/2093ed77c549eda95bd6f7212b735b43",
+    "title": "CATWILD: Compiler Autotuning for TPU workloads in the Wild",
+    "year": 2026,
+    "venue": "MLSys",
+    "url": "https://proceedings.mlsys.org/paper_files/paper/2026/hash/2093ed77c549eda95bd6f7212b735b43-Abstract-Conference.html",
+    "evidenceUrl": "https://proceedings.mlsys.org/paper_files/paper/2026/hash/2093ed77c549eda95bd6f7212b735b43-Abstract-Conference.html",
+    "axes": [
+      "ai-arch-opt"
+    ],
+    "topics": [
+      "ai-arch-opt.hardware-aware-search"
+    ],
+    "why": "CATWILD 为部署在 TPU 集群上的机器学习任务自动选择编译配置。论文给出在实际训练任务上的调优覆盖和硬件用量。",
+    "evidenceType": "MLSys 正式论文"
+  },
+  {
+    "key": "mlsys/2026/215597a92341c78cc3e7fe628be4a195",
+    "title": "GriNNder: Breaking the Memory Capacity Wall in Full-Graph GNN Training with Storage Offloading",
+    "year": 2026,
+    "venue": "MLSys",
+    "url": "https://proceedings.mlsys.org/paper_files/paper/2026/hash/215597a92341c78cc3e7fe628be4a195-Abstract-Conference.html",
+    "evidenceUrl": "https://proceedings.mlsys.org/paper_files/paper/2026/hash/215597a92341c78cc3e7fe628be4a195-Abstract-Conference.html",
+    "axes": [
+      "ai-arch-opt"
+    ],
+    "topics": [],
+    "why": "GriNNder 为图神经网络的全图训练设计 GPU、主存和 SSD 之间的卸载及缓存策略，在单 GPU 上比较端到端训练吞吐。",
+    "evidenceType": "MLSys 正式论文"
+  },
+  {
+    "key": "mlsys/2026/3b3889d313ba9476c12c2d77ea66b24f",
+    "title": "Stream2LLM: Overlap Context Streaming and Prefill for Reduced Time-to-First-Token",
+    "year": 2026,
+    "venue": "MLSys",
+    "url": "https://proceedings.mlsys.org/paper_files/paper/2026/hash/3b3889d313ba9476c12c2d77ea66b24f-Abstract-Conference.html",
+    "evidenceUrl": "https://proceedings.mlsys.org/paper_files/paper/2026/hash/3b3889d313ba9476c12c2d77ea66b24f-Abstract-Conference.html",
+    "axes": [
+      "ai-arch-opt"
+    ],
+    "topics": [
+      "ai-arch-opt.inference-serving"
+    ],
+    "why": "Stream2LLM 在检索结果逐步到达时调度预填充，按硬件成本选择抢占策略，并比较 GPU 显存紧张时的首个 token 延迟。",
+    "evidenceType": "MLSys 正式论文"
+  },
+  {
+    "key": "mlsys/2026/3c40417b8dca30c08cc361df5b33ad7e",
+    "title": "FlexTrain: Scalable Hybrid-Parallel Training with Elastic Resource Utilization and Consistent Accuracy",
+    "year": 2026,
+    "venue": "MLSys",
+    "url": "https://proceedings.mlsys.org/paper_files/paper/2026/hash/3c40417b8dca30c08cc361df5b33ad7e-Abstract-Conference.html",
+    "evidenceUrl": "https://proceedings.mlsys.org/paper_files/paper/2026/hash/3c40417b8dca30c08cc361df5b33ad7e-Abstract-Conference.html",
+    "axes": [
+      "ai-arch-opt"
+    ],
+    "topics": [
+      "ai-arch-opt.parallel-training"
+    ],
+    "why": "FlexTrain 随共享 GPU 集群的可用资源调整流水线并行度，在可放宽数值一致性的情况下也调整数据并行度，并测量训练吞吐。",
+    "evidenceType": "MLSys 正式论文"
+  },
+  {
+    "key": "mlsys/2026/423b59ae02381f27862c21d1c41a5603",
+    "title": "Efficient Long-Context Language Model Training by Core Attention Disaggregation",
+    "year": 2026,
+    "venue": "MLSys",
+    "url": "https://proceedings.mlsys.org/paper_files/paper/2026/hash/423b59ae02381f27862c21d1c41a5603-Abstract-Conference.html",
+    "evidenceUrl": "https://proceedings.mlsys.org/paper_files/paper/2026/hash/423b59ae02381f27862c21d1c41a5603-Abstract-Conference.html",
+    "axes": [
+      "ai-arch-opt"
+    ],
+    "topics": [
+      "ai-arch-opt.communication",
+      "ai-arch-opt.parallel-training"
+    ],
+    "why": "DistCA 将长上下文训练中的核心注意力按 token 分块，调度到独立设备池，重叠通信与计算。作者使用 H200 集群验证负载均衡和训练吞吐。",
+    "evidenceType": "MLSys 正式论文"
+  },
+  {
+    "key": "mlsys/2026/45c1f6a8cbf2da59ebf2c802b4f742cd",
+    "title": "SkipKV: Selective Skipping of KV Generation and Storage for Efficient Inference with Large Reasoning Models",
+    "year": 2026,
+    "venue": "MLSys",
+    "url": "https://proceedings.mlsys.org/paper_files/paper/2026/hash/45c1f6a8cbf2da59ebf2c802b4f742cd-Abstract-Conference.html",
+    "evidenceUrl": "https://proceedings.mlsys.org/paper_files/paper/2026/hash/45c1f6a8cbf2da59ebf2c802b4f742cd-Abstract-Conference.html",
+    "axes": [
+      "ai-arch-opt"
+    ],
+    "topics": [
+      "ai-arch-opt.attention-io",
+      "ai-arch-opt.inference-serving"
+    ],
+    "why": "SkipKV 以句子为单位选择保留的 KV 状态，并在推理过程中调节隐藏激活，测量在给定缓存预算下的生成长度、准确率和吞吐。",
+    "evidenceType": "MLSys 正式论文"
+  }
+]

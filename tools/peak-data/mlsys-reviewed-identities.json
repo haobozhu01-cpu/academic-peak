@@ -1,0 +1,85 @@
+{
+  "https://proceedings.mlsys.org/paper_files/paper/2026/hash/c6ee784cbe46d854843e4c883a3321ef-Abstract-Conference.html": {
+    "title": "BLASST: Dynamic BLocked Attention Sparsity via Softmax Thresholding",
+    "preprintKey": "journals/corr/abs-2512-12087",
+    "preprintTitle": "BLASST: Dynamic BLocked Attention Sparsity via Softmax Thresholding.",
+    "evidenceUrl": "https://engineering.ucdavis.edu/news/new-method-significantly-boosts-ai-speed-energy-efficiency-existing-hardware"
+  },
+  "https://proceedings.mlsys.org/paper_files/paper/2026/hash/e27ea0cd50b798ff8942caf9203f0992-Abstract-Conference.html": {
+    "title": "LEANN: A Low-Storage Overhead Vector Index",
+    "preprintKey": "journals/corr/abs-2506-08276",
+    "preprintTitle": "LEANN: A Low-Storage Vector Index.",
+    "evidenceUrl": "https://github.com/StarTrail-org/LEANN",
+    "authors": {
+      "Yichuan Wang": {
+        "id": "dblp:60/7475-2",
+        "orcid": "0009-0007-3714-9326",
+        "name": "Yichuan Wang 0002",
+        "url": "https://yichuan-w.github.io/",
+        "identityUrl": "https://dblp.org/pid/60/7475-2.html"
+      },
+      "Shu Liu": {
+        "id": "dblp:57/1180-8",
+        "orcid": "0009-0009-0825-6178",
+        "name": "Shu Liu 0008",
+        "url": "https://shulynnliu.com/",
+        "identityUrl": "https://dblp.org/pid/57/1180-8.html"
+      },
+      "Zhifei Li": {
+        "id": "dblp:181/2835-6",
+        "orcid": "0009-0003-1488-4871",
+        "name": "Zhifei Li 0006",
+        "url": "https://zhifei.li/",
+        "identityUrl": "https://dblp.org/pid/181/2835-6.html"
+      },
+      "Joseph E. Gonzalez": {
+        "id": "dblp:61/8262",
+        "name": "Joseph E. Gonzalez",
+        "url": "https://sky.cs.berkeley.edu/project/leann/",
+        "identityUrl": "https://dblp.org/pid/61/8262.html"
+      }
+    }
+  },
+  "https://proceedings.mlsys.org/paper_files/paper/2026/hash/698cfaf72a208aef2e78bcac55b74328-Abstract-Conference.html": {
+    "title": "StreamDiffusionV2: A Streaming System for Dynamic and Interactive Video Generation",
+    "preprintKey": "journals/corr/abs-2511-07399",
+    "preprintTitle": "StreamDiffusionV2: A Streaming System for Dynamic and Interactive Video Generation.",
+    "evidenceUrl": "https://streamdiffusionv2.github.io/",
+    "authors": {
+      "Muyang Li": {
+        "id": "orcid:0000-0002-8007-7387",
+        "orcid": "0000-0002-8007-7387",
+        "name": "Muyang Li",
+        "url": "https://muyangli.com/publications/",
+        "identityUrl": "https://github.com/lmxyy"
+      }
+    }
+  },
+  "https://proceedings.mlsys.org/paper_files/paper/2024/hash/42a452cbafa9dd64e9ba4aa95cc1ef21-Abstract-Conference.html": {
+    "title": "AWQ: Activation-aware Weight Quantization for On-Device LLM Compression and Acceleration",
+    "evidenceUrl": "https://hanlab.mit.edu/team/jiaming-tang",
+    "authors": {
+      "Jiaming Tang": {
+        "id": "orcid:0009-0004-4186-6561",
+        "orcid": "0009-0004-4186-6561",
+        "name": "Jiaming Tang",
+        "url": "https://jiamingtang.me/",
+        "identityUrl": "https://dblp.dagstuhl.de/rec/conf/isca/0003THL00LG023.html"
+      }
+    }
+  },
+  "https://proceedings.mlsys.org/paper_files/paper/2026/hash/236f915dd02af4f11927f67330b21d4b-Abstract-Conference.html": {
+    "title": "ExecuTorch - A Unified PyTorch Solution to Run ML Models On-Device",
+    "preprintKey": "journals/corr/abs-2605-08195",
+    "preprintTitle": "ExecuTorch - A Unified PyTorch Solution to Run AI Models On-Device.",
+    "evidenceUrl": "https://github.com/pytorch/executorch",
+    "authors": {
+      "Stephen Jia": {
+        "id": "dblp:437/2963",
+        "name": "Sicheng Stephen Jia",
+        "url": "https://github.com/pytorch/executorch",
+        "identityUrl": "https://dblp.org/pid/437/2963.html"
+      }
+    }
+  }
+}

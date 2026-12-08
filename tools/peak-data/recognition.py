@@ -1,8 +1,15 @@
-"""Export official decisions and current-edition paper awards for two complete AI decisions lists plus selected hardware awards.
+"""Export official decisions and current-edition paper awards for two complete AI decisions lists plus selected hardware awards and MLSys award records.
 
 python3 tools/peak-data/recognition.py
 python3 tools/peak-data/recognition.py --cache-dir /tmp --works data/peak-source/works.jsonl.gz
 The cache filenames are peak-recognition-iclr-2024.json and peak-recognition-neurips-2023.json.
+
+The weekly importer discovers new papers from the MLSys proceedings. Award announcements
+have varied between separate webpages, icons in accepted-paper lists and individual
+certificates. Register verified awards in mlsys-awards.json under their edition year.
+Use awardsUrl for the official announcement and, for each paper, its exact title, label
+and proceedings paperUrl. A paper may supply its own official evidence url and track
+(default: Conference). An empty edition records that its awards have not been verified.
 """
 import argparse
 from collections import Counter, defaultdict
@@ -127,8 +134,41 @@ def hardware_awards():
     return records,summaries
 
 
+def mlsys_awards(source=Path(__file__).with_name("mlsys-awards.json")):
+    """One row per award and published work. Originals and citations live in the reviewed index."""
+    editions = json.loads(source.read_text(encoding="utf-8"))
+    records, summaries = [], []
+    for year_key, entry in sorted(editions.items(), key=lambda item: int(item[0])):
+        year = int(year_key)
+        papers = entry.get("papers", [])
+        rows = []
+        for paper in papers:
+            rows.append({**paper, "venue":"MLSys", "year":year, "track":paper.get("track", "Conference"),
+                         "url":paper.get("url", entry["awardsUrl"])})
+        records.extend(rows)
+        summary = {"venue":"MLSys", "year":year, "labelRows":len(rows), "decisionCounts":None,
+                   "distinctAcceptedPapersInTracks":None, "includedTracks":sorted({r["track"] for r in rows}),
+                   "includedLabels":dict(sorted(Counter(r["label"] for r in rows).items())),
+                   "programUrl":entry.get("programUrl", f"https://mlsys.org/Conferences/{year}")}
+        if rows:
+            summary.update(coverageType="verified-paper-awards", awardsUrl=entry["awardsUrl"],
+                           scope="按该届官方奖项目录或证书逐篇核对，保留奖项原名。每篇论文的展示安排另计。")
+        else:
+            summary.update(coverageType="unverified-awards", scope="尚未从该届公开主办方材料核实论文获奖名单。")
+        summaries.append(summary)
+    return records, summaries
+
+
 def title_key(title):
     return " ".join(unicodedata.normalize("NFKC", unescape(title)).casefold().split()).strip().rstrip(".")
+
+
+def recognition_key(year, venue, title):
+    normalized = title_key(title)
+    if venue == "MLSys":
+        # DBLP and the proceedings differ in punctuation, including colon versus dash.
+        normalized = "".join(c for c in normalized if c.isalnum())
+    return year, venue, normalized
 
 
 def group_id(url):
@@ -221,7 +261,7 @@ def link_local(records, path):
     candidates = defaultdict(list)
     by_doi = defaultdict(list)
     for r in records:
-        candidates[(r["year"],r["venue"],title_key(r["title"]))].append(r)
+        candidates[recognition_key(r["year"],r["venue"],r["title"])].append(r)
         if r.get("doi"):
             by_doi[r["doi"].lower()].append(r)
     matches = defaultdict(set)
@@ -232,13 +272,13 @@ def link_local(records, path):
             doi = (w.get("doi") or "").lower()
             for r in by_doi.get(doi,[]):
                 if w["year"] == r["year"]:
-                    key = r["year"],r["venue"],title_key(r["title"])
+                    key = recognition_key(r["year"],r["venue"],r["title"])
                     matches[key].add((w["key"],doi))
             v = {"conf/nips":"NeurIPS", "conf/iclr":"ICLR", "conf/dac":"DAC",
-                 "conf/isscc":"ISSCC"}.get(w["venue"])
+                 "conf/isscc":"ISSCC", "conf/mlsys":"MLSys"}.get(w["venue"])
             if not v:
                 continue
-            key = w["year"], v, title_key(w["title"])
+            key = recognition_key(w["year"],v,w["title"])
             if key in candidates:
                 matches[key].add((w["key"], w.get("doi")))
     for key, ids in matches.items():
@@ -264,11 +304,14 @@ def main():
     hw_rows,hw_summaries = hardware_awards()
     records.extend(hw_rows)
     summaries.extend(hw_summaries)
+    mlsys_rows,mlsys_summaries = mlsys_awards()
+    records.extend(mlsys_rows)
+    summaries.extend(mlsys_summaries)
     link_local(records,args.works)
     records.sort(key=lambda r:(r["year"],r["venue"],r["label"],r["title"].casefold(),r["paperUrl"]))
     result = {"version":1,
               "scope":"仅涵盖列出的会议、年份和轨道。Oral 与 Spotlight 取自官方录用决定。奖项按当届官方公告逐篇核对，含当届论文荣誉提名。普通海报、主旨和邀请报告、外部联合展示及往届论文时间检验奖均不在本表。",
-              "matching":"AI 会议按当届 OpenReview 论文标识去重，硬件会议用 IEEE/ACM 的原会议 DOI。各项认定单独成行；硬件奖不附带 Oral 或 Spotlight 身份。",
+              "matching":"AI 会议按当届 OpenReview 论文标识去重，硬件会议用 IEEE/ACM 的原会议 DOI。MLSys 以当届正式论文集条目关联。各项认定单独成行，论文获奖与展示形式分别核查。",
               "editions":summaries,"records":records}
     args.output.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.NamedTemporaryFile("w",encoding="utf-8",dir=args.output.parent,delete=False) as temp:

@@ -90,6 +90,26 @@ class AIArchitectureOptimizationTests(unittest.TestCase):
         self.assertIsNone(classify(title, type="editorial"))
         self.assertIsNone(classify(title, originalResearch=False))
 
+    def test_systems_papers_need_evidence_beyond_the_venue(self):
+        for title in (
+            "AWQ: Activation-aware Weight Quantization for On-Device LLM Compression and Acceleration.",
+            "Keyformer: KV Cache reduction through key tokens selection for Efficient Generative Inference.",
+            "DistriFusion: Distributed Parallel Inference for High-Resolution Diffusion Models.",
+            "JIT-Q: Just-in-time Quantization with Processing-In-Memory for Efficient ML Training.",
+            "Lancet: Accelerating Mixture-of-Experts Training via Whole Graph Computation-Communication Overlapping.",
+            "NEO: Saving GPU Memory Crisis with CPU Offloading for Online LLM Inference.",
+        ):
+            with self.subTest(title=title):
+                self.assertTrue(classify(title, venue="conf/mlsys"))
+                self.assertTrue(classify(title, venue="conf/asplos"))
+        for title in (
+            "CloudEval-YAML: A Practical Benchmark for Cloud Configuration Generation.",
+            "Fine-Tuning Language Models Using Formal Methods Feedback: A Use Case in Autonomous Systems.",
+            "Low-Latency Adaptive Networking for LoRa Sensors.",
+        ):
+            with self.subTest(title=title):
+                self.assertIsNone(classify(title, venue="conf/mlsys"))
+
     def test_reviewed_exception_requires_both_identifier_and_title(self):
         title = "OPTQ: Accurate Quantization for Generative Pre-trained Transformers."
         reason = classify(title, key="conf/iclr/FrantarAHA23")

@@ -2,18 +2,18 @@
   "asOf": "2026-12-08",
   "citationAsOf": "2026-12-08",
   "coverage": {
-    "eligible": 7756,
-    "eligibleGroups": 28,
+    "eligible": 7787,
+    "eligibleGroups": 27,
     "groups": 49,
-    "lookedUp": 7678,
-    "matched": 7670,
-    "noDoi": 78,
-    "qualified": 370,
-    "recent": 5167,
+    "lookedUp": 7681,
+    "matched": 7673,
+    "noDoi": 106,
+    "qualified": 368,
+    "recent": 5253,
     "resolvedDoi": 28,
     "unmatchedAfterLookup": 8,
     "unqueriedDoi": 0,
-    "withDoi": 7678
+    "withDoi": 7681
   },
   "field": "is-referenced-by-count",
   "groups": [
@@ -223,7 +223,7 @@
       "percentileCutoff": null,
       "qualified": 0,
       "rankLimit": null,
-      "size": 26,
+      "size": 29,
       "year": 2019
     },
     {
@@ -289,18 +289,18 @@
       "percentileCutoff": 140,
       "qualified": 8,
       "rankLimit": 8,
-      "size": 160,
+      "size": 162,
       "year": 2020
     },
     {
       "axis": "ai-arch-opt",
       "cutoff": null,
       "eligible": false,
-      "matched": 50,
+      "matched": 51,
       "percentileCutoff": null,
       "qualified": 0,
       "rankLimit": null,
-      "size": 57,
+      "size": 59,
       "year": 2020
     },
     {
@@ -344,7 +344,7 @@
       "percentileCutoff": 107,
       "qualified": 10,
       "rankLimit": 10,
-      "size": 204,
+      "size": 206,
       "year": 2021
     },
     {
@@ -366,7 +366,7 @@
       "percentileCutoff": 154,
       "qualified": 8,
       "rankLimit": 8,
-      "size": 168,
+      "size": 172,
       "year": 2021
     },
     {
@@ -377,7 +377,7 @@
       "percentileCutoff": null,
       "qualified": 0,
       "rankLimit": null,
-      "size": 44,
+      "size": 55,
       "year": 2021
     },
     {
@@ -450,11 +450,11 @@
       "axis": "ai-arch-opt",
       "cutoff": null,
       "eligible": false,
-      "matched": 46,
+      "matched": 48,
       "percentileCutoff": null,
       "qualified": 0,
       "rankLimit": null,
-      "size": 55,
+      "size": 63,
       "year": 2022
     },
     {
@@ -520,18 +520,18 @@
       "percentileCutoff": 70,
       "qualified": 12,
       "rankLimit": 12,
-      "size": 244,
+      "size": 246,
       "year": 2023
     },
     {
       "axis": "ai-arch-opt",
-      "cutoff": 104,
-      "eligible": true,
+      "cutoff": null,
+      "eligible": false,
       "matched": 64,
-      "percentileCutoff": 104,
-      "qualified": 3,
-      "rankLimit": 3,
-      "size": 71,
+      "percentileCutoff": null,
+      "qualified": 0,
+      "rankLimit": null,
+      "size": 74,
       "year": 2023
     },
     {
@@ -566,7 +566,7 @@
           "cutoff": 140,
           "matched": 160,
           "rank": 7,
-          "size": 160
+          "size": 162
         }
       },
       "doi": "10.18653/v1/2020.acl-main.686",
@@ -596,7 +596,7 @@
           "cutoff": 140,
           "matched": 160,
           "rank": 6,
-          "size": 160
+          "size": 162
         }
       },
       "doi": "10.1145/3373376.3378514",
@@ -707,7 +707,7 @@
           "cutoff": 154,
           "matched": 168,
           "rank": 6,
-          "size": 168
+          "size": 172
         }
       },
       "doi": "10.1109/dac18074.2021.9586134",
@@ -827,7 +827,7 @@
           "cutoff": 107,
           "matched": 201,
           "rank": 9,
-          "size": 204
+          "size": 206
         }
       },
       "doi": "10.23919/date51398.2021.9474174",
@@ -842,7 +842,7 @@
           "cutoff": 107,
           "matched": 201,
           "rank": 8,
-          "size": 204
+          "size": 206
         }
       },
       "doi": "10.1145/3431920.3439292",
@@ -947,7 +947,7 @@
           "cutoff": 140,
           "matched": 160,
           "rank": 1,
-          "size": 160
+          "size": 162
         }
       },
       "doi": "10.1109/hpca47549.2020.00015",
@@ -977,7 +977,7 @@
           "cutoff": 70,
           "matched": 240,
           "rank": 1,
-          "size": 244
+          "size": 246
         }
       },
       "doi": "10.1109/hpca56546.2023.10071027",
@@ -1073,7 +1073,7 @@
           "cutoff": 70,
           "matched": 240,
           "rank": 3,
-          "size": 244
+          "size": 246
         },
         "eda": {
           "cutoff": 40,
@@ -1631,7 +1631,7 @@
           "cutoff": 154,
           "matched": 168,
           "rank": 4,
-          "size": 168
+          "size": 172
         }
       },
       "doi": "10.1109/isca52012.2021.00060",
@@ -1691,7 +1691,7 @@
           "cutoff": 140,
           "matched": 160,
           "rank": 3,
-          "size": 160
+          "size": 162
         },
         "digital": {
           "cutoff": 139,
@@ -1727,7 +1727,7 @@
           "cutoff": 70,
           "matched": 240,
           "rank": 6,
-          "size": 244
+          "size": 246
         },
         "digital": {
           "cutoff": 70,
@@ -1748,7 +1748,7 @@
           "cutoff": 107,
           "matched": 201,
           "rank": 10,
-          "size": 204
+          "size": 206
         }
       },
       "doi": "10.1109/isscc42613.2021.9366045",
@@ -1784,13 +1784,13 @@
           "cutoff": 154,
           "matched": 168,
           "rank": 1,
-          "size": 168
+          "size": 172
         },
         "digital": {
           "cutoff": 107,
           "matched": 201,
           "rank": 1,
-          "size": 204
+          "size": 206
         }
       },
       "doi": "10.1109/isscc42613.2021.9365766",
@@ -1880,7 +1880,7 @@
           "cutoff": 70,
           "matched": 240,
           "rank": 2,
-          "size": 244
+          "size": 246
         },
         "digital": {
           "cutoff": 70,
@@ -1931,7 +1931,7 @@
           "cutoff": 154,
           "matched": 168,
           "rank": 7,
-          "size": 168
+          "size": 172
         }
       },
       "doi": "10.1109/isscc42613.2021.9365788",
@@ -2021,7 +2021,7 @@
           "cutoff": 70,
           "matched": 240,
           "rank": 6,
-          "size": 244
+          "size": 246
         }
       },
       "doi": "10.1109/isscc42615.2023.10067360",
@@ -2126,7 +2126,7 @@
           "cutoff": 70,
           "matched": 240,
           "rank": 12,
-          "size": 244
+          "size": 246
         }
       },
       "doi": "10.1109/isscc42615.2023.10067817",
@@ -2186,7 +2186,7 @@
           "cutoff": 107,
           "matched": 201,
           "rank": 7,
-          "size": 204
+          "size": 206
         }
       },
       "doi": "10.1109/isscc42613.2021.9365769",
@@ -2267,7 +2267,7 @@
           "cutoff": 140,
           "matched": 160,
           "rank": 5,
-          "size": 160
+          "size": 162
         }
       },
       "doi": "10.1109/micro50266.2020.00040",
@@ -2305,21 +2305,6 @@
       "url": "https://api.crossref.org/works/10.1145/3352460.3358269",
       "year": 2019
     },
-    "conf/sosp/KwonLZ0ZY0ZS23": {
-      "citations": 2358,
-      "cohorts": {
-        "ai-arch-opt": {
-          "cutoff": 104,
-          "matched": 64,
-          "rank": 1,
-          "size": 71
-        }
-      },
-      "doi": "10.1145/3600006.3613165",
-      "fetchedAt": "2026-12-08",
-      "url": "https://api.crossref.org/works/10.1145/3600006.3613165",
-      "year": 2023
-    },
     "doi:10.1038/s41928-021-00622-9": {
       "citations": 153,
       "cohorts": {
@@ -2327,7 +2312,7 @@
           "cutoff": 107,
           "matched": 201,
           "rank": 6,
-          "size": 204
+          "size": 206
         }
       },
       "doi": "10.1038/s41928-021-00622-9",
@@ -2342,7 +2327,7 @@
           "cutoff": 70,
           "matched": 240,
           "rank": 3,
-          "size": 244
+          "size": 246
         }
       },
       "doi": "10.1038/s41928-023-00939-7",
@@ -2852,13 +2837,13 @@
           "cutoff": 154,
           "matched": 168,
           "rank": 3,
-          "size": 168
+          "size": 172
         },
         "digital": {
           "cutoff": 107,
           "matched": 201,
           "rank": 3,
-          "size": 204
+          "size": 206
         }
       },
       "doi": "10.1109/jssc.2021.3061508",
@@ -3323,7 +3308,7 @@
           "cutoff": 140,
           "matched": 160,
           "rank": 4,
-          "size": 160
+          "size": 162
         }
       },
       "doi": "10.1109/jssc.2019.2952773",
@@ -3338,7 +3323,7 @@
           "cutoff": 107,
           "matched": 201,
           "rank": 5,
-          "size": 204
+          "size": 206
         }
       },
       "doi": "10.1109/jssc.2021.3073254",
@@ -3353,7 +3338,7 @@
           "cutoff": 107,
           "matched": 201,
           "rank": 4,
-          "size": 204
+          "size": 206
         }
       },
       "doi": "10.1109/jssc.2020.3031290",
@@ -3439,17 +3424,11 @@
     "journals/jssc/Tu00L0DLW0Y23": {
       "citations": 104,
       "cohorts": {
-        "ai-arch-opt": {
-          "cutoff": 104,
-          "matched": 64,
-          "rank": 3,
-          "size": 71
-        },
         "ai-codesign": {
           "cutoff": 70,
           "matched": 240,
           "rank": 5,
-          "size": 244
+          "size": 246
         }
       },
       "doi": "10.1109/jssc.2022.3213542",
@@ -3569,7 +3548,7 @@
           "cutoff": 140,
           "matched": 160,
           "rank": 2,
-          "size": 160
+          "size": 162
         },
         "digital": {
           "cutoff": 139,
@@ -3632,7 +3611,7 @@
           "cutoff": 70,
           "matched": 240,
           "rank": 10,
-          "size": 244
+          "size": 246
         }
       },
       "doi": "10.1109/jssc.2022.3211290",
@@ -3722,7 +3701,7 @@
           "cutoff": 154,
           "matched": 168,
           "rank": 5,
-          "size": 168
+          "size": 172
         }
       },
       "doi": "10.1109/tc.2021.3059962",
@@ -4646,7 +4625,7 @@
           "cutoff": 154,
           "matched": 168,
           "rank": 8,
-          "size": 168
+          "size": 172
         },
         "eda": {
           "cutoff": 55,
@@ -4907,7 +4886,7 @@
           "cutoff": 154,
           "matched": 168,
           "rank": 2,
-          "size": 168
+          "size": 172
         },
         "eda": {
           "cutoff": 55,
@@ -5855,7 +5834,7 @@
           "cutoff": 107,
           "matched": 201,
           "rank": 2,
-          "size": 204
+          "size": 206
         }
       },
       "doi": "10.46586/tches.v2021.i2.328-356",
@@ -5877,21 +5856,6 @@
       "fetchedAt": "2026-12-08",
       "url": "https://api.crossref.org/works/10.1109/tcsvt.2017.2703946",
       "year": 2018
-    },
-    "journals/tmc/WangXLXHZ23": {
-      "citations": 111,
-      "cohorts": {
-        "ai-arch-opt": {
-          "cutoff": 104,
-          "matched": 64,
-          "rank": 2,
-          "size": 71
-        }
-      },
-      "doi": "10.1109/tmc.2022.3147792",
-      "fetchedAt": "2026-12-08",
-      "url": "https://api.crossref.org/works/10.1109/tmc.2022.3147792",
-      "year": 2023
     },
     "journals/tnn/AimarMCRTLMCLLD19": {
       "citations": 239,
@@ -6101,7 +6065,7 @@
           "cutoff": 70,
           "matched": 240,
           "rank": 8,
-          "size": 244
+          "size": 246
         },
         "digital": {
           "cutoff": 70,
@@ -6182,7 +6146,7 @@
           "cutoff": 70,
           "matched": 240,
           "rank": 9,
-          "size": 244
+          "size": 246
         }
       },
       "doi": "10.1109/tvlsi.2023.3279349",
@@ -6248,7 +6212,7 @@
           "cutoff": 70,
           "matched": 240,
           "rank": 11,
-          "size": 244
+          "size": 246
         }
       },
       "doi": "10.1109/tvlsi.2023.3282046",
@@ -6263,7 +6227,7 @@
           "cutoff": 140,
           "matched": 160,
           "rank": 8,
-          "size": 160
+          "size": 162
         },
         "digital": {
           "cutoff": 139,

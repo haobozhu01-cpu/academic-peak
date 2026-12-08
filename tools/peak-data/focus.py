@@ -1,7 +1,7 @@
 """Conservative, nonexclusive candidate labels for the public research areas.
 
-Only the work title, a small set of dedicated venue IDs, and cited reading-list
-records are evidence. A label is for browsing and has no ranking weight.
+Use title, dedicated venues, reviewed publications and MLSys publisher evidence.
+Labels determine board membership; the rating module assigns the points.
 """
 
 import json
@@ -10,7 +10,8 @@ import unicodedata
 from functools import lru_cache
 from pathlib import Path
 
-from ai_arch_opt import TOPICS as AI_ARCH_TOPICS, classify_title as classify_ai_arch
+from ai_arch_opt import TOPICS as AI_ARCH_TOPICS, classify_title as classify_ai_arch, training_context
+from mlsys_focus import verified_topics
 
 AREAS = ("analog", "digital", "eda", "ai-codesign", "ai-arch-opt", "robotics")
 EDA_VENUES = {
@@ -179,6 +180,11 @@ def classify(work):
     joint_reason = classify_ai_arch(work,title)
     if joint_reason:
         labels.setdefault("ai-arch-opt",joint_reason)
+    if work.get("mlsysFocus"):
+        topics = verified_topics(work)
+        if topics:
+            phrases = "、".join(dict.fromkeys(topics.values()))
+            labels.setdefault("ai-arch-opt", f"MLSys 官方摘要中的实现机制：{phrases}。{work['mlsysFocus']['url']}")
     # Preserve previously audited classifications. New joint-only selections
     # also pass through the original rules so they do not remove other labels.
     if reviewed and any(axis != "ai-arch-opt" for axis in reviewed["axes"]):
@@ -437,6 +443,8 @@ def subtopics(work, classified):
         return []
     title = cleaned(work.get("title"))
     picked = set(CURATED_TOPICS.get(normalized_doi(work.get("doi")), ()))
+    if work.get("mlsysFocus"):
+        picked.update(verified_topics(work))
     by_key, by_doi = curated()
     reviewed = by_doi.get(normalized_doi(work.get("doi"))) or by_key.get(work.get("key"), {})
     picked.update(reviewed.get("topics", ()))
@@ -449,6 +457,8 @@ def subtopics(work, classified):
         picked.add("eda.dtco")
     for axis in classified:
         for topic, pattern in TOPIC_RULES.get(axis, ()):
+            if topic == "ai-arch-opt.parallel-training" and not training_context(title):
+                continue
             if pattern.search(title):
                 picked.add(topic)
     return [

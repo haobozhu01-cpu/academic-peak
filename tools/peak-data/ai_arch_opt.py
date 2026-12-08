@@ -11,9 +11,22 @@ def words(expression):
     return re.compile(r"\b(?:" + expression + r")\b", re.IGNORECASE)
 
 
+# Model/tensor/pipeline parallelism also appears in inference engines. The
+# training subtopic needs evidence of the phase that the parallel work serves.
+TRAINING = words(r"(?:pre ?|co )?train(?:ing)?|fine ?tun(?:e|ing)|back ?propagation|backward pass|gradients?|optim(?:izer|iser) states?")
+INFERENCE = words(r"inference|serving|deployment|decoding|prefill")
+
+
+def training_context(text):
+    # Exclude references to training-free inference and post-training quantization.
+    text = re.sub(r"\b(?:training free|post training|without (?:re)?training)\b", "", text, flags=re.I)
+    return bool(TRAINING.search(text))
+
+
 ATTENTION = (
     r"flashattention(?:\s+[23])?|pagedattention|(?:self|cross|multi ?head|exact|"
-    r"scaled dot product|grouped query) attention|kv cach(?:e|es|ing)|key value cach(?:e|es|ing)"
+    r"scaled dot product|grouped query|block sparse|structured sparse) attention|"
+    r"kv cach(?:e|es|ing)|key value cach(?:e|es|ing)"
 )
 OPERATOR_EXECUTION = (
     r"(?:operator|kernel|tensor operator) (?:fusion|tiling|scheduling)|"
@@ -22,7 +35,8 @@ OPERATOR_EXECUTION = (
 KERNEL = OPERATOR_EXECUTION + r"|tensor cores?|systolic arrays?|tensor programs?"
 SERVING = (
     r"(?:llms?|models?|transformers?|inference) serving|(?:distributed|disaggregated) serving|"
-    r"(?:continuous|dynamic|iteration level|in flight|adaptive) batching|"
+    r"(?:continuous|dynamic|iteration level|in flight|adaptive|auto) batching|"
+    r"(?:distributed|heterogeneous) parallel inference|multi tenant lora serving|"
     r"speculative decoding|prefill|(?:inference|request|token) schedul(?:ing|ers?)|"
     r"(?:task|operator|expert|inference) offloading|"
     r"kv cach(?:e|es|ing)|key value cach(?:e|es|ing)"
@@ -40,7 +54,8 @@ COMMUNICATION = (
     r"all ?(?:reduce|gather|to all)|reduce scatter|collective (?:communications?|operations?)|"
     r"gradient (?:compression|sparsification|synchroni[sz]ation)|"
     r"(?:communication|bandwidth) (?:compression|scheduling|overlap)|"
-    r"(?:in network|hierarchical) aggregation|inter gpu communication"
+    r"(?:in network|hierarchical) aggregation|inter gpu communication|"
+    r"(?:computation communication|communication computation) overlap(?:ping)?"
 )
 PARALLEL = (
     r"(?:tensor|model|data|expert|sequence|pipeline|operator|inter operator|intra operator) "
@@ -75,7 +90,8 @@ _AI = words(
     r"(?:vision |generative pre ?trained )?transformers|transformer (?:based|models?|inference|"
     r"training|networks?|serving|deployment|accelerators?)|mixture of experts|moe (?:models?|transformers?)|"
     r"(?:neural|deep) recommender|"
-    r"(?:ai|dnn|cnn|llm) (?:models?|inference|training)|"
+    r"(?:ai|ml|dnn|cnn|llm|moe) (?:models?|inference|training)|generative inference|"
+    r"lora (?:adapters?|serving|fine tuning)|"
     r"training (?:billion|trillion) parameter models?|flashattention(?:\s+[23])?|pagedattention|"
     r"(?:self|cross|multi ?head|exact|scaled dot product|grouped query) attention|"
     r"attention (?=(?:kernels?|operators?|computation|heads?|layers?)\b)|"
@@ -87,7 +103,9 @@ _MECHANISM = words(
     r"(?:gradient|activation) checkpointing|optimizer (?:state )?sharding|"
     r"memory (?:management|optimizations?|optimisations?|offloading|allocation|traffic|bandwidth)|"
     r"(?:kv|key value) cach(?:e|es|ing)|work partitioning|io aware(?:ness)?|i o aware(?:ness)?|"
-    r"(?:continuous|dynamic|iteration level|in flight|adaptive) batching|prefill|"
+    r"(?:continuous|dynamic|iteration level|in flight|adaptive|auto) batching|prefill|"
+    r"(?:distributed|heterogeneous) parallel inference|multi tenant lora serving|"
+    r"(?:(?:cpu|gpu|ssd|nvme) offloading|offloading to (?:cpu|gpu|ssd|nvme))|"
     r"(?:inference|request|token) schedul(?:ing|ers?)|"
     r"(?:distributed|disaggregated) serving (?:systems?|engines?|frameworks?)|"
     r"(?:hardware|device|latency|resource|platform) aware (?:automated |neural |network |model )?"
@@ -107,7 +125,9 @@ _TARGET_RESOURCE = words(
     r"tensor cores?|systolic arrays?|memory footprint|model compression|memory compression|"
     r"(?:compute|computing|processing) (?:in|near) memory|(?:in|near) memory (?:computing|processing)|"
     r"(?:hbm|dram|npu|gpu) pim|pim (?:systems?|architectures?|accelerators?)|"
-    r"npus?|tpus?|fpgas?|asics?|on device inference|"
+    r"npus?|tpus?|fpgas?|asics?|microcontrollers?|"
+    r"on device (?:inference|llms?|(?:large )?language models?)|"
+    r"(?:llms?|(?:large )?language models?) serving|"
     r"gpu (?:inference|execution|acceleration|deployment)|"
     r"(?:inference|deployment|implementation) on (?:a |an |mobile |commodity )?(?:gpus?|cpus?|fpgas?)"
 )

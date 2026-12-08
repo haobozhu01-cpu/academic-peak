@@ -11,6 +11,21 @@
   const pageSize = 12;
   let readingAxis = 'all', readingAxes = {}, expanded = false, papers = [], entries = [], category = 'all', query = '', page = 0;
 
+  const initialAward=new URLSearchParams(location.search).get('award');
+  if (initialAward!==null) {
+    category='award';query=normalize(initialAward);
+    byId('recognition-query').value=initialAward;
+  }
+  function shareAwardFilter() {
+    const url=new URL(location.href);
+    if (category==='award') {
+      url.searchParams.set('award',byId('recognition-query').value.trim());
+      url.hash='recognition';
+    }
+    else url.searchParams.delete('award');
+    history.replaceState(null,'',url);
+  }
+
   let filesByYear = new Map(), sourcesPath = '', worker = null, workerReady = false;
   let browsingYear = '', yearPage = 0, yearCount = 0, serial = 0, debounce;
   function fileURL(path) {
@@ -262,9 +277,9 @@
   byId('reading-more').addEventListener('click',()=>{expanded=!expanded; renderPapers();});
   byId('kinds').addEventListener('click',event=>{
     const button = event.target.closest('[data-kind]');
-    if (button) { category=button.dataset.kind; page=0; renderEntries(); }
+    if (button) { category=button.dataset.kind; page=0; shareAwardFilter(); renderEntries(); }
   });
-  byId('recognition-query').addEventListener('input',event=>{query=normalize(event.target.value);page=0;renderEntries();});
+  byId('recognition-query').addEventListener('input',event=>{query=normalize(event.target.value);page=0;shareAwardFilter();renderEntries();});
   byId('previous').addEventListener('click',()=>{page--;renderEntries();});
   byId('next').addEventListener('click',()=>{page++;renderEntries();});
   load();

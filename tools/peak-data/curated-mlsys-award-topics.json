@@ -1,0 +1,265 @@
+[
+  {
+    "key": "conf/mlsys/FegadeCGM21",
+    "title": "Cortex: A Compiler for Recursive Deep Learning Models",
+    "year": 2021,
+    "venue": "MLSys",
+    "url": "https://proceedings.mlsys.org/paper_files/paper/2021/hash/eca986d585a03890a412587a2f5ccb43-Abstract.html",
+    "evidenceUrl": "https://proceedings.mlsys.org/paper_files/paper/2021/file/eca986d585a03890a412587a2f5ccb43-Paper.pdf",
+    "axes": [
+      "ai-arch-opt"
+    ],
+    "topics": [
+      "ai-arch-opt.hardware-aware-search",
+      "ai-arch-opt.kernels"
+    ],
+    "why": "Cortex 为递归神经网络生成专用推理代码，跨递归调用实施批处理和算子融合，并在 CPU 和 GPU 后端比较推理延迟。",
+    "evidenceType": "MLSys 正式论文"
+  },
+  {
+    "key": "conf/mlsys/IvanovDB0H21",
+    "title": "Data Movement Is All You Need: A Case Study on Optimizing Transformers",
+    "year": 2021,
+    "venue": "MLSys",
+    "url": "https://proceedings.mlsys.org/paper_files/paper/2021/hash/bc86e95606a6392f51f95a8de106728d-Abstract.html",
+    "evidenceUrl": "https://proceedings.mlsys.org/paper_files/paper/2021/file/bc86e95606a6392f51f95a8de106728d-Paper.pdf",
+    "axes": [
+      "ai-arch-opt"
+    ],
+    "topics": [
+      "ai-arch-opt.kernels"
+    ],
+    "why": "作者针对 Transformer 训练受 GPU 访存限制的问题，联合选择算子融合方式与张量布局，减少数据搬运，在 BERT 编码层和完整模型上验证。",
+    "evidenceType": "MLSys 正式论文"
+  },
+  {
+    "key": "conf/mlsys/GebaraGC21",
+    "title": "In-network Aggregation for Shared Machine Learning Clusters",
+    "year": 2021,
+    "venue": "MLSys",
+    "url": "https://proceedings.mlsys.org/paper_files/paper/2021/hash/5c6614ea3b58bfdc092981678c2c2a88-Abstract.html",
+    "evidenceUrl": "https://proceedings.mlsys.org/paper_files/paper/2021/file/5c6614ea3b58bfdc092981678c2c2a88-Paper.pdf",
+    "axes": [
+      "ai-arch-opt",
+      "digital",
+      "ai-codesign"
+    ],
+    "topics": [
+      "ai-arch-opt.communication",
+      "ai-arch-opt.parallel-training",
+      "digital.rtl"
+    ],
+    "why": "PANAMA 按数据并行训练的梯度传输模式联合设计拥塞控制与网内聚合器。原文图 6 给出报头寄存器、加法树与数据通路，在 FPGA 原型上测得线速聚合；大规模训练完成时间来自仿真。",
+    "evidenceType": "MLSys 正式论文"
+  },
+  {
+    "key": "conf/mlsys/NoletGRERO22",
+    "title": "GPU Semiring Primitives for Sparse Neighborhood Methods",
+    "year": 2022,
+    "venue": "MLSys",
+    "url": "https://proceedings.mlsys.org/paper_files/paper/2022/hash/acd593d2db87a799a8d3da5a860c028e-Abstract.html",
+    "evidenceUrl": "https://proceedings.mlsys.org/paper_files/paper/2022/hash/acd593d2db87a799a8d3da5a860c028e-Abstract.html",
+    "axes": [
+      "ai-arch-opt"
+    ],
+    "topics": [
+      "ai-arch-opt.kernels",
+      "ai-arch-opt.sparse-mapping"
+    ],
+    "why": "作者把稀疏邻域搜索所需的多种距离度量统一为半环运算，在 GPU 上实现对应的距离计算原语，并将实现纳入 RAFT 机器学习库。",
+    "evidenceType": "MLSys 正式论文"
+  },
+  {
+    "key": "conf/mlsys/0001CDGHHILP0SS22",
+    "title": "Pathways: Asynchronous Distributed Dataflow for ML",
+    "year": 2022,
+    "venue": "MLSys",
+    "url": "https://proceedings.mlsys.org/paper_files/paper/2022/hash/37385144cac01dff38247ab11c119e3c-Abstract.html",
+    "evidenceUrl": "https://proceedings.mlsys.org/paper_files/paper/2022/hash/37385144cac01dff38247ab11c119e3c-Abstract.html",
+    "axes": [
+      "ai-arch-opt"
+    ],
+    "topics": [
+      "ai-arch-opt.parallel-training",
+      "ai-arch-opt.communication"
+    ],
+    "why": "Pathways 用分片异步数据流协调异构并行计算及加速器互连上的传输，在 2,048 个 TPU 上验证 SPMD 执行，并测试跨两组加速器的 Transformer 分片。",
+    "evidenceType": "MLSys 正式论文"
+  },
+  {
+    "key": "conf/mlsys/XuYX022",
+    "title": "QuadraLib: A Performant Quadratic Neural Network Library for Architecture Optimization and Design Exploration",
+    "year": 2022,
+    "venue": "MLSys",
+    "url": "https://proceedings.mlsys.org/paper_files/paper/2022/hash/6270a15843a2e06a95d3e3ad8b489e4b-Abstract.html",
+    "evidenceUrl": "https://proceedings.mlsys.org/paper_files/paper/2022/file/6270a15843a2e06a95d3e3ad8b489e4b-Paper.pdf",
+    "axes": [
+      "ai-arch-opt"
+    ],
+    "topics": [],
+    "why": "QuadraLib 在二次神经网络的反向传播中联合使用自动微分与符号微分，减少 GPU 上保留的中间张量。原文给出混合求导方法及训练时的 GPU 显存比较。",
+    "evidenceType": "MLSys 正式论文"
+  },
+  {
+    "key": "conf/mlsys/DesaiCS22",
+    "title": "Random Offset Block Embedding (ROBE) for compressed embedding tables in deep learning recommendation systems",
+    "year": 2022,
+    "venue": "MLSys",
+    "url": "https://proceedings.mlsys.org/paper_files/paper/2022/hash/1eb34d662b67a14e3511d0dfd78669be-Abstract.html",
+    "evidenceUrl": "https://proceedings.mlsys.org/paper_files/paper/2022/file/1eb34d662b67a14e3511d0dfd78669be-Paper.pdf",
+    "axes": [
+      "ai-arch-opt"
+    ],
+    "topics": [],
+    "why": "ROBE 将推荐模型的嵌入映射到共享数组的连续块，以合并访存改善缓存利用率。作者在单 GPU 上训练压缩的 DLRM，在相同准确率目标下比较推理吞吐。",
+    "evidenceType": "MLSys 正式论文"
+  },
+  {
+    "key": "conf/mlsys/PopeDCDBHXAD23",
+    "title": "Efficiently Scaling Transformer Inference",
+    "year": 2023,
+    "venue": "MLSys",
+    "url": "https://proceedings.mlsys.org/paper_files/paper/2023/hash/c4be71ab8d24cdfb45e3d06dbfca2780-Abstract-mlsys2023.html",
+    "evidenceUrl": "https://proceedings.mlsys.org/paper_files/paper/2023/hash/c4be71ab8d24cdfb45e3d06dbfca2780-Abstract-mlsys2023.html",
+    "axes": [
+      "ai-arch-opt"
+    ],
+    "topics": [
+      "ai-arch-opt.inference-serving",
+      "ai-arch-opt.attention-io"
+    ],
+    "why": "作者建立生成式 Transformer 推理成本模型，为 TPU v4 选择多维分片方案，并把多查询注意力的 KV 共享与分片相结合，在 PaLM 540B 上测量吞吐和延迟。",
+    "evidenceType": "MLSys 正式论文"
+  },
+  {
+    "key": "conf/mlsys/ZhangA25",
+    "title": "The Hidden Bloat in Machine Learning Systems",
+    "year": 2025,
+    "venue": "MLSys",
+    "url": "https://proceedings.mlsys.org/paper_files/paper/2025/hash/5321b1dabcd2be188d796c21b733e8c7-Abstract-Conference.html",
+    "evidenceUrl": "https://proceedings.mlsys.org/paper_files/paper/2025/hash/5321b1dabcd2be188d796c21b733e8c7-Abstract-Conference.html",
+    "axes": [
+      "ai-arch-opt"
+    ],
+    "topics": [],
+    "why": "Negativa-ML 根据实际机器学习工作负载定位并移除框架共享库中用不到的 CPU 与 GPU 代码。作者在四种框架上测量裁剪前后的代码体积、峰值显存和执行时间。",
+    "evidenceType": "MLSys 正式论文"
+  },
+  {
+    "key": "conf/mlsys/Zhu0CLPCLPWL25",
+    "title": "APOLLO: SGD-like Memory, AdamW-level Performance",
+    "year": 2025,
+    "venue": "MLSys",
+    "url": "https://proceedings.mlsys.org/paper_files/paper/2025/hash/437bc4ccafd3fc6d4289bd10940be42b-Abstract-Conference.html",
+    "evidenceUrl": "https://proceedings.mlsys.org/paper_files/paper/2025/file/437bc4ccafd3fc6d4289bd10940be42b-Paper-Conference.pdf",
+    "axes": [
+      "ai-arch-opt"
+    ],
+    "topics": [
+      "ai-arch-opt.low-precision"
+    ],
+    "why": "APOLLO 用随机投影和低秩状态近似学习率缩放，减少大模型训练中优化器占用的显存。作者还将方法与已有的 8 位权重量化组合，在单 GPU 上验证 LLaMA-7B 预训练。",
+    "evidenceType": "MLSys 正式论文"
+  },
+  {
+    "key": "conf/mlsys/0003WJKZDWN25",
+    "title": "Marconi: Prefix Caching for the Era of Hybrid LLMs",
+    "year": 2025,
+    "venue": "MLSys",
+    "url": "https://proceedings.mlsys.org/paper_files/paper/2025/hash/7c180af017258d239bac6248d1eb26ac-Abstract-Conference.html",
+    "evidenceUrl": "https://proceedings.mlsys.org/paper_files/paper/2025/hash/7c180af017258d239bac6248d1eb26ac-Abstract-Conference.html",
+    "axes": [
+      "ai-arch-opt"
+    ],
+    "topics": [
+      "ai-arch-opt.inference-serving"
+    ],
+    "why": "Marconi 针对混合架构大模型的前缀缓存，按预估复用机会及单位内存可节省的计算量决定准入与驱逐，并在推理工作负载上比较首个词元延迟。",
+    "evidenceType": "MLSys 正式论文"
+  },
+  {
+    "key": "conf/mlsys/Su0LAJZSGP25",
+    "title": "Seesaw: High-throughput LLM Inference via Model Re-sharding",
+    "year": 2025,
+    "venue": "MLSys",
+    "url": "https://proceedings.mlsys.org/paper_files/paper/2025/hash/cbc4ab80cd77aa0eb87da062fbcddb46-Abstract-Conference.html",
+    "evidenceUrl": "https://proceedings.mlsys.org/paper_files/paper/2025/hash/cbc4ab80cd77aa0eb87da062fbcddb46-Abstract-Conference.html",
+    "axes": [
+      "ai-arch-opt"
+    ],
+    "topics": [
+      "ai-arch-opt.inference-serving"
+    ],
+    "why": "Seesaw 为大模型的预填充与解码采用不同的模型分片策略，通过分层 KV 缓冲和减少阶段切换的调度控制重分片开销，并测量端到端推理吞吐。",
+    "evidenceType": "MLSys 正式论文"
+  },
+  {
+    "key": "mlsys/2026/236f915dd02af4f11927f67330b21d4b",
+    "title": "ExecuTorch - A Unified PyTorch Solution to Run ML Models On-Device",
+    "year": 2026,
+    "venue": "MLSys",
+    "url": "https://proceedings.mlsys.org/paper_files/paper/2026/hash/236f915dd02af4f11927f67330b21d4b-Abstract-Conference.html",
+    "evidenceUrl": "https://proceedings.mlsys.org/paper_files/paper/2026/file/236f915dd02af4f11927f67330b21d4b-Paper-Conference.pdf",
+    "axes": [
+      "ai-arch-opt",
+      "ai-codesign"
+    ],
+    "topics": [
+      "ai-arch-opt.hardware-aware-search",
+      "ai-codesign.compiler"
+    ],
+    "why": "ExecuTorch 将 PyTorch 模型图逐步转换并划分子图，由可插拔后端把适合的部分交给设备上的专用加速器执行；原文给出后端委托与异构硬件部署机制。",
+    "evidenceType": "MLSys 正式论文"
+  },
+  {
+    "key": "mlsys/2026/c6ee784cbe46d854843e4c883a3321ef",
+    "title": "BLASST: Dynamic BLocked Attention Sparsity via Softmax Thresholding",
+    "year": 2026,
+    "venue": "MLSys",
+    "url": "https://proceedings.mlsys.org/paper_files/paper/2026/hash/c6ee784cbe46d854843e4c883a3321ef-Abstract-Conference.html",
+    "evidenceUrl": "https://proceedings.mlsys.org/paper_files/paper/2026/hash/c6ee784cbe46d854843e4c883a3321ef-Abstract-Conference.html",
+    "axes": [
+      "ai-arch-opt"
+    ],
+    "topics": [
+      "ai-arch-opt.attention-io",
+      "ai-arch-opt.sparse-mapping",
+      "ai-arch-opt.kernels"
+    ],
+    "why": "BLASST 在 GPU 注意力内核中根据在线 softmax 的统计量判定可跳过的块，同时省去对应的 softmax、值矩阵块读取和矩阵乘法；论文分别实测预填充与解码。",
+    "evidenceType": "MLSys 正式论文"
+  },
+  {
+    "key": "mlsys/2026/e27ea0cd50b798ff8942caf9203f0992",
+    "title": "LEANN: A Low-Storage Overhead Vector Index",
+    "year": 2026,
+    "venue": "MLSys",
+    "url": "https://proceedings.mlsys.org/paper_files/paper/2026/hash/e27ea0cd50b798ff8942caf9203f0992-Abstract-Conference.html",
+    "evidenceUrl": "https://proceedings.mlsys.org/paper_files/paper/2026/file/e27ea0cd50b798ff8942caf9203f0992-Paper-Conference.pdf",
+    "axes": [
+      "ai-arch-opt"
+    ],
+    "topics": [
+      "ai-arch-opt.inference-serving"
+    ],
+    "why": "LEANN 用检索时按需重算嵌入换取更小的向量索引，并把跨图搜索步骤的嵌入计算动态成批执行以提高 GPU 利用率。原文评测的是向量检索与 RAG 的存储和查询延迟。",
+    "evidenceType": "MLSys 正式论文"
+  },
+  {
+    "key": "mlsys/2026/698cfaf72a208aef2e78bcac55b74328",
+    "title": "StreamDiffusionV2: A Streaming System for Dynamic and Interactive Video Generation",
+    "year": 2026,
+    "venue": "MLSys",
+    "url": "https://proceedings.mlsys.org/paper_files/paper/2026/hash/698cfaf72a208aef2e78bcac55b74328-Abstract-Conference.html",
+    "evidenceUrl": "https://proceedings.mlsys.org/paper_files/paper/2026/hash/698cfaf72a208aef2e78bcac55b74328-Abstract-Conference.html",
+    "axes": [
+      "ai-arch-opt"
+    ],
+    "topics": [
+      "ai-arch-opt.inference-serving",
+      "ai-arch-opt.attention-io"
+    ],
+    "why": "StreamDiffusionV2 将视频扩散推理的批调度与帧时限结合，用滚动 KV 缓存复用状态，并跨 GPU 对去噪步骤和网络层做流水线并行，在四张 H100 上测量帧率。",
+    "evidenceType": "MLSys 正式论文"
+  }
+]

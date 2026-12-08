@@ -1,0 +1,168 @@
+{
+  "2018": {},
+  "2019": {},
+  "2020": {},
+  "2021": {
+    "awardsUrl": "https://mlsys.org/Conferences/2021/BestPapers",
+    "papers": [
+      {
+        "title": "A Deep Learning Based Cost Model for Automatic Code Optimization",
+        "label": "Outstanding Paper Award",
+        "paperUrl": "https://proceedings.mlsys.org/paper_files/paper/2021/hash/d9387b6d643efb25132be36f7b908d96-Abstract.html"
+      },
+      {
+        "title": "Cortex: A Compiler for Recursive Deep Learning Models",
+        "label": "Outstanding Paper Award",
+        "paperUrl": "https://proceedings.mlsys.org/paper_files/paper/2021/hash/eca986d585a03890a412587a2f5ccb43-Abstract.html"
+      },
+      {
+        "title": "Data Movement Is All You Need: A Case Study on Optimizing Transformers",
+        "label": "Outstanding Paper Award",
+        "paperUrl": "https://proceedings.mlsys.org/paper_files/paper/2021/hash/bc86e95606a6392f51f95a8de106728d-Abstract.html"
+      },
+      {
+        "title": "In-network Aggregation for Shared Machine Learning Clusters",
+        "label": "Outstanding Paper Award",
+        "paperUrl": "https://proceedings.mlsys.org/paper_files/paper/2021/hash/5c6614ea3b58bfdc092981678c2c2a88-Abstract.html"
+      },
+      {
+        "title": "TT-Rec: Tensor Train Compression for Deep Learning Recommendation Models",
+        "label": "Outstanding Paper Award",
+        "paperUrl": "https://proceedings.mlsys.org/paper_files/paper/2021/hash/1c4534ff58dab447545594c4863239b3-Abstract.html"
+      }
+    ]
+  },
+  "2022": {
+    "awardsUrl": "https://mlsys.org/virtual/2022/awards_detail",
+    "papers": [
+      {
+        "title": "GPU Semiring Primitives for Sparse Neighborhood Methods",
+        "label": "Outstanding Paper Award",
+        "paperUrl": "https://proceedings.mlsys.org/paper_files/paper/2022/hash/acd593d2db87a799a8d3da5a860c028e-Abstract.html"
+      },
+      {
+        "title": "ML-EXray: Visibility into ML Deployment on the Edge",
+        "label": "Outstanding Paper Award",
+        "paperUrl": "https://proceedings.mlsys.org/paper_files/paper/2022/hash/c04f25be56ab86371563568dce31808f-Abstract.html"
+      },
+      {
+        "title": "Pathways: Asynchronous Distributed Dataflow for ML",
+        "label": "Outstanding Paper Award",
+        "paperUrl": "https://proceedings.mlsys.org/paper_files/paper/2022/hash/37385144cac01dff38247ab11c119e3c-Abstract.html"
+      },
+      {
+        "title": "QuadraLib: A Performant Quadratic Neural Network Library for Architecture Optimization and Design Exploration",
+        "label": "Outstanding Paper Award",
+        "paperUrl": "https://proceedings.mlsys.org/paper_files/paper/2022/hash/6270a15843a2e06a95d3e3ad8b489e4b-Abstract.html"
+      },
+      {
+        "title": "Random Offset Block Embedding (ROBE) for compressed embedding tables in deep learning recommendation systems",
+        "label": "Outstanding Paper Award",
+        "paperUrl": "https://proceedings.mlsys.org/paper_files/paper/2022/hash/1eb34d662b67a14e3511d0dfd78669be-Abstract.html"
+      }
+    ]
+  },
+  "2023": {
+    "awardsUrl": "https://mlsys.org/Conferences/2023/AcceptedPapers",
+    "papers": [
+      {
+        "title": "Efficiently Scaling Transformer Inference",
+        "label": "Outstanding Paper Award",
+        "paperUrl": "https://proceedings.mlsys.org/paper_files/paper/2023/hash/c4be71ab8d24cdfb45e3d06dbfca2780-Abstract-mlsys2023.html"
+      },
+      {
+        "title": "Validating Large Language Models with ReLM",
+        "label": "Outstanding Paper Award",
+        "paperUrl": "https://proceedings.mlsys.org/paper_files/paper/2023/hash/93c7d9da61ccb2a60ac047e92787c3ef-Abstract-mlsys2023.html"
+      },
+      {
+        "title": "Virtual Machine Allocation with Lifetime Predictions",
+        "label": "Outstanding Paper Award",
+        "paperUrl": "https://proceedings.mlsys.org/paper_files/paper/2023/hash/48eb2c79643df5cb7d125945238bd7d0-Abstract-mlsys2023.html"
+      }
+    ]
+  },
+  "2024": {
+    "awardsUrl": "https://mlsys.org/Conferences/2024/AcceptedPapers",
+    "papers": [
+      {
+        "title": "AWQ: Activation-aware Weight Quantization for On-Device LLM Compression and Acceleration",
+        "label": "Best Paper Award",
+        "paperUrl": "https://proceedings.mlsys.org/paper_files/paper/2024/hash/42a452cbafa9dd64e9ba4aa95cc1ef21-Abstract-Conference.html"
+      }
+    ]
+  },
+  "2025": {
+    "awardsUrl": "https://mlsys.org/Conferences/2025/AcceptedPapers",
+    "papers": [
+      {
+        "title": "FlashInfer: Efficient and Customizable Attention Engine for LLM Inference Serving",
+        "label": "Outstanding Paper Award",
+        "paperUrl": "https://proceedings.mlsys.org/paper_files/paper/2025/hash/dbf02b21d77409a2db30e56866a8ab3a-Abstract-Conference.html"
+      },
+      {
+        "title": "The Hidden Bloat in Machine Learning Systems",
+        "label": "Outstanding Paper Award",
+        "paperUrl": "https://proceedings.mlsys.org/paper_files/paper/2025/hash/5321b1dabcd2be188d796c21b733e8c7-Abstract-Conference.html"
+      },
+      {
+        "title": "APOLLO: SGD-like Memory, AdamW-level Performance",
+        "label": "Outstanding Paper Honorable Mention",
+        "paperUrl": "https://proceedings.mlsys.org/paper_files/paper/2025/hash/437bc4ccafd3fc6d4289bd10940be42b-Abstract-Conference.html"
+      },
+      {
+        "title": "COMET: Fine-grained Computation-communication Overlapping for Mixture-of-Experts",
+        "label": "Outstanding Paper Honorable Mention",
+        "paperUrl": "https://proceedings.mlsys.org/paper_files/paper/2025/hash/e27ea0cd50b798ff8942caf9203f0992-Abstract-Conference.html"
+      },
+      {
+        "title": "LAVA: Lifetime-Aware VM Allocation with Learned Distributions and Adaptation to Mispredictions",
+        "label": "Outstanding Paper Honorable Mention",
+        "paperUrl": "https://proceedings.mlsys.org/paper_files/paper/2025/hash/9de62e421d58234dbf773abf43268630-Abstract-Conference.html"
+      },
+      {
+        "title": "Marconi: Prefix Caching for the Era of Hybrid LLMs",
+        "label": "Outstanding Paper Honorable Mention",
+        "paperUrl": "https://proceedings.mlsys.org/paper_files/paper/2025/hash/7c180af017258d239bac6248d1eb26ac-Abstract-Conference.html"
+      },
+      {
+        "title": "Seesaw: High-throughput LLM Inference via Model Re-sharding",
+        "label": "Outstanding Paper Honorable Mention",
+        "paperUrl": "https://proceedings.mlsys.org/paper_files/paper/2025/hash/cbc4ab80cd77aa0eb87da062fbcddb46-Abstract-Conference.html"
+      }
+    ]
+  },
+  "2026": {
+    "awardsUrl": "https://mlsys.org/media/mlsys-2026/best-papers/Best-Research-Paper-LEANN.pdf#page=1",
+    "papers": [
+      {
+        "title": "ExecuTorch - A Unified PyTorch Solution to Run ML Models On-Device",
+        "label": "Best Industry Paper Award",
+        "paperUrl": "https://proceedings.mlsys.org/paper_files/paper/2026/hash/236f915dd02af4f11927f67330b21d4b-Abstract-Conference.html",
+        "url": "https://mlsys.org/media/mlsys-2026/best-papers/Best-Industry-Paper-ExecuTorch.pdf#page=1",
+        "track": "Industry"
+      },
+      {
+        "title": "BLASST: Dynamic BLocked Attention Sparsity via Softmax Thresholding",
+        "label": "Best Research Paper Award",
+        "paperUrl": "https://proceedings.mlsys.org/paper_files/paper/2026/hash/c6ee784cbe46d854843e4c883a3321ef-Abstract-Conference.html",
+        "url": "https://mlsys.org/media/mlsys-2026/best-papers/Best-Research-Paper-BLASST.pdf#page=1",
+        "track": "Research"
+      },
+      {
+        "title": "LEANN: A Low-Storage Overhead Vector Index",
+        "label": "Best Research Paper Award",
+        "paperUrl": "https://proceedings.mlsys.org/paper_files/paper/2026/hash/e27ea0cd50b798ff8942caf9203f0992-Abstract-Conference.html",
+        "url": "https://mlsys.org/media/mlsys-2026/best-papers/Best-Research-Paper-LEANN.pdf#page=1",
+        "track": "Research"
+      },
+      {
+        "title": "StreamDiffusionV2: A Streaming System for Dynamic and Interactive Video Generation",
+        "label": "Best Research Paper Award",
+        "paperUrl": "https://proceedings.mlsys.org/paper_files/paper/2026/hash/698cfaf72a208aef2e78bcac55b74328-Abstract-Conference.html",
+        "url": "https://mlsys.org/media/mlsys-2026/best-papers/Best-Research-Paper-StreamDiffusionV2.pdf#page=1",
+        "track": "Research"
+      }
+    ]
+  }
+}

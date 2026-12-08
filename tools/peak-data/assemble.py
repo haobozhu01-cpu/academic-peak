@@ -124,6 +124,8 @@ def conference_ok(r, venue, aliases, procs):
 
 def choose_venue(r, venues, aliases, linked, procs):
     s = r["stream"]
+    if s == "conf/mlsys":
+        return None  # The official MLSys volumes are imported by mlsys.py.
     if FRONT.search(r["title"]) or REVIEW.search(r["title"]):
         return None
     if r["type"] == "article":
@@ -180,6 +182,13 @@ def build(beg, end, allow_partial=False):
         else:
             external_files.append(works)
             ext_stats[ident] = {"status": "observed", **status}
+    if "conf/mlsys" in venues:
+        mlsys_dir = ROOT / f"mlsys-{beg}-{end}"
+        if (mlsys_dir / "report.json").is_file() and (mlsys_dir / "works.jsonl.gz").is_file():
+            ext_stats["conf/mlsys"] = json.loads((mlsys_dir / "report.json").read_text())
+            external_files.append(mlsys_dir / "works.jsonl.gz")
+        elif not allow_partial:
+            raise RuntimeError("Missing official MLSys proceedings")
     dtco_dir = ROOT / f"dtco-{beg}-{end}"
     dtco_report = dtco_dir / "report.json"
     if dtco_report.exists():
@@ -298,7 +307,7 @@ def build(beg, end, allow_partial=False):
             with gzip.open(fn, "rt") as src:
                 for line in src:
                     r = json.loads(line)
-                    if FRONT.search(r["title"]) or REVIEW.search(r["title"]):
+                    if r["venue"] != "conf/mlsys" and (FRONT.search(r["title"]) or REVIEW.search(r["title"])):
                         excluded += 1
                         continue
                     for a in r["authors"]:
@@ -308,7 +317,8 @@ def build(beg, end, allow_partial=False):
     if total < 1000:
         raise RuntimeError("Unexpectedly small input. Previous snapshot retained.")
     notes = [
-        "CCF 第七版 A 类 95 项、B 类 245 项，两个期刊跨方向重复列出；去重后 338 个刊会，另设 ISSCC、JSSC、Nature Electronics 以及只纳入具有逐篇 DTCO 证据的 IEDM 和 VLSI Symposium。",
+        "CCF 第七版 A 类 95 项、B 类 245 项，两个期刊跨方向重复列出。去重后 338 个刊会，另设 ISSCC、JSSC、Nature Electronics、MLSys，以及只纳入具有逐篇 DTCO 证据的 IEDM 和 VLSI Symposium。",
+        "MLSys 按官方逐卷正式论文收录，2018 年 SysML 仅接受非存档稿件，正式卷从 2019 年开始。作者身份按对应论文的 DBLP 记录或题名及完整有序署名吻合的预印本核验。",
         "DBLP 按出版年份读取。主会议用会议录、分卷、页码和 DOI 稿型筛查；混合卷有些论文缺少稿型，无法逐篇确认正式长文。统计为可识别的研究论文候选集。",
         "期刊使用 DBLP 或 Crossref 的文章类型并剔除可识别的综述、编者按、更正等；Nature Electronics 额外按出版社的 Article 目录核对。",
         "保留来源原署名与原顺序。无稳定 ID 的署名和无作者的书目仍收录，作者榜只计入可消歧身份。跨来源以 DOI、DBLP PID 或 ORCID 对齐。",
@@ -343,6 +353,7 @@ def build(beg, end, allow_partial=False):
                 ),
             ),
             dict(name="IEDM 官方会议议程", url="https://ieee-iedm.org/"),
+            dict(name="MLSys 官方论文集", url="https://proceedings.mlsys.org/"),
             dict(
                 name="VLSI Symposium 官方技术议程",
                 url="https://archive.vlsisymposium.org/",

@@ -1,0 +1,177 @@
+[
+  {
+    "key": "conf/asplos/Anand0GA24",
+    "title": "Skip It: Take Control of Your Cache!",
+    "year": 2024,
+    "venue": "ASPLOS",
+    "doi": "10.1145/3620665.3640407",
+    "url": "https://dblp.org/rec/conf/asplos/Anand0GA24",
+    "evidenceUrl": "https://cores.inf.ethz.ch/files/SkipIt.pdf",
+    "axes": [
+      "digital"
+    ],
+    "topics": [
+      "digital.cpu",
+      "digital.memory"
+    ],
+    "why": "作者在 BOOM 乱序 RISC-V 处理器上实现两种由软件控制缓存行写回的指令和配套微体系结构，再利用缓存状态减少冗余写回。",
+    "evidenceType": "ETH 研究团队公开的 ASPLOS 论文"
+  },
+  {
+    "key": "conf/isca/KhademKZPGDTFMS25",
+    "title": "DX100: Programmable Data Access Accelerator for Indirection",
+    "year": 2025,
+    "venue": "ISCA",
+    "doi": "10.1145/3695053.3731015",
+    "url": "https://dblp.org/rec/conf/isca/KhademKZPGDTFMS25",
+    "evidenceUrl": "https://deepblue.lib.umich.edu/bitstream/handle/2027.42/198624/3695053.3731015.pdf?sequence=1",
+    "axes": [
+      "digital"
+    ],
+    "topics": [
+      "digital.memory"
+    ],
+    "why": "DX100 在靠近内存控制器的位置执行可编程的间接访存，重排和合并成批请求以提高 DRAM 行缓冲命中率和带宽利用率。",
+    "evidenceType": "密歇根大学机构库收录的 ISCA 论文"
+  },
+  {
+    "key": "conf/asplos/Strati0K25",
+    "title": "PCcheck: Persistent Concurrent Checkpointing for ML",
+    "year": 2025,
+    "venue": "ASPLOS",
+    "doi": "10.1145/3669940.3707255",
+    "url": "https://dblp.org/rec/conf/asplos/Strati0K25",
+    "evidenceUrl": "https://github.com/eth-easl/pccheck",
+    "axes": [
+      "ai-arch-opt"
+    ],
+    "topics": [
+      "ai-arch-opt.parallel-training"
+    ],
+    "why": "PCcheck 将机器学习训练状态切成块，让 GPU 到 CPU 的复制、CPU 到持久存储的写入与后续训练并发，以减少检查点阻塞训练的时间。",
+    "evidenceType": "ETH 作者团队公开的 ASPLOS 实现与论文"
+  },
+  {
+    "key": "conf/isca/JiangSGAYD25",
+    "title": "RAGO: Systematic Performance Optimization for Retrieval-Augmented Generation Serving",
+    "year": 2025,
+    "venue": "ISCA",
+    "doi": "10.1145/3695053.3731093",
+    "url": "https://dblp.org/rec/conf/isca/JiangSGAYD25",
+    "evidenceUrl": "https://github.com/google/rago/blob/release/README.md",
+    "axes": [
+      "ai-arch-opt"
+    ],
+    "topics": [
+      "ai-arch-opt.inference-serving",
+      "ai-arch-opt.hardware-aware-search"
+    ],
+    "why": "RAGO 分别描述检索与生成阶段的性能，再针对给定模型和机器搜索任务放置、资源分配与批处理策略，以比较首 token 时延和服务吞吐。",
+    "evidenceType": "作者公开的 ISCA 论文与参考实现"
+  },
+  {
+    "key": "conf/isca/TanCAWH26",
+    "title": "Approaching Shannon Bound with Lossless LLM Weight Compression",
+    "year": 2026,
+    "venue": "ISCA",
+    "doi": "10.1109/isca66397.2026.00024",
+    "url": "https://dblp.org/rec/conf/isca/TanCAWH26",
+    "evidenceUrl": "https://arxiv.org/abs/2606.15789",
+    "axes": [
+      "ai-arch-opt"
+    ],
+    "topics": [
+      "ai-arch-opt.kernels",
+      "ai-arch-opt.inference-serving"
+    ],
+    "why": "作者在 GPU 推理时按矩阵乘法的分块次序即时无损解压权重，并将该内核接入 SGLang，检验显存占用和可处理的批大小。",
+    "evidenceType": "ISCA 正式书目与作者公开稿"
+  },
+  {
+    "key": "conf/asplos/PanYYM26",
+    "title": "SNIP: An Adaptive Mixed Precision Framework for Subbyte Large Language Model Training",
+    "year": 2026,
+    "venue": "ASPLOS",
+    "doi": "10.1145/3779212.3790223",
+    "url": "https://dblp.org/rec/conf/asplos/PanYYM26",
+    "evidenceUrl": "https://arxiv.org/abs/2602.01410",
+    "axes": [
+      "ai-arch-opt"
+    ],
+    "topics": [
+      "ai-arch-opt.low-precision"
+    ],
+    "why": "SNIP 面向支持低于八位精度运算的 GPU，根据前向损失和反向梯度的误差指标，自适应选择大语言模型训练中各层矩阵乘法的精度。",
+    "evidenceType": "ASPLOS 正式书目与作者公开稿"
+  },
+  {
+    "key": "conf/dac/LiuBXYYZYHY25",
+    "title": "LLMShare: Optimizing LLM Inference Serving with Hardware Architecture Exploration",
+    "year": 2025,
+    "venue": "DAC",
+    "doi": "10.1109/dac63849.2025.11132534",
+    "url": "https://dblp.org/rec/conf/dac/LiuBXYYZYHY25",
+    "evidenceUrl": "https://research.cuhk.edu.hk/en/publications/llmshare-optimizing-llm-inference-serving-with-hardware-architect/",
+    "axes": [
+      "ai-arch-opt"
+    ],
+    "topics": [
+      "ai-arch-opt.inference-serving",
+      "ai-arch-opt.hardware-aware-search"
+    ],
+    "why": "LLMShare 对预填充和解码阶段分别建模，搜索满足两阶段计算与带宽需求的硬件配置，使用模拟器比较推理性能和成本。",
+    "evidenceType": "香港中文大学机构库收录的 DAC 论文"
+  },
+  {
+    "key": "conf/dac/PuL0HLC024",
+    "title": "Lesyn: Placement-aware Logic Resynthesis for Non-Integer Multiple-Cell-Height Designs",
+    "year": 2024,
+    "venue": "DAC",
+    "doi": "10.1145/3649329.3656243",
+    "url": "https://dblp.org/rec/conf/dac/PuL0HLC024",
+    "evidenceUrl": "https://www.cse.cuhk.edu.hk/~byu/papers/C220-DAC2024-Lesyn.pdf",
+    "axes": [
+      "eda"
+    ],
+    "topics": [
+      "eda.synthesis",
+      "eda.placement"
+    ],
+    "why": "Lesyn 在使用不同高度标准单元的芯片设计中联动逻辑重综合与布局。工具在替换逻辑实现时考虑单元的可放置位置。",
+    "evidenceType": "作者实验室公开的 DAC 论文"
+  },
+  {
+    "key": "conf/dac/HsuPPDXC25",
+    "title": "TransRoute: A Novel Hierarchical Transistor-Level Routing Framework Beyond Standard-Cell Methodology",
+    "year": 2025,
+    "venue": "DAC",
+    "doi": "10.1109/dac63849.2025.11132558",
+    "url": "https://dblp.org/rec/conf/dac/HsuPPDXC25",
+    "evidenceUrl": "https://ieeexplore.ieee.org/abstract/document/11132558",
+    "axes": [
+      "eda"
+    ],
+    "topics": [
+      "eda.routing"
+    ],
+    "why": "TransRoute 在晶体管层次进行分层布线，在不预先限定为固定标准单元的设计中比较连线总长和器件利用率。",
+    "evidenceType": "IEEE 正式 DAC 论文"
+  },
+  {
+    "key": "conf/icml/AroraEZTA0RR24",
+    "title": "Simple linear attention language models balance the recall-throughput tradeoff",
+    "year": 2024,
+    "venue": "ICML",
+    "url": "https://dblp.org/rec/conf/icml/AroraEZTA0RR24",
+    "evidenceUrl": "https://proceedings.mlr.press/v235/arora24a.html",
+    "axes": [
+      "ai-arch-opt"
+    ],
+    "topics": [
+      "ai-arch-opt.attention-io",
+      "ai-arch-opt.kernels"
+    ],
+    "why": "BASED 将线性注意力与滑动窗口注意力组合。作者为线性注意力编写面向 GPU 的并行内核，并分别测量提示词处理与自回归解码的吞吐表现。",
+    "evidenceType": "PMLR 正式 ICML 论文与作者 GPU 内核实验"
+  }
+]

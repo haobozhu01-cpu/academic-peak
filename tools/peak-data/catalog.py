@@ -206,6 +206,11 @@ def main():
                 url=url,
             )
         )
+    rows.append(dict(
+        id="conf/mlsys", name="MLSys", fullName="Conference on Machine Learning and Systems",
+        kind="conference", area="机器学习系统", level="补充", stream=None,
+        dblpStream="conf/mlsys", url="https://proceedings.mlsys.org/",
+    ))
     doc = dict(
         edition="CCF 第七版（2026年3月正式版）",
         listingCount=listed,

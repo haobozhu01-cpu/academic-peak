@@ -1,7 +1,7 @@
 {
   "version": 1,
   "scope": "仅涵盖列出的会议、年份和轨道。Oral 与 Spotlight 取自官方录用决定。奖项按当届官方公告逐篇核对，含当届论文荣誉提名。普通海报、主旨和邀请报告、外部联合展示及往届论文时间检验奖均不在本表。",
-  "matching": "AI 会议按当届 OpenReview 论文标识去重，硬件会议用 IEEE/ACM 的原会议 DOI。各项认定单独成行；硬件奖不附带 Oral 或 Spotlight 身份。",
+  "matching": "AI 会议按当届 OpenReview 论文标识去重，硬件会议用 IEEE/ACM 的原会议 DOI。MLSys 以当届正式论文集条目关联。各项认定单独成行，论文获奖与展示形式分别核查。",
   "editions": [
     {
       "venue": "ICLR",
@@ -183,6 +183,147 @@
       "includedLabels": {
         "Best Student Paper Award (Circuits)": 1
       }
+    },
+    {
+      "venue": "MLSys",
+      "year": 2018,
+      "labelRows": 0,
+      "decisionCounts": null,
+      "distinctAcceptedPapersInTracks": null,
+      "includedTracks": [],
+      "includedLabels": {},
+      "programUrl": "https://mlsys.org/Conferences/2018",
+      "coverageType": "unverified-awards",
+      "scope": "尚未从该届公开主办方材料核实论文获奖名单。"
+    },
+    {
+      "venue": "MLSys",
+      "year": 2019,
+      "labelRows": 0,
+      "decisionCounts": null,
+      "distinctAcceptedPapersInTracks": null,
+      "includedTracks": [],
+      "includedLabels": {},
+      "programUrl": "https://mlsys.org/Conferences/2019",
+      "coverageType": "unverified-awards",
+      "scope": "尚未从该届公开主办方材料核实论文获奖名单。"
+    },
+    {
+      "venue": "MLSys",
+      "year": 2020,
+      "labelRows": 0,
+      "decisionCounts": null,
+      "distinctAcceptedPapersInTracks": null,
+      "includedTracks": [],
+      "includedLabels": {},
+      "programUrl": "https://mlsys.org/Conferences/2020",
+      "coverageType": "unverified-awards",
+      "scope": "尚未从该届公开主办方材料核实论文获奖名单。"
+    },
+    {
+      "venue": "MLSys",
+      "year": 2021,
+      "labelRows": 5,
+      "decisionCounts": null,
+      "distinctAcceptedPapersInTracks": null,
+      "includedTracks": [
+        "Conference"
+      ],
+      "includedLabels": {
+        "Outstanding Paper Award": 5
+      },
+      "programUrl": "https://mlsys.org/Conferences/2021",
+      "coverageType": "verified-paper-awards",
+      "awardsUrl": "https://mlsys.org/Conferences/2021/BestPapers",
+      "scope": "按该届官方奖项目录或证书逐篇核对，保留奖项原名。每篇论文的展示安排另计。"
+    },
+    {
+      "venue": "MLSys",
+      "year": 2022,
+      "labelRows": 5,
+      "decisionCounts": null,
+      "distinctAcceptedPapersInTracks": null,
+      "includedTracks": [
+        "Conference"
+      ],
+      "includedLabels": {
+        "Outstanding Paper Award": 5
+      },
+      "programUrl": "https://mlsys.org/Conferences/2022",
+      "coverageType": "verified-paper-awards",
+      "awardsUrl": "https://mlsys.org/virtual/2022/awards_detail",
+      "scope": "按该届官方奖项目录或证书逐篇核对，保留奖项原名。每篇论文的展示安排另计。"
+    },
+    {
+      "venue": "MLSys",
+      "year": 2023,
+      "labelRows": 3,
+      "decisionCounts": null,
+      "distinctAcceptedPapersInTracks": null,
+      "includedTracks": [
+        "Conference"
+      ],
+      "includedLabels": {
+        "Outstanding Paper Award": 3
+      },
+      "programUrl": "https://mlsys.org/Conferences/2023",
+      "coverageType": "verified-paper-awards",
+      "awardsUrl": "https://mlsys.org/Conferences/2023/AcceptedPapers",
+      "scope": "按该届官方奖项目录或证书逐篇核对，保留奖项原名。每篇论文的展示安排另计。"
+    },
+    {
+      "venue": "MLSys",
+      "year": 2024,
+      "labelRows": 1,
+      "decisionCounts": null,
+      "distinctAcceptedPapersInTracks": null,
+      "includedTracks": [
+        "Conference"
+      ],
+      "includedLabels": {
+        "Best Paper Award": 1
+      },
+      "programUrl": "https://mlsys.org/Conferences/2024",
+      "coverageType": "verified-paper-awards",
+      "awardsUrl": "https://mlsys.org/Conferences/2024/AcceptedPapers",
+      "scope": "按该届官方奖项目录或证书逐篇核对，保留奖项原名。每篇论文的展示安排另计。"
+    },
+    {
+      "venue": "MLSys",
+      "year": 2025,
+      "labelRows": 7,
+      "decisionCounts": null,
+      "distinctAcceptedPapersInTracks": null,
+      "includedTracks": [
+        "Conference"
+      ],
+      "includedLabels": {
+        "Outstanding Paper Award": 2,
+        "Outstanding Paper Honorable Mention": 5
+      },
+      "programUrl": "https://mlsys.org/Conferences/2025",
+      "coverageType": "verified-paper-awards",
+      "awardsUrl": "https://mlsys.org/Conferences/2025/AcceptedPapers",
+      "scope": "按该届官方奖项目录或证书逐篇核对，保留奖项原名。每篇论文的展示安排另计。"
+    },
+    {
+      "venue": "MLSys",
+      "year": 2026,
+      "labelRows": 4,
+      "decisionCounts": null,
+      "distinctAcceptedPapersInTracks": null,
+      "includedTracks": [
+        "Industry",
+        "Research"
+      ],
+      "includedLabels": {
+        "Best Industry Paper Award": 1,
+        "Best Research Paper Award": 3
+      },
+      "programUrl": "https://mlsys.org/Conferences/2026",
+      "coverageType": "verified-paper-awards",
+      "awardsUrl": "https://mlsys.org/media/mlsys-2026/best-papers/Best-Research-Paper-LEANN.pdf#page=1",
+      "scope": "按该届官方奖项目录或证书逐篇核对，保留奖项原名。每篇论文的展示安排另计。"
     }
   ]
 }

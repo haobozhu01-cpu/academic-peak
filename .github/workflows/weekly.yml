@@ -48,6 +48,13 @@ jobs:
           path: data/peak-source/citation-cache/crossref.sqlite
           key: peak-crossref-citations-v1-${{ github.run_id }}
           restore-keys: peak-crossref-citations-v1-
+      - name: Restore MLSys paper metadata
+        if: github.event_name == 'schedule' || inputs.refresh
+        uses: actions/cache@v4
+        with:
+          path: data/peak-source/mlsys-paper-cache
+          key: peak-mlsys-pages-v1-${{ github.run_id }}
+          restore-keys: peak-mlsys-pages-v1-
       - name: Refresh bibliographic evidence
         if: github.event_name == 'schedule' || inputs.refresh
         run: |

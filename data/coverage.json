@@ -7,12 +7,13 @@
   "through": "2026-12-08",
   "status": "partial",
   "complete": false,
-  "summary": "按所列口径收录 672,213 篇；主会议混合卷与当年出版数据存在覆盖缺口。",
-  "records": 672213,
+  "summary": "按所列口径收录 672,661 篇；主会议混合卷与当年出版数据存在覆盖缺口。",
+  "records": 672661,
   "duplicatesRemoved": 18,
   "excludedCandidates": 124200,
-  "worksWithoutAuthorID": 8535,
-  "unresolvedAuthors": 250788,
+  "worksWithoutAuthorID": 8613,
+  "worksWithoutByline": 116,
+  "unresolvedAuthors": 251971,
   "sources": [
     {
       "name": "CCF 第七版正式目录",
@@ -26,6 +27,10 @@
     {
       "name": "IEDM 官方会议议程",
       "url": "https://ieee-iedm.org/"
+    },
+    {
+      "name": "MLSys 官方论文集",
+      "url": "https://proceedings.mlsys.org/"
     },
     {
       "name": "VLSI Symposium 官方技术议程",
@@ -47,7 +52,8 @@
   "catalogListings": 340,
   "uniqueCcfVenues": 338,
   "notes": [
-    "CCF 第七版 A 类 95 项、B 类 245 项，两个期刊跨方向重复列出；去重后 338 个刊会，另设 ISSCC、JSSC、Nature Electronics 以及只纳入具有逐篇 DTCO 证据的 IEDM 和 VLSI Symposium。",
+    "CCF 第七版 A 类 95 项、B 类 245 项，两个期刊跨方向重复列出。去重后 338 个刊会，另设 ISSCC、JSSC、Nature Electronics、MLSys，以及只纳入具有逐篇 DTCO 证据的 IEDM 和 VLSI Symposium。",
+    "MLSys 按官方逐卷正式论文收录，2018 年 SysML 仅接受非存档稿件，正式卷从 2019 年开始。作者身份按对应论文的 DBLP 记录或题名及完整有序署名吻合的预印本核验。",
     "DBLP 按出版年份读取。主会议用会议录、分卷、页码和 DOI 稿型筛查；混合卷有些论文缺少稿型，无法逐篇确认正式长文。统计为可识别的研究论文候选集。",
     "期刊使用 DBLP 或 Crossref 的文章类型并剔除可识别的综述、编者按、更正等；Nature Electronics 额外按出版社的 Article 目录核对。",
     "保留来源原署名与原顺序。无稳定 ID 的署名和无作者的书目仍收录，作者榜只计入可消歧身份。跨来源以 DOI、DBLP PID 或 ORCID 对齐。",
@@ -7335,7 +7341,93 @@
           }
         }
       }
+    },
+    {
+      "id": "conf/mlsys",
+      "name": "MLSys",
+      "level": "补充",
+      "area": "机器学习系统",
+      "count": 448,
+      "byYear": {
+        "2017": 0,
+        "2018": 0,
+        "2019": 32,
+        "2020": 34,
+        "2021": 52,
+        "2022": 51,
+        "2023": 46,
+        "2024": 37,
+        "2025": 61,
+        "2026": 135
+      },
+      "status": "observed",
+      "detail": {
+        "status": "observed",
+        "source": "https://proceedings.mlsys.org/",
+        "nonArchival2018": "https://mlsys.org/Conferences/2018/",
+        "through": "2026-12-08",
+        "papers": 448,
+        "byYear": {
+          "2019": {
+            "papers": 32,
+            "proceedings": 32,
+            "signatures": 179,
+            "identifiedSignatures": 151,
+            "worksWithIdentifiedAuthor": 32
+          },
+          "2020": {
+            "papers": 34,
+            "proceedings": 34,
+            "signatures": 202,
+            "identifiedSignatures": 167,
+            "worksWithIdentifiedAuthor": 34
+          },
+          "2021": {
+            "papers": 52,
+            "proceedings": 52,
+            "signatures": 347,
+            "identifiedSignatures": 284,
+            "worksWithIdentifiedAuthor": 52
+          },
+          "2022": {
+            "papers": 51,
+            "proceedings": 51,
+            "signatures": 349,
+            "identifiedSignatures": 285,
+            "worksWithIdentifiedAuthor": 50
+          },
+          "2023": {
+            "papers": 46,
+            "proceedings": 46,
+            "signatures": 351,
+            "identifiedSignatures": 293,
+            "worksWithIdentifiedAuthor": 46
+          },
+          "2024": {
+            "papers": 37,
+            "proceedings": 37,
+            "signatures": 246,
+            "identifiedSignatures": 210,
+            "worksWithIdentifiedAuthor": 37
+          },
+          "2025": {
+            "papers": 61,
+            "proceedings": 61,
+            "signatures": 422,
+            "identifiedSignatures": 370,
+            "worksWithIdentifiedAuthor": 61
+          },
+          "2026": {
+            "papers": 135,
+            "same-work-preprint": 54,
+            "signatures": 1219,
+            "identifiedSignatures": 372,
+            "worksWithIdentifiedAuthor": 58,
+            "publisher": 77,
+            "reviewed-preprint": 4
+          }
+        }
+      }
     }
-  ],
-  "worksWithoutByline": 116
+  ]
 }

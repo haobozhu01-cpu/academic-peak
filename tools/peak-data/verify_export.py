@@ -7,6 +7,8 @@ from collections import Counter
 from pathlib import Path
 from urllib.parse import urlsplit
 
+from mlsys_focus import verified_topics
+
 
 def load(path):
     return json.loads(path.read_text(encoding='utf8'))
@@ -23,6 +25,7 @@ def verify(data):
     root = data.parent
     check([f['year'] for f in files] == list(range(manifest['firstYear'], manifest['lastYear']+1)), 'Missing year')
     counts, keys, dois = Counter(), set(), set()
+    mlsys_pages = {}
     for shard in files:
         path = root/shard['path']
         check(path.stat().st_size == shard['bytes'] and hashlib.sha256(path.read_bytes()).hexdigest() == shard['sha256'], path)
@@ -36,6 +39,13 @@ def verify(data):
                 check(key not in keys and work['year'] == shard['year'] and work['title'].strip(), key)
                 check('abstract' not in work and 'rating' not in work, key)
                 check(isinstance(work['authors'], list), key)
+                if work['venue'] == 'conf/mlsys':
+                    url = work['url']
+                    check(urlsplit(url).hostname == 'proceedings.mlsys.org' and url not in mlsys_pages, f'MLSys paper URL: {key}')
+                    check(work['authors'] and all(a.get('name') for a in work['authors']), f'MLSys byline: {key}')
+                    if 'mlsysFocus' in work:
+                        check(work['mlsysFocus']['url'] == url and verified_topics(work), f'MLSys topic evidence: {key}')
+                    mlsys_pages[url] = key
                 keys.add(key)
                 if work.get('doi'):
                     doi = work['doi'].casefold()
@@ -111,6 +121,16 @@ def verify(data):
     check(all(r['key'] in keys and r['basis'] in ('title','abstract') and urlsplit(r['evidenceUrl']).scheme in ('http','https') for r in dtco['papers']), 'DTCO evidence')
     evidence = load(root/manifest['recognitionPath'])
     check(Counter(r['label'] for r in evidence) == manifest['recognitionCounts'], 'Recognition count mismatch')
+    mlsys_awards = [r for r in evidence if r['venue'] == 'MLSys' and manifest['firstYear'] <= r['year'] <= manifest['lastYear']]
+    if mlsys_pages:
+        registered = load(Path(__file__).with_name('mlsys-awards.json'))
+        expected = {(int(year), paper['paperUrl'], paper['label']) for year, edition in registered.items()
+                    if manifest['firstYear'] <= int(year) <= manifest['lastYear'] for paper in edition.get('papers', [])}
+        actual = [(r['year'], r['paperUrl'], r['label']) for r in mlsys_awards]
+        check(expected <= set(actual) and len(actual) == len(set(actual)), 'Missing or duplicate registered MLSys honor')
+    for award in mlsys_awards:
+        check(award['inCorpus'] and mlsys_pages.get(award['paperUrl']) == award['corpusKey'],
+              f"MLSys award must link to the exact proceedings paper: {award['title']}")
     curated = load(root/manifest['curatedPath'])
     check(len(curated) == manifest['curatedCount'], 'Curated count mismatch')
     for item in evidence + curated:

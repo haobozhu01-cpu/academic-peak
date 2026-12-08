@@ -17,8 +17,8 @@ from dtco_analysis import append_if_eligible, report as dtco_report
 HERE = Path(__file__).resolve().parent
 FIELDS = ('key', 'doi', 'year', 'title', 'venue', 'authors', 'type', 'url',
           'listedVenues', 'section', 'sectionUrl', 'publishedDate', 'evidence',
-          'researchSource', 'abstractSource', 'abstractDoi', 'identitySource', 'originalResearch')
-AUTHOR_FIELDS = ('name', 'id', 'orcid')
+          'researchSource', 'abstractSource', 'abstractDoi', 'identitySource', 'originalResearch', 'mlsysFocus')
+AUTHOR_FIELDS = ('name', 'id', 'orcid', 'publishedName', 'identitySource')
 AXES = {'analog':'模拟电路设计', 'digital':'数字集成电路设计', 'eda':'EDA',
         'ai-codesign':'AI 算法与体系结构与芯片的协同优化设计', 'ai-arch-opt':'AI 算法与体系结构优化', 'robotics':'芯片与机器人'}
 

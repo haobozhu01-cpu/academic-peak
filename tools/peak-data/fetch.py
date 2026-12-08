@@ -82,6 +82,9 @@ def refresh(beg, end):
         ]
         for f in futures:
             f.result()
+    # MLSys uses the official proceedings for publication and the DBLP people
+    # table from this refresh to reconcile authors on the same paper.
+    run("mlsys.py", "--from", str(beg), "--through", str(end))
     run("assemble.py", "--from", str(beg), "--through", str(end))
     manifest.write_text(json.dumps(dict(etag=etag, lastModified=last, bytes=expected)))
 

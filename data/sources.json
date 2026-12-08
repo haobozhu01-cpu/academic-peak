@@ -7164,6 +7164,17 @@
       "dtcoOnly": true,
       "stream": null,
       "url": "https://www.vlsisymposium.org/"
+    },
+    {
+      "id": "conf/mlsys",
+      "name": "MLSys",
+      "fullName": "Conference on Machine Learning and Systems",
+      "kind": "conference",
+      "area": "机器学习系统",
+      "level": "补充",
+      "stream": null,
+      "dblpStream": "conf/mlsys",
+      "url": "https://proceedings.mlsys.org/"
     }
   ]
 }
